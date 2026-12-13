@@ -1,0 +1,2 @@
+panel_id	display_name	scientific_label	proteins_in_fasta	proteins_with_any_output	proteins_with_main_idr	proteins_missing_from_fasta_for_main_rows	main_idr_count	proteins_with_multiple_main_idrs	main_idr_min_length	main_idr_median_length	main_idr_mean_length	main_idr_max_length	main_idr_bad_residue_rows	raw_feature_count	features_seen
+atrich	无油樟	Amborella trichopoda	27313	10120	10120	0	15792	3215	20	34.00	47.64	1006	0	10	-,Compact,Extended,Glycine-rich,Low complexity,Negative Polyelectrolyte,Polar,Polyampholyte,Positive Polyelectrolyte,Proline-rich

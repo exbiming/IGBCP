@@ -1,0 +1,2 @@
+panel_id	display_name	scientific_label	proteins_in_fasta	proteins_with_any_output	proteins_with_main_idr	proteins_missing_from_fasta_for_main_rows	main_idr_count	proteins_with_multiple_main_idrs	main_idr_min_length	main_idr_median_length	main_idr_mean_length	main_idr_max_length	main_idr_bad_residue_rows	raw_feature_count	features_seen
+sbicol	高粱	Sorghum bicolor	47110	23505	23505	0	40703	9608	20	35.00	49.99	1314	0	10	-,Compact,Extended,Glycine-rich,Low complexity,Negative Polyelectrolyte,Polar,Polyampholyte,Positive Polyelectrolyte,Proline-rich

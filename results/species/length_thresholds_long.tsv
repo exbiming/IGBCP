@@ -1,0 +1,137 @@
+panel_id	display_name	scientific_label	clade	group_dir	threshold_aa	total_main_idrs	kept_main_idrs	kept_main_idr_fraction	total_proteins_with_main_idr	kept_proteins_with_main_idr	kept_protein_fraction	reported_main_idr_median_length	reported_main_idr_mean_length
+arath	拟南芥	Arabidopsis thaliana	eudicot	group1_rel62_mobidblite4	20	37508	37508	1.0000	20955	20955	1.0000	35.00	51.38
+arath	拟南芥	Arabidopsis thaliana	eudicot	group1_rel62_mobidblite4	30	37508	23050	0.6145	20955	14961	0.7140	35.00	51.38
+arath	拟南芥	Arabidopsis thaliana	eudicot	group1_rel62_mobidblite4	40	37508	15974	0.4259	20955	11274	0.5380	35.00	51.38
+arath	拟南芥	Arabidopsis thaliana	eudicot	group1_rel62_mobidblite4	50	37508	11667	0.3111	20955	8691	0.4147	35.00	51.38
+arath	拟南芥	Arabidopsis thaliana	eudicot	group1_rel62_mobidblite4	70	37508	6803	0.1814	20955	5511	0.2630	35.00	51.38
+arath	拟南芥	Arabidopsis thaliana	eudicot	group1_rel62_mobidblite4	100	37508	3457	0.0922	20955	3000	0.1432	35.00	51.38
+arath	拟南芥	Arabidopsis thaliana	eudicot	group1_rel62_mobidblite4	200	37508	781	0.0208	20955	733	0.0350	35.00	51.38
+arath	拟南芥	Arabidopsis thaliana	eudicot	group1_rel62_mobidblite4	300	37508	258	0.0069	20955	243	0.0116	35.00	51.38
+osat_jap	粳稻	Oryza sativa japonica group	monocot	group1_rel62_mobidblite4	20	32045	32045	1.0000	20450	20450	1.0000	36.00	50.74
+osat_jap	粳稻	Oryza sativa japonica group	monocot	group1_rel62_mobidblite4	30	32045	20364	0.6355	20450	14898	0.7285	36.00	50.74
+osat_jap	粳稻	Oryza sativa japonica group	monocot	group1_rel62_mobidblite4	40	32045	14179	0.4425	20450	11280	0.5516	36.00	50.74
+osat_jap	粳稻	Oryza sativa japonica group	monocot	group1_rel62_mobidblite4	50	32045	10387	0.3241	20450	8718	0.4263	36.00	50.74
+osat_jap	粳稻	Oryza sativa japonica group	monocot	group1_rel62_mobidblite4	70	32045	6054	0.1889	20450	5419	0.2650	36.00	50.74
+osat_jap	粳稻	Oryza sativa japonica group	monocot	group1_rel62_mobidblite4	100	32045	2997	0.0935	20450	2828	0.1383	36.00	50.74
+osat_jap	粳稻	Oryza sativa japonica group	monocot	group1_rel62_mobidblite4	200	32045	458	0.0143	20450	451	0.0221	36.00	50.74
+osat_jap	粳稻	Oryza sativa japonica group	monocot	group1_rel62_mobidblite4	300	32045	123	0.0038	20450	123	0.0060	36.00	50.74
+zmays	玉米	Zea mays	monocot	group1_rel62_mobidblite4	20	68473	68473	1.0000	38747	38747	1.0000	37.00	52.36
+zmays	玉米	Zea mays	monocot	group1_rel62_mobidblite4	30	68473	44052	0.6433	38747	29127	0.7517	37.00	52.36
+zmays	玉米	Zea mays	monocot	group1_rel62_mobidblite4	40	68473	31040	0.4533	38747	22625	0.5839	37.00	52.36
+zmays	玉米	Zea mays	monocot	group1_rel62_mobidblite4	50	68473	22575	0.3297	38747	17381	0.4486	37.00	52.36
+zmays	玉米	Zea mays	monocot	group1_rel62_mobidblite4	70	68473	13131	0.1918	38747	11097	0.2864	37.00	52.36
+zmays	玉米	Zea mays	monocot	group1_rel62_mobidblite4	100	68473	6693	0.0977	38747	5996	0.1547	37.00	52.36
+zmays	玉米	Zea mays	monocot	group1_rel62_mobidblite4	200	68473	1359	0.0198	38747	1295	0.0334	37.00	52.36
+zmays	玉米	Zea mays	monocot	group1_rel62_mobidblite4	300	68473	419	0.0061	38747	401	0.0103	37.00	52.36
+bdist	短柄草	Brachypodium distachyon	monocot	group1_rel62_mobidblite4	20	46760	46760	1.0000	26773	26773	1.0000	36.00	51.57
+bdist	短柄草	Brachypodium distachyon	monocot	group1_rel62_mobidblite4	30	46760	29570	0.6324	26773	19705	0.7360	36.00	51.57
+bdist	短柄草	Brachypodium distachyon	monocot	group1_rel62_mobidblite4	40	46760	20745	0.4436	26773	15018	0.5609	36.00	51.57
+bdist	短柄草	Brachypodium distachyon	monocot	group1_rel62_mobidblite4	50	46760	15318	0.3276	26773	11816	0.4413	36.00	51.57
+bdist	短柄草	Brachypodium distachyon	monocot	group1_rel62_mobidblite4	70	46760	8872	0.1897	26773	7517	0.2808	36.00	51.57
+bdist	短柄草	Brachypodium distachyon	monocot	group1_rel62_mobidblite4	100	46760	4441	0.0950	26773	4034	0.1507	36.00	51.57
+bdist	短柄草	Brachypodium distachyon	monocot	group1_rel62_mobidblite4	200	46760	829	0.0177	26773	781	0.0292	36.00	51.57
+bdist	短柄草	Brachypodium distachyon	monocot	group1_rel62_mobidblite4	300	46760	263	0.0056	26773	243	0.0091	36.00	51.57
+mtrunc	蒺藜苜蓿	Medicago truncatula	eudicot	group1_rel62_mobidblite4	20	20575	20575	1.0000	12773	12773	1.0000	33.00	47.47
+mtrunc	蒺藜苜蓿	Medicago truncatula	eudicot	group1_rel62_mobidblite4	30	20575	12132	0.5896	12773	8412	0.6586	33.00	47.47
+mtrunc	蒺藜苜蓿	Medicago truncatula	eudicot	group1_rel62_mobidblite4	40	20575	8073	0.3924	12773	5958	0.4665	33.00	47.47
+mtrunc	蒺藜苜蓿	Medicago truncatula	eudicot	group1_rel62_mobidblite4	50	20575	5666	0.2754	12773	4387	0.3435	33.00	47.47
+mtrunc	蒺藜苜蓿	Medicago truncatula	eudicot	group1_rel62_mobidblite4	70	20575	3147	0.1530	12773	2595	0.2032	33.00	47.47
+mtrunc	蒺藜苜蓿	Medicago truncatula	eudicot	group1_rel62_mobidblite4	100	20575	1547	0.0752	12773	1354	0.1060	33.00	47.47
+mtrunc	蒺藜苜蓿	Medicago truncatula	eudicot	group1_rel62_mobidblite4	200	20575	300	0.0146	12773	290	0.0227	33.00	47.47
+mtrunc	蒺藜苜蓿	Medicago truncatula	eudicot	group1_rel62_mobidblite4	300	20575	103	0.0050	12773	100	0.0078	33.00	47.47
+mpoly	地钱	Marchantia polymorpha	liverwort	group2_rel62_mobidblite4	20	21531	21531	1.0000	10323	10323	1.0000	37.00	57.36
+mpoly	地钱	Marchantia polymorpha	liverwort	group2_rel62_mobidblite4	30	21531	13875	0.6444	10323	7612	0.7374	37.00	57.36
+mpoly	地钱	Marchantia polymorpha	liverwort	group2_rel62_mobidblite4	40	21531	9871	0.4585	10323	5924	0.5739	37.00	57.36
+mpoly	地钱	Marchantia polymorpha	liverwort	group2_rel62_mobidblite4	50	21531	7440	0.3455	10323	4780	0.4630	37.00	57.36
+mpoly	地钱	Marchantia polymorpha	liverwort	group2_rel62_mobidblite4	70	21531	4640	0.2155	10323	3243	0.3142	37.00	57.36
+mpoly	地钱	Marchantia polymorpha	liverwort	group2_rel62_mobidblite4	100	21531	2657	0.1234	10323	2034	0.1970	37.00	57.36
+mpoly	地钱	Marchantia polymorpha	liverwort	group2_rel62_mobidblite4	200	21531	689	0.0320	10323	592	0.0573	37.00	57.36
+mpoly	地钱	Marchantia polymorpha	liverwort	group2_rel62_mobidblite4	300	21531	239	0.0111	10323	220	0.0213	37.00	57.36
+ppatens	苔藓	Physcomitrium patens	moss	group2_rel62_mobidblite4	20	83245	83245	1.0000	39733	39733	1.0000	36.00	52.95
+ppatens	苔藓	Physcomitrium patens	moss	group2_rel62_mobidblite4	30	83245	52238	0.6275	39733	29371	0.7392	36.00	52.95
+ppatens	苔藓	Physcomitrium patens	moss	group2_rel62_mobidblite4	40	83245	36443	0.4378	39733	22851	0.5751	36.00	52.95
+ppatens	苔藓	Physcomitrium patens	moss	group2_rel62_mobidblite4	50	83245	26735	0.3212	39733	18122	0.4561	36.00	52.95
+ppatens	苔藓	Physcomitrium patens	moss	group2_rel62_mobidblite4	70	83245	16065	0.1930	39733	11968	0.3012	36.00	52.95
+ppatens	苔藓	Physcomitrium patens	moss	group2_rel62_mobidblite4	100	83245	8616	0.1035	39733	7101	0.1787	36.00	52.95
+ppatens	苔藓	Physcomitrium patens	moss	group2_rel62_mobidblite4	200	83245	1919	0.0231	39733	1753	0.0441	36.00	52.95
+ppatens	苔藓	Physcomitrium patens	moss	group2_rel62_mobidblite4	300	83245	664	0.0080	39733	618	0.0156	36.00	52.95
+smoell	卷柏	Selaginella moellendorffii	lycophyte	group2_rel62_mobidblite4	20	16947	16947	1.0000	10087	10087	1.0000	33.00	48.69
+smoell	卷柏	Selaginella moellendorffii	lycophyte	group2_rel62_mobidblite4	30	16947	10068	0.5941	10087	6700	0.6642	33.00	48.69
+smoell	卷柏	Selaginella moellendorffii	lycophyte	group2_rel62_mobidblite4	40	16947	6626	0.3910	10087	4774	0.4733	33.00	48.69
+smoell	卷柏	Selaginella moellendorffii	lycophyte	group2_rel62_mobidblite4	50	16947	4672	0.2757	10087	3516	0.3486	33.00	48.69
+smoell	卷柏	Selaginella moellendorffii	lycophyte	group2_rel62_mobidblite4	70	16947	2812	0.1659	10087	2254	0.2235	33.00	48.69
+smoell	卷柏	Selaginella moellendorffii	lycophyte	group2_rel62_mobidblite4	100	16947	1451	0.0856	10087	1234	0.1223	33.00	48.69
+smoell	卷柏	Selaginella moellendorffii	lycophyte	group2_rel62_mobidblite4	200	16947	288	0.0170	10087	276	0.0274	33.00	48.69
+smoell	卷柏	Selaginella moellendorffii	lycophyte	group2_rel62_mobidblite4	300	16947	86	0.0051	10087	84	0.0083	33.00	48.69
+atrich	无油樟	Amborella trichopoda	basal_angiosperm	group2_rel62_mobidblite4	20	15792	15792	1.0000	10120	10120	1.0000	34.00	47.64
+atrich	无油樟	Amborella trichopoda	basal_angiosperm	group2_rel62_mobidblite4	30	15792	9457	0.5988	10120	6834	0.6753	34.00	47.64
+atrich	无油樟	Amborella trichopoda	basal_angiosperm	group2_rel62_mobidblite4	40	15792	6261	0.3965	10120	4825	0.4768	34.00	47.64
+atrich	无油樟	Amborella trichopoda	basal_angiosperm	group2_rel62_mobidblite4	50	15792	4424	0.2801	10120	3559	0.3517	34.00	47.64
+atrich	无油樟	Amborella trichopoda	basal_angiosperm	group2_rel62_mobidblite4	70	15792	2491	0.1577	10120	2109	0.2084	34.00	47.64
+atrich	无油樟	Amborella trichopoda	basal_angiosperm	group2_rel62_mobidblite4	100	15792	1179	0.0747	10120	1028	0.1016	34.00	47.64
+atrich	无油樟	Amborella trichopoda	basal_angiosperm	group2_rel62_mobidblite4	200	15792	237	0.0150	10120	223	0.0220	34.00	47.64
+atrich	无油樟	Amborella trichopoda	basal_angiosperm	group2_rel62_mobidblite4	300	15792	68	0.0043	10120	65	0.0064	34.00	47.64
+bnapus	油菜	Brassica napus	eudicot	group3_rel62_mobidblite4	20	62705	62705	1.0000	39505	39505	1.0000	34.00	49.02
+bnapus	油菜	Brassica napus	eudicot	group3_rel62_mobidblite4	30	62705	38399	0.6124	39505	27373	0.6929	34.00	49.02
+bnapus	油菜	Brassica napus	eudicot	group3_rel62_mobidblite4	40	62705	25913	0.4133	39505	19751	0.5000	34.00	49.02
+bnapus	油菜	Brassica napus	eudicot	group3_rel62_mobidblite4	50	62705	18599	0.2966	39505	14936	0.3781	34.00	49.02
+bnapus	油菜	Brassica napus	eudicot	group3_rel62_mobidblite4	70	62705	10386	0.1656	39505	8841	0.2238	34.00	49.02
+bnapus	油菜	Brassica napus	eudicot	group3_rel62_mobidblite4	100	62705	5132	0.0818	39505	4578	0.1159	34.00	49.02
+bnapus	油菜	Brassica napus	eudicot	group3_rel62_mobidblite4	200	62705	905	0.0144	39505	850	0.0215	34.00	49.02
+bnapus	油菜	Brassica napus	eudicot	group3_rel62_mobidblite4	300	62705	236	0.0038	39505	230	0.0058	34.00	49.02
+sbicol	高粱	Sorghum bicolor	monocot	group3_rel62_mobidblite4	20	40703	40703	1.0000	23505	23505	1.0000	35.00	49.99
+sbicol	高粱	Sorghum bicolor	monocot	group3_rel62_mobidblite4	30	40703	25377	0.6235	23505	17033	0.7247	35.00	49.99
+sbicol	高粱	Sorghum bicolor	monocot	group3_rel62_mobidblite4	40	40703	17573	0.4317	23505	12907	0.5491	35.00	49.99
+sbicol	高粱	Sorghum bicolor	monocot	group3_rel62_mobidblite4	50	40703	12693	0.3118	23505	9881	0.4204	35.00	49.99
+sbicol	高粱	Sorghum bicolor	monocot	group3_rel62_mobidblite4	70	40703	7183	0.1765	23505	6042	0.2571	35.00	49.99
+sbicol	高粱	Sorghum bicolor	monocot	group3_rel62_mobidblite4	100	40703	3480	0.0855	23505	3143	0.1337	35.00	49.99
+sbicol	高粱	Sorghum bicolor	monocot	group3_rel62_mobidblite4	200	40703	660	0.0162	23505	635	0.0270	35.00	49.99
+sbicol	高粱	Sorghum bicolor	monocot	group3_rel62_mobidblite4	300	40703	217	0.0053	23505	207	0.0088	35.00	49.99
+hvulg	大麦	Hordeum vulgare	monocot	group3_rel62_mobidblite4	20	28027	28027	1.0000	16837	16837	1.0000	35.00	51.09
+hvulg	大麦	Hordeum vulgare	monocot	group3_rel62_mobidblite4	30	28027	17645	0.6296	16837	12163	0.7224	35.00	51.09
+hvulg	大麦	Hordeum vulgare	monocot	group3_rel62_mobidblite4	40	28027	12193	0.4350	16837	9030	0.5363	35.00	51.09
+hvulg	大麦	Hordeum vulgare	monocot	group3_rel62_mobidblite4	50	28027	8669	0.3093	16837	6732	0.3998	35.00	51.09
+hvulg	大麦	Hordeum vulgare	monocot	group3_rel62_mobidblite4	70	28027	5064	0.1807	16837	4242	0.2519	35.00	51.09
+hvulg	大麦	Hordeum vulgare	monocot	group3_rel62_mobidblite4	100	28027	2717	0.0969	16837	2420	0.1437	35.00	51.09
+hvulg	大麦	Hordeum vulgare	monocot	group3_rel62_mobidblite4	200	28027	472	0.0168	16837	446	0.0265	35.00	51.09
+hvulg	大麦	Hordeum vulgare	monocot	group3_rel62_mobidblite4	300	28027	133	0.0047	16837	128	0.0076	35.00	51.09
+osat_zs97	ZS97稻	Oryza sativa ZS97	monocot	group4_rel62_mobidblite4	20	42743	42743	1.0000	25707	25707	1.0000	35.00	49.54
+osat_zs97	ZS97稻	Oryza sativa ZS97	monocot	group4_rel62_mobidblite4	30	42743	26733	0.6254	25707	18638	0.7250	35.00	49.54
+osat_zs97	ZS97稻	Oryza sativa ZS97	monocot	group4_rel62_mobidblite4	40	42743	18209	0.4260	25707	13872	0.5396	35.00	49.54
+osat_zs97	ZS97稻	Oryza sativa ZS97	monocot	group4_rel62_mobidblite4	50	42743	13020	0.3046	25707	10521	0.4093	35.00	49.54
+osat_zs97	ZS97稻	Oryza sativa ZS97	monocot	group4_rel62_mobidblite4	70	42743	7288	0.1705	25707	6324	0.2460	35.00	49.54
+osat_zs97	ZS97稻	Oryza sativa ZS97	monocot	group4_rel62_mobidblite4	100	42743	3526	0.0825	25707	3223	0.1254	35.00	49.54
+osat_zs97	ZS97稻	Oryza sativa ZS97	monocot	group4_rel62_mobidblite4	200	42743	618	0.0145	25707	582	0.0226	35.00	49.54
+osat_zs97	ZS97稻	Oryza sativa ZS97	monocot	group4_rel62_mobidblite4	300	42743	177	0.0041	25707	170	0.0066	35.00	49.54
+gmax	大豆	Glycine max	eudicot	group5_rel62_mobidblite4	20	65120	65120	1.0000	35809	35809	1.0000	34.00	48.82
+gmax	大豆	Glycine max	eudicot	group5_rel62_mobidblite4	30	65120	39527	0.6070	35809	25207	0.7039	34.00	48.82
+gmax	大豆	Glycine max	eudicot	group5_rel62_mobidblite4	40	65120	26315	0.4041	35809	18245	0.5095	34.00	48.82
+gmax	大豆	Glycine max	eudicot	group5_rel62_mobidblite4	50	65120	18909	0.2904	35809	13999	0.3909	34.00	48.82
+gmax	大豆	Glycine max	eudicot	group5_rel62_mobidblite4	70	65120	10745	0.1650	35809	8626	0.2409	34.00	48.82
+gmax	大豆	Glycine max	eudicot	group5_rel62_mobidblite4	100	65120	5404	0.0830	35809	4597	0.1284	34.00	48.82
+gmax	大豆	Glycine max	eudicot	group5_rel62_mobidblite4	200	65120	1053	0.0162	35809	979	0.0273	34.00	48.82
+gmax	大豆	Glycine max	eudicot	group5_rel62_mobidblite4	300	65120	316	0.0049	35809	313	0.0087	34.00	48.82
+slyc	番茄	Solanum lycopersicum	eudicot	group5_rel62_mobidblite4	20	17970	17970	1.0000	10959	10959	1.0000	33.00	47.01
+slyc	番茄	Solanum lycopersicum	eudicot	group5_rel62_mobidblite4	30	17970	10350	0.5760	10959	7168	0.6541	33.00	47.01
+slyc	番茄	Solanum lycopersicum	eudicot	group5_rel62_mobidblite4	40	17970	6857	0.3816	10959	5065	0.4622	33.00	47.01
+slyc	番茄	Solanum lycopersicum	eudicot	group5_rel62_mobidblite4	50	17970	4843	0.2695	10959	3783	0.3452	33.00	47.01
+slyc	番茄	Solanum lycopersicum	eudicot	group5_rel62_mobidblite4	70	17970	2693	0.1499	10959	2251	0.2054	33.00	47.01
+slyc	番茄	Solanum lycopersicum	eudicot	group5_rel62_mobidblite4	100	17970	1339	0.0745	10959	1168	0.1066	33.00	47.01
+slyc	番茄	Solanum lycopersicum	eudicot	group5_rel62_mobidblite4	200	17970	267	0.0149	10959	255	0.0233	33.00	47.01
+slyc	番茄	Solanum lycopersicum	eudicot	group5_rel62_mobidblite4	300	17970	87	0.0048	10959	85	0.0078	33.00	47.01
+stub	马铃薯	Solanum tuberosum	eudicot	group5_rel62_mobidblite4	20	31402	31402	1.0000	20716	20716	1.0000	34.00	48.29
+stub	马铃薯	Solanum tuberosum	eudicot	group5_rel62_mobidblite4	30	31402	19076	0.6075	20716	14253	0.6880	34.00	48.29
+stub	马铃薯	Solanum tuberosum	eudicot	group5_rel62_mobidblite4	40	31402	12761	0.4064	20716	10177	0.4913	34.00	48.29
+stub	马铃薯	Solanum tuberosum	eudicot	group5_rel62_mobidblite4	50	31402	9017	0.2871	20716	7510	0.3625	34.00	48.29
+stub	马铃薯	Solanum tuberosum	eudicot	group5_rel62_mobidblite4	70	31402	5053	0.1609	20716	4480	0.2163	34.00	48.29
+stub	马铃薯	Solanum tuberosum	eudicot	group5_rel62_mobidblite4	100	31402	2536	0.0808	20716	2310	0.1115	34.00	48.29
+stub	马铃薯	Solanum tuberosum	eudicot	group5_rel62_mobidblite4	200	31402	458	0.0146	20716	448	0.0216	34.00	48.29
+stub	马铃薯	Solanum tuberosum	eudicot	group5_rel62_mobidblite4	300	31402	145	0.0046	20716	144	0.0070	34.00	48.29
+taes	小麦	Triticum aestivum	monocot	group5_rel62_mobidblite4	20	108990	108990	1.0000	61765	61765	1.0000	35.00	51.82
+taes	小麦	Triticum aestivum	monocot	group5_rel62_mobidblite4	30	108990	68028	0.6242	61765	44259	0.7166	35.00	51.82
+taes	小麦	Triticum aestivum	monocot	group5_rel62_mobidblite4	40	108990	47211	0.4332	61765	33396	0.5407	35.00	51.82
+taes	小麦	Triticum aestivum	monocot	group5_rel62_mobidblite4	50	108990	34564	0.3171	61765	25728	0.4165	35.00	51.82
+taes	小麦	Triticum aestivum	monocot	group5_rel62_mobidblite4	70	108990	20177	0.1851	61765	16133	0.2612	35.00	51.82
+taes	小麦	Triticum aestivum	monocot	group5_rel62_mobidblite4	100	108990	10535	0.0967	61765	8975	0.1453	35.00	51.82
+taes	小麦	Triticum aestivum	monocot	group5_rel62_mobidblite4	200	108990	2150	0.0197	61765	2031	0.0329	35.00	51.82
+taes	小麦	Triticum aestivum	monocot	group5_rel62_mobidblite4	300	108990	711	0.0065	61765	688	0.0111	35.00	51.82

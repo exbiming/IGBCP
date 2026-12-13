@@ -1,0 +1,2 @@
+panel_id	display_name	scientific_label	proteins_in_fasta	proteins_with_any_output	proteins_with_main_idr	proteins_missing_from_fasta_for_main_rows	main_idr_count	proteins_with_multiple_main_idrs	main_idr_min_length	main_idr_median_length	main_idr_mean_length	main_idr_max_length	main_idr_bad_residue_rows	raw_feature_count	features_seen
+taes	小麦	Triticum aestivum	133346	61765	61765	0	108990	25164	20	35.00	51.82	2918	152	10	-,Compact,Extended,Glycine-rich,Low complexity,Negative Polyelectrolyte,Polar,Polyampholyte,Positive Polyelectrolyte,Proline-rich

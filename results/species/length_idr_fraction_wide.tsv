@@ -1,0 +1,18 @@
+panel_id	display_name	scientific_label	clade	total_main_idrs	ge_20_main_idr_fraction	ge_30_main_idr_fraction	ge_40_main_idr_fraction	ge_50_main_idr_fraction	ge_70_main_idr_fraction	between_70_300_main_idr_fraction	ge_100_main_idr_fraction	between_100_300_main_idr_fraction	ge_200_main_idr_fraction	ge_300_main_idr_fraction
+arath	拟南芥	Arabidopsis thaliana	eudicot	37508	1.0000	0.6145	0.4259	0.3111	0.1814	0.1745	0.0922	0.0853	0.0208	0.0069
+osat_jap	粳稻	Oryza sativa japonica group	monocot	32045	1.0000	0.6355	0.4425	0.3241	0.1889	0.1852	0.0935	0.0898	0.0143	0.0038
+zmays	玉米	Zea mays	monocot	68473	1.0000	0.6433	0.4533	0.3297	0.1918	0.1857	0.0977	0.0917	0.0198	0.0061
+bdist	短柄草	Brachypodium distachyon	monocot	46760	1.0000	0.6324	0.4436	0.3276	0.1897	0.1842	0.0950	0.0895	0.0177	0.0056
+mtrunc	蒺藜苜蓿	Medicago truncatula	eudicot	20575	1.0000	0.5896	0.3924	0.2754	0.1530	0.1480	0.0752	0.0703	0.0146	0.0050
+mpoly	地钱	Marchantia polymorpha	liverwort	21531	1.0000	0.6444	0.4585	0.3455	0.2155	0.2045	0.1234	0.1124	0.0320	0.0111
+ppatens	苔藓	Physcomitrium patens	moss	83245	1.0000	0.6275	0.4378	0.3212	0.1930	0.1851	0.1035	0.0956	0.0231	0.0080
+smoell	卷柏	Selaginella moellendorffii	lycophyte	16947	1.0000	0.5941	0.3910	0.2757	0.1659	0.1609	0.0856	0.0805	0.0170	0.0051
+atrich	无油樟	Amborella trichopoda	basal_angiosperm	15792	1.0000	0.5988	0.3965	0.2801	0.1577	0.1536	0.0747	0.0705	0.0150	0.0043
+bnapus	油菜	Brassica napus	eudicot	62705	1.0000	0.6124	0.4133	0.2966	0.1656	0.1619	0.0818	0.0781	0.0144	0.0038
+sbicol	高粱	Sorghum bicolor	monocot	40703	1.0000	0.6235	0.4317	0.3118	0.1765	0.1713	0.0855	0.0803	0.0162	0.0053
+hvulg	大麦	Hordeum vulgare	monocot	28027	1.0000	0.6296	0.4350	0.3093	0.1807	0.1760	0.0969	0.0922	0.0168	0.0047
+osat_zs97	ZS97稻	Oryza sativa ZS97	monocot	42743	1.0000	0.6254	0.4260	0.3046	0.1705	0.1664	0.0825	0.0784	0.0145	0.0041
+gmax	大豆	Glycine max	eudicot	65120	1.0000	0.6070	0.4041	0.2904	0.1650	0.1602	0.0830	0.0782	0.0162	0.0049
+slyc	番茄	Solanum lycopersicum	eudicot	17970	1.0000	0.5760	0.3816	0.2695	0.1499	0.1451	0.0745	0.0697	0.0149	0.0048
+stub	马铃薯	Solanum tuberosum	eudicot	31402	1.0000	0.6075	0.4064	0.2871	0.1609	0.1564	0.0808	0.0762	0.0146	0.0046
+taes	小麦	Triticum aestivum	monocot	108990	1.0000	0.6242	0.4332	0.3171	0.1851	0.1787	0.0967	0.0902	0.0197	0.0065
