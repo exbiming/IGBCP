@@ -1,0 +1,271 @@
+species	final_k	cluster_label	assigned_cluster	pifc_id	sqdist_to_pifc_centroid	cosine_to_pifc_centroid	sqdist_threshold_column	sqdist_threshold	cosine_threshold_column	cosine_threshold	passes_frozen_pifc_envelope	mapped_idr_n	mapped_gene_n	go_bp_term_n	go_bp_top_term	go_mf_term_n	go_mf_top_term	go_cc_term_n	go_cc_top_term	kegg_term_n	kegg_top_term
+musa	24	Cluster_00	0	pIFC-001	88.82976499804003	-0.11153516462317477	family_sqdist_q95	4.253556047496305	family_cosine_q05	0.9615920316319498	False	526	362			2.0	RNA binding				
+musa	24	Cluster_00	0	pIFC-002	60.721962308754975	0.08753405961518722	family_sqdist_q95	4.14508709518904	family_cosine_q05	0.9182014111979332	False	526	362			2.0	RNA binding				
+musa	24	Cluster_00	0	pIFC-003	58.32530554549834	-0.09778530397536764	family_sqdist_q95	4.043079533223931	family_cosine_q05	0.843377286004496	False	526	362			2.0	RNA binding				
+musa	24	Cluster_00	0	pIFC-004	84.00208841301422	-0.20555556831948174	family_sqdist_q95	8.493359659612661	family_cosine_q05	0.866593853663678	False	526	362			2.0	RNA binding				
+musa	24	Cluster_00	0	pIFC-005	2.469975927152901	0.972461520722694	family_sqdist_q95	7.527443569898368	family_cosine_q05	0.9078344241201703	True	526	362			2.0	RNA binding				
+musa	24	Cluster_01	1	pIFC-001	37.61614092817791	0.2781286734673091	family_sqdist_q95	4.253556047496305	family_cosine_q05	0.9615920316319498	False	2205	1523			1.0	DNA-binding transcription factor activity				
+musa	24	Cluster_01	1	pIFC-002	27.94581763953177	0.2331843593654576	family_sqdist_q95	4.14508709518904	family_cosine_q05	0.9182014111979332	False	2205	1523			1.0	DNA-binding transcription factor activity				
+musa	24	Cluster_01	1	pIFC-003	17.486598003713997	0.26265220638314424	family_sqdist_q95	4.043079533223931	family_cosine_q05	0.843377286004496	False	2205	1523			1.0	DNA-binding transcription factor activity				
+musa	24	Cluster_01	1	pIFC-004	46.899848148525386	-0.19691281746303027	family_sqdist_q95	8.493359659612661	family_cosine_q05	0.866593853663678	False	2205	1523			1.0	DNA-binding transcription factor activity				
+musa	24	Cluster_01	1	pIFC-005	40.53835154285563	0.18480930825745973	family_sqdist_q95	7.527443569898368	family_cosine_q05	0.9078344241201703	False	2205	1523			1.0	DNA-binding transcription factor activity				
+musa	24	Cluster_02	2	pIFC-001	51.338554748993324	0.12785518286517983	family_sqdist_q95	4.253556047496305	family_cosine_q05	0.9615920316319498	False	1290	871	1.0	transport	1.0	lipid binding				
+musa	24	Cluster_02	2	pIFC-002	62.80156963527917	-0.39957369333547504	family_sqdist_q95	4.14508709518904	family_cosine_q05	0.9182014111979332	False	1290	871	1.0	transport	1.0	lipid binding				
+musa	24	Cluster_02	2	pIFC-003	34.760043246817624	-0.06778661076640483	family_sqdist_q95	4.043079533223931	family_cosine_q05	0.843377286004496	False	1290	871	1.0	transport	1.0	lipid binding				
+musa	24	Cluster_02	2	pIFC-004	51.31090274950789	-0.056159618595542665	family_sqdist_q95	8.493359659612661	family_cosine_q05	0.866593853663678	False	1290	871	1.0	transport	1.0	lipid binding				
+musa	24	Cluster_02	2	pIFC-005	83.42537403296353	-0.4704409786117914	family_sqdist_q95	7.527443569898368	family_cosine_q05	0.9078344241201703	False	1290	871	1.0	transport	1.0	lipid binding				
+musa	24	Cluster_03	3	pIFC-001	40.48330995056875	0.39553245123163855	family_sqdist_q95	4.253556047496305	family_cosine_q05	0.9615920316319498	False	576	442								
+musa	24	Cluster_03	3	pIFC-002	51.83259231741171	0.022713762481303867	family_sqdist_q95	4.14508709518904	family_cosine_q05	0.9182014111979332	False	576	442								
+musa	24	Cluster_03	3	pIFC-003	28.377787532080482	0.34125743582634993	family_sqdist_q95	4.043079533223931	family_cosine_q05	0.843377286004496	False	576	442								
+musa	24	Cluster_03	3	pIFC-004	54.152711262094314	0.04572556201480103	family_sqdist_q95	8.493359659612661	family_cosine_q05	0.866593853663678	False	576	442								
+musa	24	Cluster_03	3	pIFC-005	59.20184892110477	0.09614072617558277	family_sqdist_q95	7.527443569898368	family_cosine_q05	0.9078344241201703	False	576	442								
+musa	24	Cluster_04	4	pIFC-001	68.67278746451667	-0.34527405832009594	family_sqdist_q95	4.253556047496305	family_cosine_q05	0.9615920316319498	False	2213	1184								
+musa	24	Cluster_04	4	pIFC-002	4.054305648389067	0.9160318761912449	family_sqdist_q95	4.14508709518904	family_cosine_q05	0.9182014111979332	False	2213	1184								
+musa	24	Cluster_04	4	pIFC-003	32.329984233924776	-0.22790038800597584	family_sqdist_q95	4.043079533223931	family_cosine_q05	0.843377286004496	False	2213	1184								
+musa	24	Cluster_04	4	pIFC-004	30.445581004419523	0.29260545552558176	family_sqdist_q95	8.493359659612661	family_cosine_q05	0.866593853663678	False	2213	1184								
+musa	24	Cluster_04	4	pIFC-005	46.14327892791765	0.10511140754360368	family_sqdist_q95	7.527443569898368	family_cosine_q05	0.9078344241201703	False	2213	1184								
+musa	24	Cluster_05	5	pIFC-001	86.2009980622142	-0.17219651908387953	family_sqdist_q95	4.253556047496305	family_cosine_q05	0.9615920316319498	False	369	261								
+musa	24	Cluster_05	5	pIFC-002	27.24431925766139	0.558319333290925	family_sqdist_q95	4.14508709518904	family_cosine_q05	0.9182014111979332	False	369	261								
+musa	24	Cluster_05	5	pIFC-003	55.685190379219236	-0.19906001529417303	family_sqdist_q95	4.043079533223931	family_cosine_q05	0.843377286004496	False	369	261								
+musa	24	Cluster_05	5	pIFC-004	29.84563973613899	0.5364055003930778	family_sqdist_q95	8.493359659612661	family_cosine_q05	0.866593853663678	False	369	261								
+musa	24	Cluster_05	5	pIFC-005	58.209599218000875	0.19497625553663422	family_sqdist_q95	7.527443569898368	family_cosine_q05	0.9078344241201703	False	369	261								
+musa	24	Cluster_06	6	pIFC-001	28.411484310288696	0.6619112977864551	family_sqdist_q95	4.253556047496305	family_cosine_q05	0.9615920316319498	False	314	257								
+musa	24	Cluster_06	6	pIFC-002	76.02498021383978	-0.10051236599257674	family_sqdist_q95	4.14508709518904	family_cosine_q05	0.9182014111979332	False	314	257								
+musa	24	Cluster_06	6	pIFC-003	30.679082502093742	0.584351185465192	family_sqdist_q95	4.043079533223931	family_cosine_q05	0.843377286004496	False	314	257								
+musa	24	Cluster_06	6	pIFC-004	78.64746736491884	-0.07790089137407051	family_sqdist_q95	8.493359659612661	family_cosine_q05	0.866593853663678	False	314	257								
+musa	24	Cluster_06	6	pIFC-005	85.68456623067895	-0.04702262042541208	family_sqdist_q95	7.527443569898368	family_cosine_q05	0.9078344241201703	False	314	257								
+musa	24	Cluster_07	7	pIFC-001	65.47048745688268	-0.002659152011843181	family_sqdist_q95	4.253556047496305	family_cosine_q05	0.9615920316319498	False	997	732			2.0	DNA binding				
+musa	24	Cluster_07	7	pIFC-002	39.562465036562905	0.2347295740399363	family_sqdist_q95	4.14508709518904	family_cosine_q05	0.9182014111979332	False	997	732			2.0	DNA binding				
+musa	24	Cluster_07	7	pIFC-003	38.844887701481426	0.015718711029841032	family_sqdist_q95	4.043079533223931	family_cosine_q05	0.843377286004496	False	997	732			2.0	DNA binding				
+musa	24	Cluster_07	7	pIFC-004	52.60534510637095	0.04951314592309249	family_sqdist_q95	8.493359659612661	family_cosine_q05	0.866593853663678	False	997	732			2.0	DNA binding				
+musa	24	Cluster_07	7	pIFC-005	31.27039698358349	0.5156005572808192	family_sqdist_q95	7.527443569898368	family_cosine_q05	0.9078344241201703	False	997	732			2.0	DNA binding				
+musa	24	Cluster_08	8	pIFC-001	75.13859027364566	-0.23813987021695393	family_sqdist_q95	4.253556047496305	family_cosine_q05	0.9615920316319498	False	1365	1074			1.0	molecular_function				
+musa	24	Cluster_08	8	pIFC-002	38.3074220955957	0.19005686435735186	family_sqdist_q95	4.14508709518904	family_cosine_q05	0.9182014111979332	False	1365	1074			1.0	molecular_function				
+musa	24	Cluster_08	8	pIFC-003	42.30907463438235	-0.22138857771978104	family_sqdist_q95	4.043079533223931	family_cosine_q05	0.843377286004496	False	1365	1074			1.0	molecular_function				
+musa	24	Cluster_08	8	pIFC-004	1.0084171703914249	0.982237825503377	family_sqdist_q95	8.493359659612661	family_cosine_q05	0.866593853663678	True	1365	1074			1.0	molecular_function				
+musa	24	Cluster_08	8	pIFC-005	72.13010477654788	-0.2118208643501842	family_sqdist_q95	7.527443569898368	family_cosine_q05	0.9078344241201703	False	1365	1074			1.0	molecular_function				
+musa	24	Cluster_09	9	pIFC-001	30.380908873558223	0.5854862398434525	family_sqdist_q95	4.253556047496305	family_cosine_q05	0.9615920316319498	False	526	402								
+musa	24	Cluster_09	9	pIFC-002	58.8930585950345	0.01241172745243006	family_sqdist_q95	4.14508709518904	family_cosine_q05	0.9182014111979332	False	526	402								
+musa	24	Cluster_09	9	pIFC-003	30.38908504976444	0.42230781224701286	family_sqdist_q95	4.043079533223931	family_cosine_q05	0.843377286004496	False	526	402								
+musa	24	Cluster_09	9	pIFC-004	74.62695174506965	-0.18020103131157622	family_sqdist_q95	8.493359659612661	family_cosine_q05	0.866593853663678	False	526	402								
+musa	24	Cluster_09	9	pIFC-005	40.65361907611467	0.4357954800378714	family_sqdist_q95	7.527443569898368	family_cosine_q05	0.9078344241201703	False	526	402								
+musa	24	Cluster_10	10	pIFC-001	38.06473142484761	0.301304450839788	family_sqdist_q95	4.253556047496305	family_cosine_q05	0.9615920316319498	False	2577	1676			2.0	structural molecule activity	3.0	ribosome		
+musa	24	Cluster_10	10	pIFC-002	55.00712450501651	-0.42787252693692457	family_sqdist_q95	4.14508709518904	family_cosine_q05	0.9182014111979332	False	2577	1676			2.0	structural molecule activity	3.0	ribosome		
+musa	24	Cluster_10	10	pIFC-003	19.870795721016503	0.25478492833217553	family_sqdist_q95	4.043079533223931	family_cosine_q05	0.843377286004496	False	2577	1676			2.0	structural molecule activity	3.0	ribosome		
+musa	24	Cluster_10	10	pIFC-004	55.58110898862817	-0.3205389335435319	family_sqdist_q95	8.493359659612661	family_cosine_q05	0.866593853663678	False	2577	1676			2.0	structural molecule activity	3.0	ribosome		
+musa	24	Cluster_10	10	pIFC-005	60.0459880597275	-0.18813347593233953	family_sqdist_q95	7.527443569898368	family_cosine_q05	0.9078344241201703	False	2577	1676			2.0	structural molecule activity	3.0	ribosome		
+musa	24	Cluster_11	11	pIFC-001	20.135020811934933	0.6893695732893067	family_sqdist_q95	4.253556047496305	family_cosine_q05	0.9615920316319498	False	1659	1121								
+musa	24	Cluster_11	11	pIFC-002	62.62755127587859	-0.28881610029255445	family_sqdist_q95	4.14508709518904	family_cosine_q05	0.9182014111979332	False	1659	1121								
+musa	24	Cluster_11	11	pIFC-003	25.658595117881543	0.3191425751493422	family_sqdist_q95	4.043079533223931	family_cosine_q05	0.843377286004496	False	1659	1121								
+musa	24	Cluster_11	11	pIFC-004	68.48152986853269	-0.3092051012806927	family_sqdist_q95	8.493359659612661	family_cosine_q05	0.866593853663678	False	1659	1121								
+musa	24	Cluster_11	11	pIFC-005	69.44200207339908	-0.1398294857670143	family_sqdist_q95	7.527443569898368	family_cosine_q05	0.9078344241201703	False	1659	1121								
+musa	24	Cluster_12	12	pIFC-001	10.01895042308435	0.879475638579262	family_sqdist_q95	4.253556047496305	family_cosine_q05	0.9615920316319498	False	389	297			1.0	DNA-binding transcription factor activity				
+musa	24	Cluster_12	12	pIFC-002	75.11341279254671	-0.12105496716353062	family_sqdist_q95	4.14508709518904	family_cosine_q05	0.9182014111979332	False	389	297			1.0	DNA-binding transcription factor activity				
+musa	24	Cluster_12	12	pIFC-003	20.81381915548186	0.7735911616805136	family_sqdist_q95	4.043079533223931	family_cosine_q05	0.843377286004496	False	389	297			1.0	DNA-binding transcription factor activity				
+musa	24	Cluster_12	12	pIFC-004	88.4768431070598	-0.2521736169707786	family_sqdist_q95	8.493359659612661	family_cosine_q05	0.866593853663678	False	389	297			1.0	DNA-binding transcription factor activity				
+musa	24	Cluster_12	12	pIFC-005	78.11011459268242	0.02111549322872007	family_sqdist_q95	7.527443569898368	family_cosine_q05	0.9078344241201703	False	389	297			1.0	DNA-binding transcription factor activity				
+musa	24	Cluster_13	13	pIFC-001	28.204816246712006	0.5920164516478386	family_sqdist_q95	4.253556047496305	family_cosine_q05	0.9615920316319498	False	544	433			1.0	lipid binding				
+musa	24	Cluster_13	13	pIFC-002	54.06657096021488	0.020070716359268236	family_sqdist_q95	4.14508709518904	family_cosine_q05	0.9182014111979332	False	544	433			1.0	lipid binding				
+musa	24	Cluster_13	13	pIFC-003	32.428867790496426	0.27869631182816795	family_sqdist_q95	4.043079533223931	family_cosine_q05	0.843377286004496	False	544	433			1.0	lipid binding				
+musa	24	Cluster_13	13	pIFC-004	53.91067820204137	0.0846119402225058	family_sqdist_q95	8.493359659612661	family_cosine_q05	0.866593853663678	False	544	433			1.0	lipid binding				
+musa	24	Cluster_13	13	pIFC-005	72.93331332111032	-0.07905204584732949	family_sqdist_q95	7.527443569898368	family_cosine_q05	0.9078344241201703	False	544	433			1.0	lipid binding				
+musa	24	Cluster_14	14	pIFC-001	42.548583385499036	-0.07820114483752005	family_sqdist_q95	4.253556047496305	family_cosine_q05	0.9615920316319498	False	6133	3106	1.0	cellular component organization						
+musa	24	Cluster_14	14	pIFC-002	28.765355208838336	-0.09225031766531153	family_sqdist_q95	4.14508709518904	family_cosine_q05	0.9182014111979332	False	6133	3106	1.0	cellular component organization						
+musa	24	Cluster_14	14	pIFC-003	14.497685974692647	0.02648164285911458	family_sqdist_q95	4.043079533223931	family_cosine_q05	0.843377286004496	False	6133	3106	1.0	cellular component organization						
+musa	24	Cluster_14	14	pIFC-004	36.0638836410948	-0.26587854509149683	family_sqdist_q95	8.493359659612661	family_cosine_q05	0.866593853663678	False	6133	3106	1.0	cellular component organization						
+musa	24	Cluster_14	14	pIFC-005	45.89890981605542	-0.279978394176619	family_sqdist_q95	7.527443569898368	family_cosine_q05	0.9078344241201703	False	6133	3106	1.0	cellular component organization						
+musa	24	Cluster_15	15	pIFC-001	32.60058630482014	0.3574802788002514	family_sqdist_q95	4.253556047496305	family_cosine_q05	0.9615920316319498	False	2674	1841					1.0	membrane		
+musa	24	Cluster_15	15	pIFC-002	23.734271119439917	0.26460726118452843	family_sqdist_q95	4.14508709518904	family_cosine_q05	0.9182014111979332	False	2674	1841					1.0	membrane		
+musa	24	Cluster_15	15	pIFC-003	16.798139802573594	0.08763768514649341	family_sqdist_q95	4.043079533223931	family_cosine_q05	0.843377286004496	False	2674	1841					1.0	membrane		
+musa	24	Cluster_15	15	pIFC-004	36.685983183049004	-0.0851181828892008	family_sqdist_q95	8.493359659612661	family_cosine_q05	0.866593853663678	False	2674	1841					1.0	membrane		
+musa	24	Cluster_15	15	pIFC-005	44.59806638964064	-0.0487914902901732	family_sqdist_q95	7.527443569898368	family_cosine_q05	0.9078344241201703	False	2674	1841					1.0	membrane		
+musa	24	Cluster_16	16	pIFC-001	12.665877716907122	0.8811817045057425	family_sqdist_q95	4.253556047496305	family_cosine_q05	0.9615920316319498	False	918	669								
+musa	24	Cluster_16	16	pIFC-002	104.6099395296169	-0.35414700969346447	family_sqdist_q95	4.14508709518904	family_cosine_q05	0.9182014111979332	False	918	669								
+musa	24	Cluster_16	16	pIFC-003	38.6109167316613	0.5652365347761354	family_sqdist_q95	4.043079533223931	family_cosine_q05	0.843377286004496	False	918	669								
+musa	24	Cluster_16	16	pIFC-004	104.14030650443932	-0.27513643295970497	family_sqdist_q95	8.493359659612661	family_cosine_q05	0.866593853663678	False	918	669								
+musa	24	Cluster_16	16	pIFC-005	104.14228120448219	-0.14171835392832136	family_sqdist_q95	7.527443569898368	family_cosine_q05	0.9078344241201703	False	918	669								
+musa	24	Cluster_17	17	pIFC-001	78.45068027085496	-0.09816932855745901	family_sqdist_q95	4.253556047496305	family_cosine_q05	0.9615920316319498	False	1139	886								
+musa	24	Cluster_17	17	pIFC-002	40.750347481088035	0.300070251280999	family_sqdist_q95	4.14508709518904	family_cosine_q05	0.9182014111979332	False	1139	886								
+musa	24	Cluster_17	17	pIFC-003	51.998272497461166	-0.16447963090207074	family_sqdist_q95	4.043079533223931	family_cosine_q05	0.843377286004496	False	1139	886								
+musa	24	Cluster_17	17	pIFC-004	30.887229028526924	0.5011444137202479	family_sqdist_q95	8.493359659612661	family_cosine_q05	0.866593853663678	False	1139	886								
+musa	24	Cluster_17	17	pIFC-005	78.64876069215333	-0.12020004587777762	family_sqdist_q95	7.527443569898368	family_cosine_q05	0.9078344241201703	False	1139	886								
+musa	24	Cluster_18	18	pIFC-001	52.596288921563506	-0.4066505914622537	family_sqdist_q95	4.253556047496305	family_cosine_q05	0.9615920316319498	False	4751	3021								
+musa	24	Cluster_18	18	pIFC-002	21.698581241321772	0.3064856479218537	family_sqdist_q95	4.14508709518904	family_cosine_q05	0.9182014111979332	False	4751	3021								
+musa	24	Cluster_18	18	pIFC-003	18.093659868127865	-0.14889206967035085	family_sqdist_q95	4.043079533223931	family_cosine_q05	0.843377286004496	False	4751	3021								
+musa	24	Cluster_18	18	pIFC-004	26.207548722301457	0.2497442055173566	family_sqdist_q95	8.493359659612661	family_cosine_q05	0.866593853663678	False	4751	3021								
+musa	24	Cluster_18	18	pIFC-005	32.61512528801998	0.3060985715903502	family_sqdist_q95	7.527443569898368	family_cosine_q05	0.9078344241201703	False	4751	3021								
+musa	24	Cluster_19	19	pIFC-001	51.2913659276908	0.0698731434417331	family_sqdist_q95	4.253556047496305	family_cosine_q05	0.9615920316319498	False	1540	1221			1.0	chromatin binding				
+musa	24	Cluster_19	19	pIFC-002	41.404484816758945	-0.004718793545923815	family_sqdist_q95	4.14508709518904	family_cosine_q05	0.9182014111979332	False	1540	1221			1.0	chromatin binding				
+musa	24	Cluster_19	19	pIFC-003	25.087372286925767	0.1381372585339256	family_sqdist_q95	4.043079533223931	family_cosine_q05	0.843377286004496	False	1540	1221			1.0	chromatin binding				
+musa	24	Cluster_19	19	pIFC-004	37.30444624418227	0.1734747033399735	family_sqdist_q95	8.493359659612661	family_cosine_q05	0.866593853663678	False	1540	1221			1.0	chromatin binding				
+musa	24	Cluster_19	19	pIFC-005	56.30228010817117	-0.05249887940235092	family_sqdist_q95	7.527443569898368	family_cosine_q05	0.9078344241201703	False	1540	1221			1.0	chromatin binding				
+musa	24	Cluster_20	20	pIFC-001	22.036878705054317	0.6505383067615595	family_sqdist_q95	4.253556047496305	family_cosine_q05	0.9615920316319498	False	1141	752	1.0	reproductive process			1.0	nucleolus		
+musa	24	Cluster_20	20	pIFC-002	57.21128098532593	-0.24054987102331887	family_sqdist_q95	4.14508709518904	family_cosine_q05	0.9182014111979332	False	1141	752	1.0	reproductive process			1.0	nucleolus		
+musa	24	Cluster_20	20	pIFC-003	7.309300082788166	0.8338620666233661	family_sqdist_q95	4.043079533223931	family_cosine_q05	0.843377286004496	False	1141	752	1.0	reproductive process			1.0	nucleolus		
+musa	24	Cluster_20	20	pIFC-004	59.56679193059481	-0.19606172391707763	family_sqdist_q95	8.493359659612661	family_cosine_q05	0.866593853663678	False	1141	752	1.0	reproductive process			1.0	nucleolus		
+musa	24	Cluster_20	20	pIFC-005	69.88737680449965	-0.19856885185683332	family_sqdist_q95	7.527443569898368	family_cosine_q05	0.9078344241201703	False	1141	752	1.0	reproductive process			1.0	nucleolus		
+musa	24	Cluster_21	21	pIFC-001	51.19837235153581	-0.28178172222776016	family_sqdist_q95	4.253556047496305	family_cosine_q05	0.9615920316319498	False	2788	1618			1.0	protein binding	2.0	cytoskeleton		
+musa	24	Cluster_21	21	pIFC-002	29.78063966373394	-0.022930242123078107	family_sqdist_q95	4.14508709518904	family_cosine_q05	0.9182014111979332	False	2788	1618			1.0	protein binding	2.0	cytoskeleton		
+musa	24	Cluster_21	21	pIFC-003	17.52211201271748	-0.03112309318468069	family_sqdist_q95	4.043079533223931	family_cosine_q05	0.843377286004496	False	2788	1618			1.0	protein binding	2.0	cytoskeleton		
+musa	24	Cluster_21	21	pIFC-004	32.42653878471522	0.021256510033449545	family_sqdist_q95	8.493359659612661	family_cosine_q05	0.866593853663678	False	2788	1618			1.0	protein binding	2.0	cytoskeleton		
+musa	24	Cluster_21	21	pIFC-005	46.975611461494694	-0.18308306673274993	family_sqdist_q95	7.527443569898368	family_cosine_q05	0.9078344241201703	False	2788	1618			1.0	protein binding	2.0	cytoskeleton		
+musa	24	Cluster_22	22	pIFC-001	7.763438834051635	0.9438980522636108	family_sqdist_q95	4.253556047496305	family_cosine_q05	0.9615920316319498	False	1381	948								
+musa	24	Cluster_22	22	pIFC-002	44.89259761939016	-0.18611352707109272	family_sqdist_q95	4.14508709518904	family_cosine_q05	0.9182014111979332	False	1381	948								
+musa	24	Cluster_22	22	pIFC-003	2.5817982974273277	0.907795507138899	family_sqdist_q95	4.043079533223931	family_cosine_q05	0.843377286004496	True	1381	948								
+musa	24	Cluster_22	22	pIFC-004	51.06302274210913	-0.23457058291506805	family_sqdist_q95	8.493359659612661	family_cosine_q05	0.866593853663678	False	1381	948								
+musa	24	Cluster_22	22	pIFC-005	53.29350123768799	-0.06215720785683139	family_sqdist_q95	7.527443569898368	family_cosine_q05	0.9078344241201703	False	1381	948								
+musa	24	Cluster_23	23	pIFC-001	64.09177813696765	0.11125574756371337	family_sqdist_q95	4.253556047496305	family_cosine_q05	0.9615920316319498	False	886	597	2.0	nucleobase-containing compound metabolic process	1.0	RNA binding	1.0	cellular_component		
+musa	24	Cluster_23	23	pIFC-002	74.7485629541803	-0.2846921521724406	family_sqdist_q95	4.14508709518904	family_cosine_q05	0.9182014111979332	False	886	597	2.0	nucleobase-containing compound metabolic process	1.0	RNA binding	1.0	cellular_component		
+musa	24	Cluster_23	23	pIFC-003	43.95024315139692	0.05722539521104401	family_sqdist_q95	4.043079533223931	family_cosine_q05	0.843377286004496	False	886	597	2.0	nucleobase-containing compound metabolic process	1.0	RNA binding	1.0	cellular_component		
+musa	24	Cluster_23	23	pIFC-004	77.0213643354046	-0.2410718428698931	family_sqdist_q95	8.493359659612661	family_cosine_q05	0.866593853663678	False	886	597	2.0	nucleobase-containing compound metabolic process	1.0	RNA binding	1.0	cellular_component		
+musa	24	Cluster_23	23	pIFC-005	46.65122202119885	0.3418537367447139	family_sqdist_q95	7.527443569898368	family_cosine_q05	0.9078344241201703	False	886	597	2.0	nucleobase-containing compound metabolic process	1.0	RNA binding	1.0	cellular_component		
+vvin	30	Cluster_00	0	pIFC-001	71.32229959064169	-0.09839130696992093	family_sqdist_q95	4.253556047496305	family_cosine_q05	0.9615920316319498	False	373	360			4.0	DNA-binding transcription factor activity				
+vvin	30	Cluster_00	0	pIFC-002	34.59506958004832	0.3271781300171322	family_sqdist_q95	4.14508709518904	family_cosine_q05	0.9182014111979332	False	373	360			4.0	DNA-binding transcription factor activity				
+vvin	30	Cluster_00	0	pIFC-003	41.49460264253774	-0.06783401892387164	family_sqdist_q95	4.043079533223931	family_cosine_q05	0.843377286004496	False	373	360			4.0	DNA-binding transcription factor activity				
+vvin	30	Cluster_00	0	pIFC-004	54.88585843747539	0.002774214751181753	family_sqdist_q95	8.493359659612661	family_cosine_q05	0.866593853663678	False	373	360			4.0	DNA-binding transcription factor activity				
+vvin	30	Cluster_00	0	pIFC-005	17.19563231162001	0.7360603533072522	family_sqdist_q95	7.527443569898368	family_cosine_q05	0.9078344241201703	False	373	360			4.0	DNA-binding transcription factor activity				
+vvin	30	Cluster_01	1	pIFC-001	11.600714225366755	0.8626875618487959	family_sqdist_q95	4.253556047496305	family_cosine_q05	0.9615920316319498	False	617	602	2.0	biosynthetic process						
+vvin	30	Cluster_01	1	pIFC-002	89.70737710823079	-0.3279448306399212	family_sqdist_q95	4.14508709518904	family_cosine_q05	0.9182014111979332	False	617	602	2.0	biosynthetic process						
+vvin	30	Cluster_01	1	pIFC-003	31.349868802206167	0.5534177128442274	family_sqdist_q95	4.043079533223931	family_cosine_q05	0.843377286004496	False	617	602	2.0	biosynthetic process						
+vvin	30	Cluster_01	1	pIFC-004	87.55526988968535	-0.2206941061758959	family_sqdist_q95	8.493359659612661	family_cosine_q05	0.866593853663678	False	617	602	2.0	biosynthetic process						
+vvin	30	Cluster_01	1	pIFC-005	96.9791998749058	-0.20071957781126842	family_sqdist_q95	7.527443569898368	family_cosine_q05	0.9078344241201703	False	617	602	2.0	biosynthetic process						
+vvin	30	Cluster_02	2	pIFC-001	64.2808228035848	-0.03875166481250845	family_sqdist_q95	4.253556047496305	family_cosine_q05	0.9615920316319498	False	506	465			2.0	lipid binding				
+vvin	30	Cluster_02	2	pIFC-002	69.63992267723482	-0.44323775085034844	family_sqdist_q95	4.14508709518904	family_cosine_q05	0.9182014111979332	False	506	465			2.0	lipid binding				
+vvin	30	Cluster_02	2	pIFC-003	44.4920707051227	-0.2536342520737543	family_sqdist_q95	4.043079533223931	family_cosine_q05	0.843377286004496	False	506	465			2.0	lipid binding				
+vvin	30	Cluster_02	2	pIFC-004	50.1828220461917	0.034516764202596285	family_sqdist_q95	8.493359659612661	family_cosine_q05	0.866593853663678	False	506	465			2.0	lipid binding				
+vvin	30	Cluster_02	2	pIFC-005	84.21410611763318	-0.3939885762948428	family_sqdist_q95	7.527443569898368	family_cosine_q05	0.9078344241201703	False	506	465			2.0	lipid binding				
+vvin	30	Cluster_03	3	pIFC-001	31.53486737916586	0.5268175374515749	family_sqdist_q95	4.253556047496305	family_cosine_q05	0.9615920316319498	False	240	239								
+vvin	30	Cluster_03	3	pIFC-002	48.93734408138477	0.0668539235049063	family_sqdist_q95	4.14508709518904	family_cosine_q05	0.9182014111979332	False	240	239								
+vvin	30	Cluster_03	3	pIFC-003	26.385977902060983	0.3832425590718532	family_sqdist_q95	4.043079533223931	family_cosine_q05	0.843377286004496	False	240	239								
+vvin	30	Cluster_03	3	pIFC-004	53.16117726338315	0.05305829125472958	family_sqdist_q95	8.493359659612661	family_cosine_q05	0.866593853663678	False	240	239								
+vvin	30	Cluster_03	3	pIFC-005	67.21385198720805	-0.03648976568098707	family_sqdist_q95	7.527443569898368	family_cosine_q05	0.9078344241201703	False	240	239								
+vvin	30	Cluster_04	4	pIFC-001	19.107980882913758	0.743816663965865	family_sqdist_q95	4.253556047496305	family_cosine_q05	0.9615920316319498	False	291	289							1.0	Ubiquitin mediated proteolysis
+vvin	30	Cluster_04	4	pIFC-002	69.30910359318524	-0.14164324134100495	family_sqdist_q95	4.14508709518904	family_cosine_q05	0.9182014111979332	False	291	289							1.0	Ubiquitin mediated proteolysis
+vvin	30	Cluster_04	4	pIFC-003	34.01320439454881	0.3581757734148088	family_sqdist_q95	4.043079533223931	family_cosine_q05	0.843377286004496	False	291	289							1.0	Ubiquitin mediated proteolysis
+vvin	30	Cluster_04	4	pIFC-004	79.43963672452932	-0.23213535975473246	family_sqdist_q95	8.493359659612661	family_cosine_q05	0.866593853663678	False	291	289							1.0	Ubiquitin mediated proteolysis
+vvin	30	Cluster_04	4	pIFC-005	77.33580619702174	-0.05431227941869237	family_sqdist_q95	7.527443569898368	family_cosine_q05	0.9078344241201703	False	291	289							1.0	Ubiquitin mediated proteolysis
+vvin	30	Cluster_05	5	pIFC-001	3.628922817109714	0.954444426561735	family_sqdist_q95	4.253556047496305	family_cosine_q05	0.9615920316319498	False	221	221	1.0	cellular component organization					1.0	ATP-dependent chromatin remodeling
+vvin	30	Cluster_05	5	pIFC-002	71.72342621774585	-0.1221279100775741	family_sqdist_q95	4.14508709518904	family_cosine_q05	0.9182014111979332	False	221	221	1.0	cellular component organization					1.0	ATP-dependent chromatin remodeling
+vvin	30	Cluster_05	5	pIFC-003	17.63153437187167	0.8033879652582179	family_sqdist_q95	4.043079533223931	family_cosine_q05	0.843377286004496	False	221	221	1.0	cellular component organization					1.0	ATP-dependent chromatin remodeling
+vvin	30	Cluster_05	5	pIFC-004	81.5729879599862	-0.20567289842908357	family_sqdist_q95	8.493359659612661	family_cosine_q05	0.866593853663678	False	221	221	1.0	cellular component organization					1.0	ATP-dependent chromatin remodeling
+vvin	30	Cluster_05	5	pIFC-005	84.48014279715231	-0.10286255932037368	family_sqdist_q95	7.527443569898368	family_cosine_q05	0.9078344241201703	False	221	221	1.0	cellular component organization					1.0	ATP-dependent chromatin remodeling
+vvin	30	Cluster_06	6	pIFC-001	21.917383561633134	0.6585830464257464	family_sqdist_q95	4.253556047496305	family_cosine_q05	0.9615920316319498	False	345	335			1.0	catalytic activity	1.0	nucleolus	1.0	Nucleotide excision repair
+vvin	30	Cluster_06	6	pIFC-002	58.16335555252048	-0.20940876650846554	family_sqdist_q95	4.14508709518904	family_cosine_q05	0.9182014111979332	False	345	335			1.0	catalytic activity	1.0	nucleolus	1.0	Nucleotide excision repair
+vvin	30	Cluster_06	6	pIFC-003	7.541411878969321	0.8522487679146499	family_sqdist_q95	4.043079533223931	family_cosine_q05	0.843377286004496	False	345	335			1.0	catalytic activity	1.0	nucleolus	1.0	Nucleotide excision repair
+vvin	30	Cluster_06	6	pIFC-004	60.099495461327805	-0.16014876413069506	family_sqdist_q95	8.493359659612661	family_cosine_q05	0.866593853663678	False	345	335			1.0	catalytic activity	1.0	nucleolus	1.0	Nucleotide excision repair
+vvin	30	Cluster_06	6	pIFC-005	70.94025071256479	-0.17492593066564738	family_sqdist_q95	7.527443569898368	family_cosine_q05	0.9078344241201703	False	345	335			1.0	catalytic activity	1.0	nucleolus	1.0	Nucleotide excision repair
+vvin	30	Cluster_07	7	pIFC-001	23.86227919886505	0.6478633317546382	family_sqdist_q95	4.253556047496305	family_cosine_q05	0.9615920316319498	False	865	832	2.0	nucleobase-containing compound metabolic process	2.0	structural molecule activity	2.0	nucleolus	2.0	Ribosome biogenesis in eukaryotes
+vvin	30	Cluster_07	7	pIFC-002	71.6564943885823	-0.3444940178019743	family_sqdist_q95	4.14508709518904	family_cosine_q05	0.9182014111979332	False	865	832	2.0	nucleobase-containing compound metabolic process	2.0	structural molecule activity	2.0	nucleolus	2.0	Ribosome biogenesis in eukaryotes
+vvin	30	Cluster_07	7	pIFC-003	19.55465591805043	0.5900832719179414	family_sqdist_q95	4.043079533223931	family_cosine_q05	0.843377286004496	False	865	832	2.0	nucleobase-containing compound metabolic process	2.0	structural molecule activity	2.0	nucleolus	2.0	Ribosome biogenesis in eukaryotes
+vvin	30	Cluster_07	7	pIFC-004	68.1611830169945	-0.19362131009295264	family_sqdist_q95	8.493359659612661	family_cosine_q05	0.866593853663678	False	865	832	2.0	nucleobase-containing compound metabolic process	2.0	structural molecule activity	2.0	nucleolus	2.0	Ribosome biogenesis in eukaryotes
+vvin	30	Cluster_07	7	pIFC-005	84.2973827322242	-0.28149403929289574	family_sqdist_q95	7.527443569898368	family_cosine_q05	0.9078344241201703	False	865	832	2.0	nucleobase-containing compound metabolic process	2.0	structural molecule activity	2.0	nucleolus	2.0	Ribosome biogenesis in eukaryotes
+vvin	30	Cluster_08	8	pIFC-001	73.05045675813288	-0.2585209485456862	family_sqdist_q95	4.253556047496305	family_cosine_q05	0.9615920316319498	False	912	841	1.0	DNA metabolic process	1.0	molecular_function	2.0	membrane		
+vvin	30	Cluster_08	8	pIFC-002	34.51037869655647	0.23018483473903337	family_sqdist_q95	4.14508709518904	family_cosine_q05	0.9182014111979332	False	912	841	1.0	DNA metabolic process	1.0	molecular_function	2.0	membrane		
+vvin	30	Cluster_08	8	pIFC-003	39.839223600279794	-0.23419998296070713	family_sqdist_q95	4.043079533223931	family_cosine_q05	0.843377286004496	False	912	841	1.0	DNA metabolic process	1.0	molecular_function	2.0	membrane		
+vvin	30	Cluster_08	8	pIFC-004	1.8926540590540382	0.967791581324435	family_sqdist_q95	8.493359659612661	family_cosine_q05	0.866593853663678	True	912	841	1.0	DNA metabolic process	1.0	molecular_function	2.0	membrane		
+vvin	30	Cluster_08	8	pIFC-005	68.98002012613514	-0.21166727228589644	family_sqdist_q95	7.527443569898368	family_cosine_q05	0.9078344241201703	False	912	841	1.0	DNA metabolic process	1.0	molecular_function	2.0	membrane		
+vvin	30	Cluster_09	9	pIFC-001	59.59068331695916	-0.12701402300207806	family_sqdist_q95	4.253556047496305	family_cosine_q05	0.9615920316319498	False	681	663								
+vvin	30	Cluster_09	9	pIFC-002	20.40347674205375	0.4939282096706362	family_sqdist_q95	4.14508709518904	family_cosine_q05	0.9182014111979332	False	681	663								
+vvin	30	Cluster_09	9	pIFC-003	31.153367267440046	-0.1369833946733764	family_sqdist_q95	4.043079533223931	family_cosine_q05	0.843377286004496	False	681	663								
+vvin	30	Cluster_09	9	pIFC-004	37.16197468174311	0.14843715103835708	family_sqdist_q95	8.493359659612661	family_cosine_q05	0.866593853663678	False	681	663								
+vvin	30	Cluster_09	9	pIFC-005	49.25473583607618	0.059341010021382284	family_sqdist_q95	7.527443569898368	family_cosine_q05	0.9078344241201703	False	681	663								
+vvin	30	Cluster_10	10	pIFC-001	83.5673544433069	-0.09401010248862031	family_sqdist_q95	4.253556047496305	family_cosine_q05	0.9615920316319498	False	496	468							2.0	Spliceosome
+vvin	30	Cluster_10	10	pIFC-002	42.84632472060658	0.3275330069892588	family_sqdist_q95	4.14508709518904	family_cosine_q05	0.9182014111979332	False	496	468							2.0	Spliceosome
+vvin	30	Cluster_10	10	pIFC-003	56.225637874012556	-0.1366333007088984	family_sqdist_q95	4.043079533223931	family_cosine_q05	0.843377286004496	False	496	468							2.0	Spliceosome
+vvin	30	Cluster_10	10	pIFC-004	32.90215696698216	0.5134328913903512	family_sqdist_q95	8.493359659612661	family_cosine_q05	0.866593853663678	False	496	468							2.0	Spliceosome
+vvin	30	Cluster_10	10	pIFC-005	79.94192318194399	-0.06371915314920848	family_sqdist_q95	7.527443569898368	family_cosine_q05	0.9078344241201703	False	496	468							2.0	Spliceosome
+vvin	30	Cluster_11	11	pIFC-001	32.197347401363885	0.3758579929121301	family_sqdist_q95	4.253556047496305	family_cosine_q05	0.9615920316319498	False	1435	1346	1.0	circadian rhythm	1.0	DNA-binding transcription factor activity				
+vvin	30	Cluster_11	11	pIFC-002	28.04237719843891	0.13155769347291274	family_sqdist_q95	4.14508709518904	family_cosine_q05	0.9182014111979332	False	1435	1346	1.0	circadian rhythm	1.0	DNA-binding transcription factor activity				
+vvin	30	Cluster_11	11	pIFC-003	16.985064963936413	0.12965157956193066	family_sqdist_q95	4.043079533223931	family_cosine_q05	0.843377286004496	False	1435	1346	1.0	circadian rhythm	1.0	DNA-binding transcription factor activity				
+vvin	30	Cluster_11	11	pIFC-004	42.02438921730468	-0.22003406040596887	family_sqdist_q95	8.493359659612661	family_cosine_q05	0.866593853663678	False	1435	1346	1.0	circadian rhythm	1.0	DNA-binding transcription factor activity				
+vvin	30	Cluster_11	11	pIFC-005	38.605179972615005	0.16071331910627337	family_sqdist_q95	7.527443569898368	family_cosine_q05	0.9078344241201703	False	1435	1346	1.0	circadian rhythm	1.0	DNA-binding transcription factor activity				
+vvin	30	Cluster_12	12	pIFC-001	128.65852681330858	-0.02842967287035314	family_sqdist_q95	4.253556047496305	family_cosine_q05	0.9615920316319498	False	81	19								
+vvin	30	Cluster_12	12	pIFC-002	113.09596554578299	-0.014963513768920376	family_sqdist_q95	4.14508709518904	family_cosine_q05	0.9182014111979332	False	81	19								
+vvin	30	Cluster_12	12	pIFC-003	100.29472165686643	-0.012488263939796103	family_sqdist_q95	4.043079533223931	family_cosine_q05	0.843377286004496	False	81	19								
+vvin	30	Cluster_12	12	pIFC-004	147.31122012919914	-0.3254108765572981	family_sqdist_q95	8.493359659612661	family_cosine_q05	0.866593853663678	False	81	19								
+vvin	30	Cluster_12	12	pIFC-005	97.95122656157587	0.2329846484124814	family_sqdist_q95	7.527443569898368	family_cosine_q05	0.9078344241201703	False	81	19								
+vvin	30	Cluster_13	13	pIFC-001	55.29161784270399	0.36742582423347536	family_sqdist_q95	4.253556047496305	family_cosine_q05	0.9615920316319498	False	240	234	2.0	nucleobase-containing compound metabolic process	2.0	nucleic acid binding			1.0	Spliceosome
+vvin	30	Cluster_13	13	pIFC-002	100.5472373448087	-0.40052825349513493	family_sqdist_q95	4.14508709518904	family_cosine_q05	0.9182014111979332	False	240	234	2.0	nucleobase-containing compound metabolic process	2.0	nucleic acid binding			1.0	Spliceosome
+vvin	30	Cluster_13	13	pIFC-003	53.091588963192066	0.1669057218199165	family_sqdist_q95	4.043079533223931	family_cosine_q05	0.843377286004496	False	240	234	2.0	nucleobase-containing compound metabolic process	2.0	nucleic acid binding			1.0	Spliceosome
+vvin	30	Cluster_13	13	pIFC-004	104.69469272788268	-0.37796182419730034	family_sqdist_q95	8.493359659612661	family_cosine_q05	0.866593853663678	False	240	234	2.0	nucleobase-containing compound metabolic process	2.0	nucleic acid binding			1.0	Spliceosome
+vvin	30	Cluster_13	13	pIFC-005	76.57033157726566	0.1072796644395673	family_sqdist_q95	7.527443569898368	family_cosine_q05	0.9078344241201703	False	240	234	2.0	nucleobase-containing compound metabolic process	2.0	nucleic acid binding			1.0	Spliceosome
+vvin	30	Cluster_14	14	pIFC-001	55.61521171466652	-0.4184741664873827	family_sqdist_q95	4.253556047496305	family_cosine_q05	0.9615920316319498	False	1357	1243			2.0	structural molecule activity				
+vvin	30	Cluster_14	14	pIFC-002	32.091961070745946	-0.11169201169604899	family_sqdist_q95	4.14508709518904	family_cosine_q05	0.9182014111979332	False	1357	1243			2.0	structural molecule activity				
+vvin	30	Cluster_14	14	pIFC-003	22.64036002277695	-0.33050886370832694	family_sqdist_q95	4.043079533223931	family_cosine_q05	0.843377286004496	False	1357	1243			2.0	structural molecule activity				
+vvin	30	Cluster_14	14	pIFC-004	31.697667870471527	0.05703378349558849	family_sqdist_q95	8.493359659612661	family_cosine_q05	0.866593853663678	False	1357	1243			2.0	structural molecule activity				
+vvin	30	Cluster_14	14	pIFC-005	48.006392770471706	-0.20855834210634513	family_sqdist_q95	7.527443569898368	family_cosine_q05	0.9078344241201703	False	1357	1243			2.0	structural molecule activity				
+vvin	30	Cluster_15	15	pIFC-001	22.190873293603968	0.6967258409680512	family_sqdist_q95	4.253556047496305	family_cosine_q05	0.9615920316319498	False	997	965								
+vvin	30	Cluster_15	15	pIFC-002	34.39758125982546	-0.20094237473667917	family_sqdist_q95	4.14508709518904	family_cosine_q05	0.9182014111979332	False	997	965								
+vvin	30	Cluster_15	15	pIFC-003	6.120287382817042	0.676368186952419	family_sqdist_q95	4.043079533223931	family_cosine_q05	0.843377286004496	False	997	965								
+vvin	30	Cluster_15	15	pIFC-004	35.607777710451	-0.08971632725143883	family_sqdist_q95	8.493359659612661	family_cosine_q05	0.866593853663678	False	997	965								
+vvin	30	Cluster_15	15	pIFC-005	48.27527132163338	-0.2108407967305837	family_sqdist_q95	7.527443569898368	family_cosine_q05	0.9078344241201703	False	997	965								
+vvin	30	Cluster_16	16	pIFC-001	96.26837270185432	-0.1449194771974421	family_sqdist_q95	4.253556047496305	family_cosine_q05	0.9615920316319498	False	185	176	2.0	nucleobase-containing compound metabolic process	2.0	nucleic acid binding			1.0	mRNA surveillance pathway
+vvin	30	Cluster_16	16	pIFC-002	63.92446829845378	0.09885710531294196	family_sqdist_q95	4.14508709518904	family_cosine_q05	0.9182014111979332	False	185	176	2.0	nucleobase-containing compound metabolic process	2.0	nucleic acid binding			1.0	mRNA surveillance pathway
+vvin	30	Cluster_16	16	pIFC-003	64.38015726687689	-0.13324106323424786	family_sqdist_q95	4.043079533223931	family_cosine_q05	0.843377286004496	False	185	176	2.0	nucleobase-containing compound metabolic process	2.0	nucleic acid binding			1.0	mRNA surveillance pathway
+vvin	30	Cluster_16	16	pIFC-004	88.72237259051487	-0.2031054391070552	family_sqdist_q95	8.493359659612661	family_cosine_q05	0.866593853663678	False	185	176	2.0	nucleobase-containing compound metabolic process	2.0	nucleic acid binding			1.0	mRNA surveillance pathway
+vvin	30	Cluster_16	16	pIFC-005	2.275540345788082	0.9815728427186795	family_sqdist_q95	7.527443569898368	family_cosine_q05	0.9078344241201703	True	185	176	2.0	nucleobase-containing compound metabolic process	2.0	nucleic acid binding			1.0	mRNA surveillance pathway
+vvin	30	Cluster_17	17	pIFC-001	80.47362334947192	-0.29114829778973716	family_sqdist_q95	4.253556047496305	family_cosine_q05	0.9615920316319498	False	504	422	1.0	nucleobase-containing compound metabolic process	1.0	transcription regulator activity				
+vvin	30	Cluster_17	17	pIFC-002	1.2330711187468415	0.9756546702801449	family_sqdist_q95	4.14508709518904	family_cosine_q05	0.9182014111979332	True	504	422	1.0	nucleobase-containing compound metabolic process	1.0	transcription regulator activity				
+vvin	30	Cluster_17	17	pIFC-003	44.50931712503841	-0.23186902127067271	family_sqdist_q95	4.043079533223931	family_cosine_q05	0.843377286004496	False	504	422	1.0	nucleobase-containing compound metabolic process	1.0	transcription regulator activity				
+vvin	30	Cluster_17	17	pIFC-004	36.556108686819094	0.3054139237051311	family_sqdist_q95	8.493359659612661	family_cosine_q05	0.866593853663678	False	504	422	1.0	nucleobase-containing compound metabolic process	1.0	transcription regulator activity				
+vvin	30	Cluster_17	17	pIFC-005	55.90803178953999	0.08986297968963082	family_sqdist_q95	7.527443569898368	family_cosine_q05	0.9078344241201703	False	504	422	1.0	nucleobase-containing compound metabolic process	1.0	transcription regulator activity				
+vvin	30	Cluster_18	18	pIFC-001	28.791266557708237	0.5688596186590698	family_sqdist_q95	4.253556047496305	family_cosine_q05	0.9615920316319498	False	219	218					1.0	ribosome		
+vvin	30	Cluster_18	18	pIFC-002	50.72677176470402	0.03326131701148098	family_sqdist_q95	4.14508709518904	family_cosine_q05	0.9182014111979332	False	219	218					1.0	ribosome		
+vvin	30	Cluster_18	18	pIFC-003	23.008089135842557	0.47775261903084787	family_sqdist_q95	4.043079533223931	family_cosine_q05	0.843377286004496	False	219	218					1.0	ribosome		
+vvin	30	Cluster_18	18	pIFC-004	68.818769215314	-0.2251478456082356	family_sqdist_q95	8.493359659612661	family_cosine_q05	0.866593853663678	False	219	218					1.0	ribosome		
+vvin	30	Cluster_18	18	pIFC-005	34.523043087946846	0.47066006871870253	family_sqdist_q95	7.527443569898368	family_cosine_q05	0.9078344241201703	False	219	218					1.0	ribosome		
+vvin	30	Cluster_19	19	pIFC-001	47.30015157866793	-0.15749671309712865	family_sqdist_q95	4.253556047496305	family_cosine_q05	0.9615920316319498	False	2448	2108								
+vvin	30	Cluster_19	19	pIFC-002	31.35706492439519	-0.09938214029739706	family_sqdist_q95	4.14508709518904	family_cosine_q05	0.9182014111979332	False	2448	2108								
+vvin	30	Cluster_19	19	pIFC-003	18.151566724112122	-0.08214291060736882	family_sqdist_q95	4.043079533223931	family_cosine_q05	0.843377286004496	False	2448	2108								
+vvin	30	Cluster_19	19	pIFC-004	32.804876207630755	-0.0007407477465094905	family_sqdist_q95	8.493359659612661	family_cosine_q05	0.866593853663678	False	2448	2108								
+vvin	30	Cluster_19	19	pIFC-005	53.60293394903472	-0.42479927541793194	family_sqdist_q95	7.527443569898368	family_cosine_q05	0.9078344241201703	False	2448	2108								
+vvin	30	Cluster_20	20	pIFC-001	40.04811668142168	0.057145255856036074	family_sqdist_q95	4.253556047496305	family_cosine_q05	0.9615920316319498	False	1389	1284								
+vvin	30	Cluster_20	20	pIFC-002	33.391851340007904	-0.2726100066288382	family_sqdist_q95	4.14508709518904	family_cosine_q05	0.9182014111979332	False	1389	1284								
+vvin	30	Cluster_20	20	pIFC-003	8.545476110887652	0.5024854416608497	family_sqdist_q95	4.043079533223931	family_cosine_q05	0.843377286004496	False	1389	1284								
+vvin	30	Cluster_20	20	pIFC-004	36.736897988897866	-0.2363225711935696	family_sqdist_q95	8.493359659612661	family_cosine_q05	0.866593853663678	False	1389	1284								
+vvin	30	Cluster_20	20	pIFC-005	40.48494235082714	-0.008099529308615327	family_sqdist_q95	7.527443569898368	family_cosine_q05	0.9078344241201703	False	1389	1284								
+vvin	30	Cluster_21	21	pIFC-001	61.89643379174769	-0.21884451926036502	family_sqdist_q95	4.253556047496305	family_cosine_q05	0.9615920316319498	False	623	594								
+vvin	30	Cluster_21	21	pIFC-002	31.381355584675795	0.17984046083231797	family_sqdist_q95	4.14508709518904	family_cosine_q05	0.9182014111979332	False	623	594								
+vvin	30	Cluster_21	21	pIFC-003	27.974996032083773	-0.08460515657790267	family_sqdist_q95	4.043079533223931	family_cosine_q05	0.843377286004496	False	623	594								
+vvin	30	Cluster_21	21	pIFC-004	45.571810011350884	-0.09589487171748287	family_sqdist_q95	8.493359659612661	family_cosine_q05	0.866593853663678	False	623	594								
+vvin	30	Cluster_21	21	pIFC-005	26.555791190926882	0.5223826739945276	family_sqdist_q95	7.527443569898368	family_cosine_q05	0.9078344241201703	False	623	594								
+vvin	30	Cluster_22	22	pIFC-001	34.84659867366065	0.3830989776610316	family_sqdist_q95	4.253556047496305	family_cosine_q05	0.9615920316319498	False	550	536								
+vvin	30	Cluster_22	22	pIFC-002	34.220833587121284	0.15518769547811284	family_sqdist_q95	4.14508709518904	family_cosine_q05	0.9182014111979332	False	550	536								
+vvin	30	Cluster_22	22	pIFC-003	26.124291247952844	0.07478170073517607	family_sqdist_q95	4.043079533223931	family_cosine_q05	0.843377286004496	False	550	536								
+vvin	30	Cluster_22	22	pIFC-004	48.66104702545002	-0.10553299155583039	family_sqdist_q95	8.493359659612661	family_cosine_q05	0.866593853663678	False	550	536								
+vvin	30	Cluster_22	22	pIFC-005	52.59580217418648	0.0051675375000740905	family_sqdist_q95	7.527443569898368	family_cosine_q05	0.9078344241201703	False	550	536								
+vvin	30	Cluster_23	23	pIFC-001	15.596066091513412	0.7651525786520504	family_sqdist_q95	4.253556047496305	family_cosine_q05	0.9615920316319498	False	636	625			1.0	chromatin binding				
+vvin	30	Cluster_23	23	pIFC-002	48.052051415816116	-0.1746540860589745	family_sqdist_q95	4.14508709518904	family_cosine_q05	0.9182014111979332	False	636	625			1.0	chromatin binding				
+vvin	30	Cluster_23	23	pIFC-003	4.365447030228606	0.8696664833066198	family_sqdist_q95	4.043079533223931	family_cosine_q05	0.843377286004496	False	636	625			1.0	chromatin binding				
+vvin	30	Cluster_23	23	pIFC-004	55.15340335772046	-0.23981573002470016	family_sqdist_q95	8.493359659612661	family_cosine_q05	0.866593853663678	False	636	625			1.0	chromatin binding				
+vvin	30	Cluster_23	23	pIFC-005	51.2317535729375	0.04338580924062807	family_sqdist_q95	7.527443569898368	family_cosine_q05	0.9078344241201703	False	636	625			1.0	chromatin binding				
+vvin	30	Cluster_24	24	pIFC-001	36.369736100983424	0.258801922767799	family_sqdist_q95	4.253556047496305	family_cosine_q05	0.9615920316319498	False	1277	1206	2.0	epigenetic regulation of gene expression	1.0	chromatin binding				
+vvin	30	Cluster_24	24	pIFC-002	28.042717044818442	0.1356623305866873	family_sqdist_q95	4.14508709518904	family_cosine_q05	0.9182014111979332	False	1277	1206	2.0	epigenetic regulation of gene expression	1.0	chromatin binding				
+vvin	30	Cluster_24	24	pIFC-003	13.207110225820092	0.330513200849794	family_sqdist_q95	4.043079533223931	family_cosine_q05	0.843377286004496	False	1277	1206	2.0	epigenetic regulation of gene expression	1.0	chromatin binding				
+vvin	30	Cluster_24	24	pIFC-004	39.540807828355426	-0.13111837186053812	family_sqdist_q95	8.493359659612661	family_cosine_q05	0.866593853663678	False	1277	1206	2.0	epigenetic regulation of gene expression	1.0	chromatin binding				
+vvin	30	Cluster_24	24	pIFC-005	43.85157553693135	0.0127488212056012	family_sqdist_q95	7.527443569898368	family_cosine_q05	0.9078344241201703	False	1277	1206	2.0	epigenetic regulation of gene expression	1.0	chromatin binding				
+vvin	30	Cluster_25	25	pIFC-001	57.09524962119334	-0.43457003597671345	family_sqdist_q95	4.253556047496305	family_cosine_q05	0.9615920316319498	False	2632	2285	1.0	protein modification process	3.0	kinase activity	1.0	cytoplasm	1.0	Motor proteins
+vvin	30	Cluster_25	25	pIFC-002	19.810919800833194	0.4096944239877522	family_sqdist_q95	4.14508709518904	family_cosine_q05	0.9182014111979332	False	2632	2285	1.0	protein modification process	3.0	kinase activity	1.0	cytoplasm	1.0	Motor proteins
+vvin	30	Cluster_25	25	pIFC-003	21.294733002449657	-0.21065007385204715	family_sqdist_q95	4.043079533223931	family_cosine_q05	0.843377286004496	False	2632	2285	1.0	protein modification process	3.0	kinase activity	1.0	cytoplasm	1.0	Motor proteins
+vvin	30	Cluster_25	25	pIFC-004	29.04886431131682	0.172812954801256	family_sqdist_q95	8.493359659612661	family_cosine_q05	0.866593853663678	False	2632	2285	1.0	protein modification process	3.0	kinase activity	1.0	cytoplasm	1.0	Motor proteins
+vvin	30	Cluster_25	25	pIFC-005	30.88104348319027	0.3758878016079169	family_sqdist_q95	7.527443569898368	family_cosine_q05	0.9078344241201703	False	2632	2285	1.0	protein modification process	3.0	kinase activity	1.0	cytoplasm	1.0	Motor proteins
+vvin	30	Cluster_26	26	pIFC-001	50.03237436129108	0.2721029694755199	family_sqdist_q95	4.253556047496305	family_cosine_q05	0.9615920316319498	False	300	297								
+vvin	30	Cluster_26	26	pIFC-002	55.64457112355396	-0.012169254821546481	family_sqdist_q95	4.14508709518904	family_cosine_q05	0.9182014111979332	False	300	297								
+vvin	30	Cluster_26	26	pIFC-003	33.33761509779596	0.2505693377125778	family_sqdist_q95	4.043079533223931	family_cosine_q05	0.843377286004496	False	300	297								
+vvin	30	Cluster_26	26	pIFC-004	56.428646268998975	0.03878757987275457	family_sqdist_q95	8.493359659612661	family_cosine_q05	0.866593853663678	False	300	297								
+vvin	30	Cluster_26	26	pIFC-005	71.59438981935473	-0.06202331303483519	family_sqdist_q95	7.527443569898368	family_cosine_q05	0.9078344241201703	False	300	297								
+vvin	30	Cluster_27	27	pIFC-001	25.38832010505486	0.6180036883046206	family_sqdist_q95	4.253556047496305	family_cosine_q05	0.9615920316319498	False	874	837	5.0	catabolic process			1.0	nuclear envelope	1.0	Protein processing in endoplasmic reticulum
+vvin	30	Cluster_27	27	pIFC-002	74.4407766747948	-0.43727780730946925	family_sqdist_q95	4.14508709518904	family_cosine_q05	0.9182014111979332	False	874	837	5.0	catabolic process			1.0	nuclear envelope	1.0	Protein processing in endoplasmic reticulum
+vvin	30	Cluster_27	27	pIFC-003	27.08597658094036	0.3518032610481424	family_sqdist_q95	4.043079533223931	family_cosine_q05	0.843377286004496	False	874	837	5.0	catabolic process			1.0	nuclear envelope	1.0	Protein processing in endoplasmic reticulum
+vvin	30	Cluster_27	27	pIFC-004	72.63643811117252	-0.3068880503198895	family_sqdist_q95	8.493359659612661	family_cosine_q05	0.866593853663678	False	874	837	5.0	catabolic process			1.0	nuclear envelope	1.0	Protein processing in endoplasmic reticulum
+vvin	30	Cluster_27	27	pIFC-005	75.59343373982524	-0.17671155677512448	family_sqdist_q95	7.527443569898368	family_cosine_q05	0.9078344241201703	False	874	837	5.0	catabolic process			1.0	nuclear envelope	1.0	Protein processing in endoplasmic reticulum
+vvin	30	Cluster_28	28	pIFC-001	67.70516913332533	-0.027910114659123318	family_sqdist_q95	4.253556047496305	family_cosine_q05	0.9615920316319498	False	484	455	2.0	nucleobase-containing compound metabolic process	2.0	nucleic acid binding	2.0	nucleoplasm	1.0	Spliceosome
+vvin	30	Cluster_28	28	pIFC-002	63.79666220604414	-0.22307019164937653	family_sqdist_q95	4.14508709518904	family_cosine_q05	0.9182014111979332	False	484	455	2.0	nucleobase-containing compound metabolic process	2.0	nucleic acid binding	2.0	nucleoplasm	1.0	Spliceosome
+vvin	30	Cluster_28	28	pIFC-003	40.02759895397425	-0.0011550463999532078	family_sqdist_q95	4.043079533223931	family_cosine_q05	0.843377286004496	False	484	455	2.0	nucleobase-containing compound metabolic process	2.0	nucleic acid binding	2.0	nucleoplasm	1.0	Spliceosome
+vvin	30	Cluster_28	28	pIFC-004	64.70214027897849	-0.15695712748988086	family_sqdist_q95	8.493359659612661	family_cosine_q05	0.866593853663678	False	484	455	2.0	nucleobase-containing compound metabolic process	2.0	nucleic acid binding	2.0	nucleoplasm	1.0	Spliceosome
+vvin	30	Cluster_28	28	pIFC-005	37.824107758645425	0.4174403275989195	family_sqdist_q95	7.527443569898368	family_cosine_q05	0.9078344241201703	False	484	455	2.0	nucleobase-containing compound metabolic process	2.0	nucleic acid binding	2.0	nucleoplasm	1.0	Spliceosome
+vvin	30	Cluster_29	29	pIFC-001	47.69714085995891	-0.024889077767593613	family_sqdist_q95	4.253556047496305	family_cosine_q05	0.9615920316319498	False	1019	991								
+vvin	30	Cluster_29	29	pIFC-002	29.34443944190269	0.12431468046997388	family_sqdist_q95	4.14508709518904	family_cosine_q05	0.9182014111979332	False	1019	991								
+vvin	30	Cluster_29	29	pIFC-003	18.112244368458402	0.13206605775789526	family_sqdist_q95	4.043079533223931	family_cosine_q05	0.843377286004496	False	1019	991								
+vvin	30	Cluster_29	29	pIFC-004	23.093698541879693	0.4231953314344868	family_sqdist_q95	8.493359659612661	family_cosine_q05	0.866593853663678	False	1019	991								
+vvin	30	Cluster_29	29	pIFC-005	46.44744079322737	-0.024812529363948375	family_sqdist_q95	7.527443569898368	family_cosine_q05	0.9078344241201703	False	1019	991								

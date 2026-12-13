@@ -1,0 +1,18 @@
+panel_id	scientific_name	broad_clade	fine_clade	tree_note
+mpoly	Marchantia polymorpha	bryophyte	marchantiophyta_terminal	liverwort singleton
+ppatens	Physcomitrium patens	bryophyte	bryophyta_terminal	moss singleton
+smoell	Selaginella moellendorffii	lycophyte	lycophyta_terminal	lycophyte singleton
+atrich	Amborella trichopoda	basal_angiosperm	amborella_terminal	basal angiosperm singleton
+sbicol	Sorghum bicolor	monocot	pacmad	sister to zmays
+zmays	Zea mays	monocot	pacmad	sister to sbicol
+bdist	Brachypodium distachyon	monocot	pooideae	sister lineage to Triticum/Hordeum within Pooideae block
+taes	Triticum aestivum	monocot	pooideae	sister to hvulg within Pooideae block
+hvulg	Hordeum vulgare	monocot	pooideae	sister to taes within Pooideae block
+osat_jap	Oryza sativa japonica group	monocot	oryza	japonica representative in Oryza block
+osat_zs97	Oryza sativa ZS97	monocot	oryza	indica representative in Oryza block
+stub	Solanum tuberosum	eudicot	solanaceae	sister to slyc
+slyc	Solanum lycopersicum	eudicot	solanaceae	sister to stub
+bnapus	Brassica napus	eudicot	brassicaceae	sister to arath
+arath	Arabidopsis thaliana	eudicot	brassicaceae	sister to bnapus
+mtrunc	Medicago truncatula	eudicot	fabaceae	sister to gmax
+gmax	Glycine max	eudicot	fabaceae	sister to mtrunc

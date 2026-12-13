@@ -1,0 +1,6 @@
+pifc_id	community_id	evidence_tier	table_order	species_n	broad_clade_n	go_cladeaware_convergent_n	bootstrap_best_match_jaccard_mean	duplicate_burden
+pIFC-001	P17_cos09_res15_C013	strong_pIFC	1	15	5	2	0.7378245576233193	0.0
+pIFC-002	P17_cos09_res15_C012	supported_pIFC	2	15	5	1	0.9644444444444444	0.0
+pIFC-003	P17_cos09_res15_C010	supported_pIFC	3	15	5	1	0.716003787878788	0.1176470588235294
+pIFC-004	P17_cos09_res15_C015	supported_pIFC	4	13	5	1	0.8540422077922079	0.0714285714285714
+pIFC-005	P17_cos09_res15_C016	supported_pIFC	5	13	4	1	0.8989297385620916	0.0714285714285714
