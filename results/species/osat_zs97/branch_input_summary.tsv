@@ -1,0 +1,2 @@
+branch_name	row_count	length_min	length_median	length_max	clip_cutoff	feature_count	kmeans_random_states	silhouette_sample_size	result_scope
+relaxed_70_300	7112	70	97.0	300	3.0	90	1,11,21,31,41	5000	formal

@@ -1,0 +1,6 @@
+species	branch_name	stage5_selected_k	stage5_selected_cluster_total	stage5_selected_row_total	stage5_selected_dmin_ge15_fraction	best_stage7_cluster_k	best_stage7_cluster_total	best_stage7_cluster_row_total	best_stage7_cluster_dmin_ge15_fraction	best_stage7_row_k	best_stage7_row_total	best_stage7_row_cluster_total	best_stage7_row_dmin_ge15_fraction	selected_matches_best_cluster	selected_matches_best_row	eligible_candidate_n	final_k_after_stage6_stage7_rule	final_k_significant_cluster_total	final_k_significant_row_total	final_k_dmin_ge15_fraction
+arath	relaxed_70_300	23	45.0	90.0	0.8215314066332515	29	55.0	106.0	0.8077210195158366	29	106.0	55.0	0.8077210195158366	False	False	3	29	55.0	106.0	0.8077210195158366
+bdist	relaxed_70_300	22	24.0	39.0	0.8495508982035929	24	26.0	39.0	0.8347946963216424	24	39.0	26.0	0.8347946963216424	False	False	3	24	26.0	39.0	0.8347946963216424
+mtrunc	relaxed_70_300	24	53.0	80.0	0.8142891859052248	28	56.0	89.0	0.8086998784933171	28	89.0	56.0	0.8086998784933171	False	False	3	28	56.0	89.0	0.8086998784933171
+osat_jap	relaxed_70_300	25	42.0	74.0	0.8648395555000624	30	45.0	73.0	0.8554126607566488	25	74.0	42.0	0.8648395555000624	False	True	3	30	45.0	73.0	0.8554126607566488
+zmays	relaxed_70_300	22	64.0	141.0	0.853781782600441	27	75.0	153.0	0.8454573335475297	24	157.0	69.0	0.8414995691732507	False	False	3	27	75.0	153.0	0.8454573335475297
