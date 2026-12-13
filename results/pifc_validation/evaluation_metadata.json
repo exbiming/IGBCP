@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "at": "2026-10-27T16:20:58.732712+00:00",
+  "input_n": 2000,
+  "positive_n": 1000,
+  "negative_n": 1000,
+  "prediction_reused_n": 0,
+  "native_truth_is_experimental": false,
+  "validation_overlap_allowed": true,
+  "fixed_acceptance_threshold": 0.85,
+  "bootstrap_replicates": 2000,
+  "bootstrap_seed": 20260907,
+  "bootstrap_unit": "matched_pair_id",
+  "threshold_tuned": false
+}

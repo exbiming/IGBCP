@@ -1,0 +1,4 @@
+source_group	stratum	display_name	mode	topk	namespace	evaluable_query_n	hit_n	observed_concordance	bootstrap_95ci_low	bootstrap_95ci_high	uniform_all_cluster_random_expected_concordance	observed_minus_uniform_random	uniform_delta_bootstrap_95ci_low	uniform_delta_bootstrap_95ci_high
+Cross-species sources	tcacao	T. cacao	cross_global	3	combined	2000	1561	0.7805	0.762493197964582	0.797679403284176	0.340367929980334	0.440132070019666	0.424752294840053	0.45556129916761
+Cross-species sources	musa	M. acuminata	cross_global	3	combined	2000	1454	0.727	0.706700166934306	0.746036731275425	0.217734299928512	0.509265700071488	0.489945737509217	0.528151228423396
+Cross-species sources	vvin	V. vinifera	cross_global	3	combined	2000	1748	0.874	0.859949375587994	0.887720829505184	0.326970122781983	0.547029877218017	0.533593137467799	0.560895215112901
