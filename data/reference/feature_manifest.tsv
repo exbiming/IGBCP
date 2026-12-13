@@ -1,0 +1,91 @@
+feature	feature_type	feature_order
+pol-pol	patterning	1
+pol-hyd	patterning	2
+pol-pos	patterning	3
+pol-neg	patterning	4
+pol-aro	patterning	5
+pol-ala	patterning	6
+pol-pro	patterning	7
+pol-gly	patterning	8
+hyd-hyd	patterning	9
+hyd-pos	patterning	10
+hyd-neg	patterning	11
+hyd-aro	patterning	12
+hyd-ala	patterning	13
+hyd-pro	patterning	14
+hyd-gly	patterning	15
+pos-pos	patterning	16
+pos-neg	patterning	17
+pos-aro	patterning	18
+pos-ala	patterning	19
+pos-pro	patterning	20
+pos-gly	patterning	21
+neg-neg	patterning	22
+neg-aro	patterning	23
+neg-ala	patterning	24
+neg-pro	patterning	25
+neg-gly	patterning	26
+aro-aro	patterning	27
+aro-ala	patterning	28
+aro-pro	patterning	29
+aro-gly	patterning	30
+ala-ala	patterning	31
+ala-pro	patterning	32
+ala-gly	patterning	33
+pro-pro	patterning	34
+pro-gly	patterning	35
+gly-gly	patterning	36
+Frac A	compositional	37
+Frac C	compositional	38
+Frac D	compositional	39
+Frac E	compositional	40
+Frac F	compositional	41
+Frac G	compositional	42
+Frac H	compositional	43
+Frac I	compositional	44
+Frac K	compositional	45
+Frac L	compositional	46
+Frac M	compositional	47
+Frac N	compositional	48
+Frac P	compositional	49
+Frac Q	compositional	50
+Frac R	compositional	51
+Frac S	compositional	52
+Frac T	compositional	53
+Frac V	compositional	54
+Frac W	compositional	55
+Frac Y	compositional	56
+Frac K+R	compositional	57
+Frac D+E	compositional	58
+Frac Polar	compositional	59
+Frac Aliphatic	compositional	60
+Frac Aromatic	compositional	61
+R/K Ratio	compositional	62
+E/D Ratio	compositional	63
+Frac Chain Expanding	compositional	64
+FCR	compositional	65
+NCPR	compositional	66
+Hydrophobicity	compositional	67
+Disorder Promoting	compositional	68
+Iso point	compositional	69
+PPII	compositional	70
+A Patch	compositional	71
+C Patch	compositional	72
+D Patch	compositional	73
+E Patch	compositional	74
+F Patch	compositional	75
+G Patch	compositional	76
+H Patch	compositional	77
+I Patch	compositional	78
+K Patch	compositional	79
+L Patch	compositional	80
+M Patch	compositional	81
+N Patch	compositional	82
+P Patch	compositional	83
+Q Patch	compositional	84
+R Patch	compositional	85
+S Patch	compositional	86
+T Patch	compositional	87
+V Patch	compositional	88
+Y Patch	compositional	89
+RG Frac	compositional	90

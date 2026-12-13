@@ -1,0 +1,18 @@
+panel_id	display_name	scientific_label	stage2_input_path	server_stage3_species_dir
+arath	拟南芥	Arabidopsis thaliana	./result/species/group1_rel62_mobidblite4/arath/clean_main_idrs.tsv	./result/species/stage3_90d/arath
+osat_jap	粳稻	Oryza sativa japonica group	./result/species/group1_rel62_mobidblite4/osat_jap/clean_main_idrs.tsv	./result/species/stage3_90d/osat_jap
+zmays	玉米	Zea mays	./result/species/group1_rel62_mobidblite4/zmays/clean_main_idrs.tsv	./result/species/stage3_90d/zmays
+bdist	短柄草	Brachypodium distachyon	./result/species/group1_rel62_mobidblite4/bdist/clean_main_idrs.tsv	./result/species/stage3_90d/bdist
+mtrunc	蒺藜苜蓿	Medicago truncatula	./result/species/group1_rel62_mobidblite4/mtrunc/clean_main_idrs.tsv	./result/species/stage3_90d/mtrunc
+mpoly	地钱	Marchantia polymorpha	./result/species/group2_rel62_mobidblite4/mpoly/clean_main_idrs.tsv	./result/species/stage3_90d/mpoly
+ppatens	苔藓	Physcomitrium patens	./result/species/group2_rel62_mobidblite4/ppatens/clean_main_idrs.tsv	./result/species/stage3_90d/ppatens
+smoell	卷柏	Selaginella moellendorffii	./result/species/group2_rel62_mobidblite4/smoell/clean_main_idrs.tsv	./result/species/stage3_90d/smoell
+atrich	无油樟	Amborella trichopoda	./result/species/group2_rel62_mobidblite4/atrich/clean_main_idrs.tsv	./result/species/stage3_90d/atrich
+bnapus	油菜	Brassica napus	./result/species/group3_rel62_mobidblite4/bnapus/clean_main_idrs.tsv	./result/species/stage3_90d/bnapus
+sbicol	高粱	Sorghum bicolor	./result/species/group3_rel62_mobidblite4/sbicol/clean_main_idrs.tsv	./result/species/stage3_90d/sbicol
+hvulg	大麦	Hordeum vulgare	./result/species/group3_rel62_mobidblite4/hvulg/clean_main_idrs.tsv	./result/species/stage3_90d/hvulg
+osat_zs97	ZS97稻	Oryza sativa ZS97	./result/species/group4_rel62_mobidblite4/osat_zs97/clean_main_idrs.tsv	./result/species/stage3_90d/osat_zs97
+gmax	大豆	Glycine max	./result/species/group5_rel62_mobidblite4/gmax/clean_main_idrs.tsv	./result/species/stage3_90d/gmax
+slyc	番茄	Solanum lycopersicum	./result/species/group5_rel62_mobidblite4/slyc/clean_main_idrs.tsv	./result/species/stage3_90d/slyc
+stub	马铃薯	Solanum tuberosum	./result/species/group5_rel62_mobidblite4/stub/clean_main_idrs.tsv	./result/species/stage3_90d/stub
+taes	小麦	Triticum aestivum	./result/species/group5_rel62_mobidblite4/taes/clean_main_idrs.tsv	./result/species/stage3_90d/taes
