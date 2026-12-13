@@ -1,0 +1,2 @@
+panel_id	display_name	scientific_label	main_source_db	main_release	main_fasta_path
+osat_zs97	ZS97稻	Oryza sativa ZS97	EnsemblPlants_r62	ZS97RS3	./input/fasta_rel62/Oryza_sativa_zs97.ZS97RS3.pep.all.fa.gz

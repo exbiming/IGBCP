@@ -1,0 +1,4 @@
+panel_id	display_name	scientific_label	main_source_db	main_release	main_fasta_path
+bnapus	油菜	Brassica napus	EnsemblPlants_r62	AST_PRJEB5043_v1	./input/fasta_rel62/Brassica_napus.AST_PRJEB5043_v1.pep.all.fa.gz
+sbicol	高粱	Sorghum bicolor	EnsemblPlants_r62	Sorghum_bicolor_NCBIv3	./input/fasta_rel62/Sorghum_bicolor.Sorghum_bicolor_NCBIv3.pep.all.fa.gz
+hvulg	大麦	Hordeum vulgare	EnsemblPlants_r62	MorexV3_pseudomolecules_assembly	./input/fasta_rel62/Hordeum_vulgare.MorexV3_pseudomolecules_assembly.pep.all.fa.gz

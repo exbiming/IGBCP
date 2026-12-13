@@ -1,0 +1,5 @@
+panel_id	display_name	scientific_label	main_source_db	main_release	main_fasta_path
+taes	小麦	Triticum aestivum	EnsemblPlants_r62	IWGSC	./input/fasta_rel62/Triticum_aestivum.IWGSC.pep.all.fa.gz
+gmax	大豆	Glycine max	EnsemblPlants_r62	Glycine_max_v2.1	./input/fasta_rel62/Glycine_max.Glycine_max_v2.1.pep.all.fa.gz
+slyc	番茄	Solanum lycopersicum	EnsemblPlants_r62	SL3.0	./input/fasta_rel62/Solanum_lycopersicum.SL3.0.pep.all.fa.gz
+stub	马铃薯	Solanum tuberosum	EnsemblPlants_r62	SolTub_3.0	./input/fasta_rel62/Solanum_tuberosum.SolTub_3.0.pep.all.fa.gz

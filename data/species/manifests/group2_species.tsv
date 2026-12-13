@@ -1,0 +1,5 @@
+panel_id	display_name	scientific_label	main_source_db	main_release	main_fasta_path
+mpoly	地钱	Marchantia polymorpha	EnsemblPlants_r62	MpTak1_v7.1	./input/fasta_rel62/Marchantia_polymorpha.MpTak1_v7.1.pep.all.fa.gz
+ppatens	苔藓	Physcomitrium patens	EnsemblPlants_r62	Phypa_V3	./input/fasta_rel62/Physcomitrium_patens.Phypa_V3.pep.all.fa.gz
+smoell	卷柏	Selaginella moellendorffii	EnsemblPlants_r62	v1.0	./input/fasta_rel62/Selaginella_moellendorffii.v1.0.pep.all.fa.gz
+atrich	无油樟	Amborella trichopoda	EnsemblPlants_r62	AMTR1.0	./input/fasta_rel62/Amborella_trichopoda.AMTR1.0.pep.all.fa.gz

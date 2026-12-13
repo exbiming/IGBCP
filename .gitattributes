@@ -1,0 +1,7 @@
+# Keep source checksums stable, including original TSV line endings.
+code/** -text
+data/** -text
+results/** -text
+*.md text eol=lf
+*.cff text eol=lf
+.github/** text eol=lf

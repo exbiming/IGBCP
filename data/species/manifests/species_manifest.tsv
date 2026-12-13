@@ -1,0 +1,18 @@
+panel_id	display_name	scientific_label	clade	main_source_db	main_release	main_fasta_path	download_date	isoform_policy
+arath	拟南芥	Arabidopsis thaliana	eudicot	EnsemblPlants_r62	TAIR10	./input/fasta_rel62/Arabidopsis_thaliana.TAIR10.pep.all.fa.gz	2026-03-27	keep_all_downloaded_peptides
+osat_jap	粳稻	Oryza sativa japonica group	monocot	EnsemblPlants_r62	IRGSP-1.0	./input/fasta_rel62/Oryza_sativa.IRGSP-1.0.pep.all.fa.gz	2026-03-27	keep_all_downloaded_peptides
+zmays	玉米	Zea mays	monocot	EnsemblPlants_r62	Zm-B73-REFERENCE-NAM-5.0	./input/fasta_rel62/Zea_mays.Zm-B73-REFERENCE-NAM-5.0.pep.all.fa.gz	2026-03-27	keep_all_downloaded_peptides
+bdist	短柄草	Brachypodium distachyon	monocot	EnsemblPlants_r62	Brachypodium_distachyon_v3.0	./input/fasta_rel62/Brachypodium_distachyon.Brachypodium_distachyon_v3.0.pep.all.fa.gz	2026-03-27	keep_all_downloaded_peptides
+mtrunc	蒺藜苜蓿	Medicago truncatula	eudicot	EnsemblPlants_r62	MtrunA17r5.0_ANR	./input/fasta_rel62/Medicago_truncatula.MtrunA17r5.0_ANR.pep.all.fa.gz	2026-03-27	keep_all_downloaded_peptides
+mpoly	地钱	Marchantia polymorpha	liverwort	EnsemblPlants_r62	MpTak1_v7.1	./input/fasta_rel62/Marchantia_polymorpha.MpTak1_v7.1.pep.all.fa.gz	2026-03-27	keep_all_downloaded_peptides
+ppatens	苔藓	Physcomitrium patens	moss	EnsemblPlants_r62	Phypa_V3	./input/fasta_rel62/Physcomitrium_patens.Phypa_V3.pep.all.fa.gz	2026-03-27	keep_all_downloaded_peptides
+smoell	卷柏	Selaginella moellendorffii	lycophyte	EnsemblPlants_r62	v1.0	./input/fasta_rel62/Selaginella_moellendorffii.v1.0.pep.all.fa.gz	2026-03-27	keep_all_downloaded_peptides
+atrich	无油樟	Amborella trichopoda	basal_angiosperm	EnsemblPlants_r62	AMTR1.0	./input/fasta_rel62/Amborella_trichopoda.AMTR1.0.pep.all.fa.gz	2026-03-27	keep_all_downloaded_peptides
+bnapus	油菜	Brassica napus	eudicot	EnsemblPlants_r62	AST_PRJEB5043_v1	./input/fasta_rel62/Brassica_napus.AST_PRJEB5043_v1.pep.all.fa.gz	2026-03-27	keep_all_downloaded_peptides
+sbicol	高粱	Sorghum bicolor	monocot	EnsemblPlants_r62	Sorghum_bicolor_NCBIv3	./input/fasta_rel62/Sorghum_bicolor.Sorghum_bicolor_NCBIv3.pep.all.fa.gz	2026-03-27	keep_all_downloaded_peptides
+hvulg	大麦	Hordeum vulgare	monocot	EnsemblPlants_r62	MorexV3_pseudomolecules_assembly	./input/fasta_rel62/Hordeum_vulgare.MorexV3_pseudomolecules_assembly.pep.all.fa.gz	2026-03-27	keep_all_downloaded_peptides
+osat_zs97	ZS97稻	Oryza sativa ZS97	monocot	EnsemblPlants_r62	ZS97RS3	./input/fasta_rel62/Oryza_sativa_zs97.ZS97RS3.pep.all.fa.gz	2026-03-27	keep_all_downloaded_peptides
+gmax	大豆	Glycine max	eudicot	EnsemblPlants_r62	Glycine_max_v2.1	./input/fasta_rel62/Glycine_max.Glycine_max_v2.1.pep.all.fa.gz	2026-03-27	keep_all_downloaded_peptides
+slyc	番茄	Solanum lycopersicum	eudicot	EnsemblPlants_r62	SL3.0	./input/fasta_rel62/Solanum_lycopersicum.SL3.0.pep.all.fa.gz	2026-03-27	keep_all_downloaded_peptides
+stub	马铃薯	Solanum tuberosum	eudicot	EnsemblPlants_r62	SolTub_3.0	./input/fasta_rel62/Solanum_tuberosum.SolTub_3.0.pep.all.fa.gz	2026-03-27	keep_all_downloaded_peptides
+taes	小麦	Triticum aestivum	monocot	EnsemblPlants_r62	IWGSC	./input/fasta_rel62/Triticum_aestivum.IWGSC.pep.all.fa.gz	2026-03-27	keep_all_downloaded_peptides
