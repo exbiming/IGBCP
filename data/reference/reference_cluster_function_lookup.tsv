@@ -1,0 +1,392 @@
+species	cluster_label	go_bp_terms	go_bp_term_n	go_mf_terms	go_mf_term_n	go_cc_terms	go_cc_term_n	kegg_terms	kegg_term_n
+arath	Cluster_01		0		0		0	Ribosome [ath03010]	1
+arath	Cluster_02	nucleobase-containing compound metabolic process [GO:0006139]; metabolic process [GO:0008152]	2	nucleic acid binding [GO:0003676]; RNA binding [GO:0003723]	2		0	Spliceosome [ath03040]	1
+arath	Cluster_03		0	structural molecule activity [GO:0005198]; lipid binding [GO:0008289]	2	mitochondrion [GO:0005739]; cytoplasm [GO:0005737]; vacuole [GO:0005773]; plasma membrane [GO:0005886]; cytosol [GO:0005829]; cell wall [GO:0005618]	6		0
+arath	Cluster_06		0	DNA-binding transcription factor activity [GO:0003700]	1		0		0
+arath	Cluster_07		0	nucleic acid binding [GO:0003676]; structural molecule activity [GO:0005198]; RNA binding [GO:0003723]	3	plasma membrane [GO:0005886]	1		0
+arath	Cluster_08		0	DNA-binding transcription factor activity [GO:0003700]	1		0		0
+arath	Cluster_09	DNA metabolic process [GO:0006259]	1		0		0	Homologous recombination [ath03440]	1
+arath	Cluster_10		0	DNA-binding transcription factor activity [GO:0003700]; transcription regulator activity [GO:0140110]	2		0		0
+arath	Cluster_11	epigenetic regulation of gene expression [GO:0040029]	1		0		0	ATP-dependent chromatin remodeling [ath03082]	1
+arath	Cluster_12		0	carbohydrate binding [GO:0030246]	1		0		0
+arath	Cluster_13	metabolic process [GO:0008152]; nucleobase-containing compound metabolic process [GO:0006139]	2	nucleic acid binding [GO:0003676]; RNA binding [GO:0003723]	2	ribosome [GO:0005840]; nucleoplasm [GO:0005654]	2	Spliceosome [ath03040]	1
+arath	Cluster_14		0		0	endoplasmic reticulum [GO:0005783]; vacuole [GO:0005773]	2	Inositol phosphate metabolism [ath00562]	1
+arath	Cluster_15		0	transporter activity [GO:0005215]	1		0	Phagosome [ath04145]; ABC transporters [ath02010]; Protein processing in endoplasmic reticulum [ath04141]; Lysosome biogenesis [ath04142]	4
+arath	Cluster_16	protein modification process [GO:0036211]	1	kinase activity [GO:0016301]; transferase activity [GO:0016740]; cytoskeletal motor activity [GO:0003774]; enzyme regulator activity [GO:0030234]	4	cytoplasm [GO:0005737]	1		0
+arath	Cluster_17	DNA metabolic process [GO:0006259]; nucleobase-containing compound metabolic process [GO:0006139]	2	carbohydrate binding [GO:0030246]; chromatin binding [GO:0003682]	2		0	Ubiquitin mediated proteolysis [ath04120]	1
+arath	Cluster_18		0		0		0	Basal transcription factors [ath03022]	1
+arath	Cluster_19	nucleobase-containing compound metabolic process [GO:0006139]; translation [GO:0006412]; metabolic process [GO:0008152]	3	RNA binding [GO:0003723]; nucleic acid binding [GO:0003676]; structural molecule activity [GO:0005198]	3	ribosome [GO:0005840]; nucleolus [GO:0005730]	2	Ribosome [ath03010]; Ribosome biogenesis in eukaryotes [ath03008]; Nucleocytoplasmic transport [ath03013]; Spliceosome [ath03040]; mRNA surveillance pathway [ath03015]	5
+arath	Cluster_20		0	DNA-binding transcription factor activity [GO:0003700]	1		0	Plant hormone signal transduction [ath04075]	1
+arath	Cluster_21	nucleobase-containing compound metabolic process [GO:0006139]	1	catalytic activity [GO:0003824]; RNA binding [GO:0003723]; hydrolase activity [GO:0016787]; nucleic acid binding [GO:0003676]; chromatin binding [GO:0003682]	5	nucleolus [GO:0005730]; ribosome [GO:0005840]	2	Ribosome biogenesis in eukaryotes [ath03008]	1
+arath	Cluster_22		0	DNA-binding transcription factor activity [GO:0003700]	1	nuclear envelope [GO:0005635]	1	Nucleocytoplasmic transport [ath03013]; Endocytosis [ath04144]	2
+arath	Cluster_24		0		0	extracellular region [GO:0005576]; plasma membrane [GO:0005886]	2	Carbon metabolism [ath01200]; Metabolic pathways [ath01100]; Biosynthesis of secondary metabolites [ath01110]	3
+arath	Cluster_25	protein modification process [GO:0036211]	1	transferase activity [GO:0016740]; kinase activity [GO:0016301]	2		0		0
+arath	Cluster_27	response to biotic stimulus [GO:0009607]; response to external stimulus [GO:0009605]; response to abiotic stimulus [GO:0009628]; response to stress [GO:0006950]	4	nucleic acid binding [GO:0003676]; RNA binding [GO:0003723]	2		0	Spliceosome [ath03040]; mRNA surveillance pathway [ath03015]	2
+arath	Cluster_28	cellular component organization [GO:0016043]; tropism [GO:0009606]	2	structural molecule activity [GO:0005198]; chromatin binding [GO:0003682]; signaling receptor activity [GO:0038023]; cytoskeletal motor activity [GO:0003774]	4	cytoskeleton [GO:0005856]	1	Base excision repair [ath03410]	1
+atrich	Cluster_00		0	signaling receptor activity [GO:0038023]	1	membrane [GO:0016020]	1		0
+atrich	Cluster_01	metabolic process [GO:0008152]; nucleobase-containing compound metabolic process [GO:0006139]; epigenetic regulation of gene expression [GO:0040029]	3	RNA binding [GO:0003723]; catalytic activity [GO:0003824]	2	nucleolus [GO:0005730]	1	Ribosome biogenesis in eukaryotes [atr03008]	1
+atrich	Cluster_02		0	RNA binding [GO:0003723]; nucleic acid binding [GO:0003676]	2		0		0
+atrich	Cluster_03	DNA metabolic process [GO:0006259]; nucleobase-containing compound metabolic process [GO:0006139]	2		0		0	ATP-dependent chromatin remodeling [atr03082]	1
+atrich	Cluster_04		0	cytoskeletal motor activity [GO:0003774]; nucleotide binding [GO:0000166]; kinase activity [GO:0016301]; transferase activity [GO:0016740]	4		0		0
+atrich	Cluster_05	epigenetic regulation of gene expression [GO:0040029]	1		0		0		0
+atrich	Cluster_06		0	DNA-binding transcription factor activity [GO:0003700]	1		0		0
+atrich	Cluster_07		0	signaling receptor binding [GO:0005102]	1	extracellular region [GO:0005576]	1		0
+atrich	Cluster_10	nucleobase-containing compound metabolic process [GO:0006139]; metabolic process [GO:0008152]	2	nucleic acid binding [GO:0003676]; RNA binding [GO:0003723]	2		0	Spliceosome [atr03040]	1
+atrich	Cluster_13		0	transcription regulator activity [GO:0140110]	1		0		0
+atrich	Cluster_14	nucleobase-containing compound metabolic process [GO:0006139]; epigenetic regulation of gene expression [GO:0040029]	2	catalytic activity [GO:0003824]; chromatin binding [GO:0003682]	2		0		0
+atrich	Cluster_15		0		0	mitochondrion [GO:0005739]	1		0
+atrich	Cluster_16	transport [GO:0006810]	1		0	plasma membrane [GO:0005886]; membrane [GO:0016020]	2		0
+atrich	Cluster_19	translation [GO:0006412]	1	structural molecule activity [GO:0005198]; catalytic activity [GO:0003824]	2	ribosome [GO:0005840]; nucleolus [GO:0005730]	2	Ribosome [atr03010]	1
+atrich	Cluster_20		0	structural molecule activity [GO:0005198]	1	plasma membrane [GO:0005886]	1		0
+atrich	Cluster_21	nucleobase-containing compound metabolic process [GO:0006139]	1	structural molecule activity [GO:0005198]	1		0		0
+bdist	Cluster_00		0		0		0	ATP-dependent chromatin remodeling [bdi03082]; Homologous recombination [bdi03440]	2
+bdist	Cluster_01		0	RNA binding [GO:0003723]	1	nucleoplasm [GO:0005654]	1		0
+bdist	Cluster_04		0		0		0	Plant-pathogen interaction [bdi04626]	1
+bdist	Cluster_05		0		0		0	Metabolic pathways [bdi01100]	1
+bdist	Cluster_08		0		0		0	Biosynthesis of secondary metabolites [bdi01110]	1
+bdist	Cluster_09		0		0		0	Motor proteins [bdi04814]	1
+bdist	Cluster_10		0		0	membrane [GO:0016020]	1	ATP-dependent chromatin remodeling [bdi03082]	1
+bdist	Cluster_11		0		0		0	Spliceosome [bdi03040]	1
+bdist	Cluster_12	biological_process [GO:0008150]	1		0	nucleus [GO:0005634]	1	MAPK signaling pathway - plant [bdi04016]	1
+bdist	Cluster_13	response to abiotic stimulus [GO:0009628]	1	protein binding [GO:0005515]	1		0	Plant hormone signal transduction [bdi04075]	1
+bdist	Cluster_14	biosynthetic process [GO:0009058]; nucleobase-containing compound metabolic process [GO:0006139]	2		0	chloroplast [GO:0009507]	1	Metabolic pathways [bdi01100]; Biosynthesis of secondary metabolites [bdi01110]; Biosynthesis of amino acids [bdi01230]; Cysteine and methionine metabolism [bdi00270]; Biosynthesis of cofactors [bdi01240]	5
+bdist	Cluster_16		0	kinase activity [GO:0016301]; nucleotide binding [GO:0000166]	2		0	RNA polymerase [bdi03020]; Ubiquitin mediated proteolysis [bdi04120]; Inositol phosphate metabolism [bdi00562]; Phagosome [bdi04145]; Phosphatidylinositol signaling system [bdi04070]	5
+bdist	Cluster_20	DNA metabolic process [GO:0006259]; response to stress [GO:0006950]	2	binding [GO:0005488]	1	nucleolus [GO:0005730]	1	Ribosome biogenesis in eukaryotes [bdi03008]; Ribosome [bdi03010]	2
+bdist	Cluster_22		0		0		0	Spliceosome [bdi03040]	1
+bnapus	Cluster_00		0		0		0	Plant hormone signal transduction [bna04075]	1
+bnapus	Cluster_01		0		0		0	Oxidative phosphorylation [bna00190]; Spliceosome [bna03040]; Metabolic pathways [bna01100]	3
+bnapus	Cluster_02		0		0		0	MAPK signaling pathway - plant [bna04016]	1
+bnapus	Cluster_04		0		0		0	Plant-pathogen interaction [bna04626]; Biosynthesis of amino acids [bna01230]	2
+bnapus	Cluster_06		0		0		0	Ribosome biogenesis in eukaryotes [bna03008]; Aminoacyl-tRNA biosynthesis [bna00970]	2
+bnapus	Cluster_07		0		0		0	Ubiquitin mediated proteolysis [bna04120]; ATP-dependent chromatin remodeling [bna03082]	2
+bnapus	Cluster_08		0		0		0	Spliceosome [bna03040]	1
+bnapus	Cluster_09		0		0		0	Ribosome [bna03010]; ATP-dependent chromatin remodeling [bna03082]; Ribosome biogenesis in eukaryotes [bna03008]; RNA polymerase [bna03020]	4
+bnapus	Cluster_12		0		0		0	Ribosome [bna03010]; Proteasome [bna03050]	2
+bnapus	Cluster_13		0		0		0	Circadian rhythm - plant [bna04712]	1
+bnapus	Cluster_14		0		0		0	Phagosome [bna04145]; Protein processing in endoplasmic reticulum [bna04141]; DNA replication [bna03030]; RNA polymerase [bna03020]	4
+bnapus	Cluster_15		0		0		0	Protein export [bna03060]; Circadian rhythm - plant [bna04712]	2
+bnapus	Cluster_16		0		0		0	SNARE interactions in vesicular transport [bna04130]; Citrate cycle (TCA cycle) [bna00020]	2
+bnapus	Cluster_17		0		0		0	Fatty acid biosynthesis [bna00061]; Fatty acid metabolism [bna01212]; Motor proteins [bna04814]; Metabolic pathways [bna01100]; Pyruvate metabolism [bna00620]	5
+bnapus	Cluster_18		0		0		0	mRNA surveillance pathway [bna03015]	1
+bnapus	Cluster_19		0		0		0	Fatty acid biosynthesis [bna00061]; Pyruvate metabolism [bna00620]; Fatty acid metabolism [bna01212]; Carbon metabolism [bna01200]; Biosynthesis of secondary metabolites [bna01110]; Metabolic pathways [bna01100]; Lysosome biogenesis [bna04142]	7
+bnapus	Cluster_20		0		0		0	Citrate cycle (TCA cycle) [bna00020]; 2-Oxocarboxylic acid metabolism [bna01210]; Carbon metabolism [bna01200]; Proteasome [bna03050]; Protein processing in endoplasmic reticulum [bna04141]; Biosynthesis of secondary metabolites [bna01110]	6
+bnapus	Cluster_21		0		0		0	Endocytosis [bna04144]; Glycerophospholipid metabolism [bna00564]; Biosynthesis of secondary metabolites [bna01110]; Viral life cycle - HIV-1 [bna03250]	4
+bnapus	Cluster_22		0		0		0	Endocytosis [bna04144]; Plant hormone signal transduction [bna04075]	2
+bnapus	Cluster_23		0		0		0	Circadian rhythm - plant [bna04712]; Motor proteins [bna04814]	2
+bnapus	Cluster_24		0		0		0	Spliceosome [bna03040]; Ribosome biogenesis in eukaryotes [bna03008]; mRNA surveillance pathway [bna03015]; Nucleocytoplasmic transport [bna03013]	4
+bnapus	Cluster_25		0		0		0	Spliceosome [bna03040]	1
+bnapus	Cluster_26		0		0		0	Viral life cycle - HIV-1 [bna03250]; Protein export [bna03060]	2
+bnapus	Cluster_27		0		0		0	Ubiquitin mediated proteolysis [bna04120]; ATP-dependent chromatin remodeling [bna03082]	2
+gmax	Cluster_00		0	chromatin binding [GO:0003682]	1		0		0
+gmax	Cluster_01	biosynthetic process [GO:0009058]	1		0	cytoplasm [GO:0005737]	1		0
+gmax	Cluster_02	metabolic process [GO:0008152]	1		0	nucleoplasm [GO:0005654]; mitochondrion [GO:0005739]	2	Spliceosome [gmx03040]	1
+gmax	Cluster_03	signal transduction [GO:0007165]; metabolic process [GO:0008152]; biosynthetic process [GO:0009058]; DNA metabolic process [GO:0006259]; response to light stimulus [GO:0009416]; response to stress [GO:0006950]	6	transporter activity [GO:0005215]; chromatin binding [GO:0003682]	2		0		0
+gmax	Cluster_04	metabolic process [GO:0008152]	1	transcription regulator activity [GO:0140110]; carbohydrate binding [GO:0030246]; nuclease activity [GO:0004518]	3	endoplasmic reticulum [GO:0005783]; chloroplast [GO:0009507]	2	Spliceosome [gmx03040]; Phagosome [gmx04145]; Efferocytosis [gmx04148]; Viral life cycle - HIV-1 [gmx03250]	4
+gmax	Cluster_05	regulation of molecular function [GO:0065009]	1		0	ribosome [GO:0005840]	1		0
+gmax	Cluster_06	translation [GO:0006412]; protein metabolic process [GO:0019538]; catabolic process [GO:0009056]; DNA metabolic process [GO:0006259]; epigenetic regulation of gene expression [GO:0040029]; biosynthetic process [GO:0009058]	6	structural molecule activity [GO:0005198]; chromatin binding [GO:0003682]	2	ribosome [GO:0005840]; nucleolus [GO:0005730]; nucleoplasm [GO:0005654]	3	Ribosome [gmx03010]; ATP-dependent chromatin remodeling [gmx03082]; Basal transcription factors [gmx03022]; Ribosome biogenesis in eukaryotes [gmx03008]	4
+gmax	Cluster_07	DNA metabolic process [GO:0006259]	1	nuclease activity [GO:0004518]	1		0	Homologous recombination [gmx03440]; Ubiquitin mediated proteolysis [gmx04120]	2
+gmax	Cluster_08	response to endogenous stimulus [GO:0009719]; response to chemical [GO:0042221]	2		0	nucleolus [GO:0005730]	1	Ribosome biogenesis in eukaryotes [gmx03008]	1
+gmax	Cluster_09	epigenetic regulation of gene expression [GO:0040029]; response to abiotic stimulus [GO:0009628]; response to stress [GO:0006950]; reproductive process [GO:0022414]; cellular homeostasis [GO:0019725]; biosynthetic process [GO:0009058]	6	structural molecule activity [GO:0005198]	1	cytoskeleton [GO:0005856]; nucleoplasm [GO:0005654]	2	Plant-pathogen interaction [gmx04626]	1
+gmax	Cluster_10	metabolic process [GO:0008152]; cell differentiation [GO:0030154]	2		0		0		0
+gmax	Cluster_11	biosynthetic process [GO:0009058]; carbohydrate metabolic process [GO:0005975]	2	lipid binding [GO:0008289]; chromatin binding [GO:0003682]; carbohydrate binding [GO:0030246]	3	endoplasmic reticulum [GO:0005783]	1	Phagosome [gmx04145]; Efferocytosis [gmx04148]; Lysosome biogenesis [gmx04142]; Protein processing in endoplasmic reticulum [gmx04141]; Starch and sucrose metabolism [gmx00500]	5
+gmax	Cluster_12		0	cytoskeletal motor activity [GO:0003774]; chromatin binding [GO:0003682]; molecular_function [GO:0003674]	3	cytoplasm [GO:0005737]	1	Motor proteins [gmx04814]; ABC transporters [gmx02010]; Base excision repair [gmx03410]	3
+gmax	Cluster_14	carbohydrate metabolic process [GO:0005975]; metabolic process [GO:0008152]; biosynthetic process [GO:0009058]	3		0		0	mRNA surveillance pathway [gmx03015]	1
+gmax	Cluster_15	epigenetic regulation of gene expression [GO:0040029]; biosynthetic process [GO:0009058]	2	enzyme regulator activity [GO:0030234]	1		0	Cysteine and methionine metabolism [gmx00270]; Basal transcription factors [gmx03022]	2
+gmax	Cluster_16	response to endogenous stimulus [GO:0009719]; response to chemical [GO:0042221]; response to biotic stimulus [GO:0009607]; response to external stimulus [GO:0009605]; protein metabolic process [GO:0019538]	5		0	mitochondrion [GO:0005739]	1	Motor proteins [gmx04814]	1
+gmax	Cluster_17	metabolic process [GO:0008152]; translation [GO:0006412]; catabolic process [GO:0009056]	3		0	cytoplasm [GO:0005737]; ribosome [GO:0005840]; cytosol [GO:0005829]; nucleoplasm [GO:0005654]; nucleolus [GO:0005730]	5	Spliceosome [gmx03040]; mRNA surveillance pathway [gmx03015]; Ribosome biogenesis in eukaryotes [gmx03008]; Nucleocytoplasmic transport [gmx03013]; Ribosome [gmx03010]; Viral life cycle - HIV-1 [gmx03250]	6
+gmax	Cluster_18	biosynthetic process [GO:0009058]; signal transduction [GO:0007165]	2	chromatin binding [GO:0003682]; enzyme regulator activity [GO:0030234]	2	nucleolus [GO:0005730]	1	ATP-dependent chromatin remodeling [gmx03082]; Proteasome [gmx03050]	2
+gmax	Cluster_19		0		0		0	MAPK signaling pathway - plant [gmx04016]	1
+gmax	Cluster_20	signal transduction [GO:0007165]; response to light stimulus [GO:0009416]	2		0	peroxisome [GO:0005777]	1	Plant-pathogen interaction [gmx04626]; Circadian rhythm - plant [gmx04712]; Plant hormone signal transduction [gmx04075]	3
+gmax	Cluster_23	response to light stimulus [GO:0009416]; circadian rhythm [GO:0007623]; lipid metabolic process [GO:0006629]; signal transduction [GO:0007165]; tropism [GO:0009606]; response to external stimulus [GO:0009605]	6	signaling receptor activity [GO:0038023]	1		0	Endocytosis [gmx04144]; Circadian rhythm - plant [gmx04712]	2
+gmax	Cluster_24	carbohydrate metabolic process [GO:0005975]; translation [GO:0006412]	2	structural molecule activity [GO:0005198]; molecular_function [GO:0003674]	2	plasma membrane [GO:0005886]; ribosome [GO:0005840]; extracellular region [GO:0005576]	3		0
+gmax	Cluster_25	flower development [GO:0009908]; epigenetic regulation of gene expression [GO:0040029]; circadian rhythm [GO:0007623]; lipid metabolic process [GO:0006629]; signal transduction [GO:0007165]	5		0	cytoplasm [GO:0005737]; chloroplast [GO:0009507]	2	Glycerolipid metabolism [gmx00561]; Glycerophospholipid metabolism [gmx00564]; Inositol phosphate metabolism [gmx00562]	3
+gmax	Cluster_26	response to light stimulus [GO:0009416]; cell differentiation [GO:0030154]	2		0	ribosome [GO:0005840]	1	Proteasome [gmx03050]; Ribosome [gmx03010]; Endocytosis [gmx04144]	3
+gmax	Cluster_27	metabolic process [GO:0008152]; translation [GO:0006412]	2	transcription regulator activity [GO:0140110]; molecular_function [GO:0003674]	2	nucleolus [GO:0005730]; cytosol [GO:0005829]	2	Ribosome biogenesis in eukaryotes [gmx03008]; Spliceosome [gmx03040]	2
+gmax	Cluster_28		0	structural molecule activity [GO:0005198]; transcription regulator activity [GO:0140110]; molecular_function [GO:0003674]	3	endoplasmic reticulum [GO:0005783]; nucleolus [GO:0005730]; nucleoplasm [GO:0005654]; plasma membrane [GO:0005886]	4		0
+gmax	Cluster_29		0	lipid binding [GO:0008289]; molecular_function [GO:0003674]; transcription regulator activity [GO:0140110]	3	endoplasmic reticulum [GO:0005783]; cytosol [GO:0005829]; thylakoid [GO:0009579]	3	Proteasome [gmx03050]	1
+gmax	Cluster_30		0		0	plasma membrane [GO:0005886]	1	Endocytosis [gmx04144]; Ether lipid metabolism [gmx00565]; Viral life cycle - HIV-1 [gmx03250]; Glycerophospholipid metabolism [gmx00564]	4
+gmax	Cluster_31	cell cycle [GO:0007049]; reproductive process [GO:0022414]; circadian rhythm [GO:0007623]; DNA metabolic process [GO:0006259]; epigenetic regulation of gene expression [GO:0040029]; protein metabolic process [GO:0019538]; catabolic process [GO:0009056]	7	lipid binding [GO:0008289]; nuclease activity [GO:0004518]	2	peroxisome [GO:0005777]	1		0
+gmax	Cluster_32	response to biotic stimulus [GO:0009607]	1	chromatin binding [GO:0003682]; carbohydrate binding [GO:0030246]	2	thylakoid [GO:0009579]	1		0
+gmax	Cluster_33	response to endogenous stimulus [GO:0009719]; response to chemical [GO:0042221]	2	transporter activity [GO:0005215]; molecular_function [GO:0003674]	2	plastid [GO:0009536]; chloroplast [GO:0009507]	2	Protein processing in endoplasmic reticulum [gmx04141]; RNA degradation [gmx03018]	2
+gmax	Cluster_34	response to endogenous stimulus [GO:0009719]; response to chemical [GO:0042221]	2	transcription regulator activity [GO:0140110]; chromatin binding [GO:0003682]	2		0		0
+gmax	Cluster_35	regulation of molecular function [GO:0065009]	1	cytoskeletal motor activity [GO:0003774]	1	cytoskeleton [GO:0005856]	1	Biosynthesis of amino acids [gmx01230]; Endocytosis [gmx04144]	2
+hvulg	Cluster_02		0		0		0	Spliceosome [hvg03040]; mRNA surveillance pathway [hvg03015]; Ribosome biogenesis in eukaryotes [hvg03008]	3
+hvulg	Cluster_05		0		0		0	Lysine degradation [hvg00310]	1
+hvulg	Cluster_07		0	transferase activity [GO:0016740]	1		0	Metabolic pathways [hvg01100]; Purine metabolism [hvg00230]; Biosynthesis of secondary metabolites [hvg01110]	3
+hvulg	Cluster_09		0		0		0	Endocytosis [hvg04144]; Circadian rhythm - plant [hvg04712]; Polycomb repressive complex [hvg03083]	3
+hvulg	Cluster_11		0	protein binding [GO:0005515]	1		0		0
+hvulg	Cluster_12		0		0	nucleolus [GO:0005730]	1	Ribosome biogenesis in eukaryotes [hvg03008]	1
+hvulg	Cluster_13		0		0		0	RNA degradation [hvg03018]	1
+hvulg	Cluster_14		0		0		0	Phagosome [hvg04145]; ATP-dependent chromatin remodeling [hvg03082]	2
+hvulg	Cluster_15		0		0		0	ATP-dependent chromatin remodeling [hvg03082]	1
+hvulg	Cluster_16	biological_process [GO:0008150]	1		0		0	RNA degradation [hvg03018]	1
+hvulg	Cluster_17		0		0	chloroplast [GO:0009507]	1	Biosynthesis of secondary metabolites [hvg01110]; Cysteine and methionine metabolism [hvg00270]; Metabolic pathways [hvg01100]; Biosynthesis of amino acids [hvg01230]	4
+hvulg	Cluster_20		0		0		0	Nucleotide excision repair [hvg03420]	1
+hvulg	Cluster_23		0		0		0	Homologous recombination [hvg03440]	1
+hvulg	Cluster_26		0		0		0	Spliceosome [hvg03040]	1
+mpoly	Cluster_00	protein modification process [GO:0036211]	1	nucleic acid binding [GO:0003676]; RNA binding [GO:0003723]; DNA-binding transcription factor activity [GO:0003700]	3		0		0
+mpoly	Cluster_02	protein metabolic process [GO:0019538]	1		0		0		0
+mpoly	Cluster_03		0		0	endoplasmic reticulum [GO:0005783]; mitochondrion [GO:0005739]; peroxisome [GO:0005777]; cytoskeleton [GO:0005856]; membrane [GO:0016020]	5		0
+mpoly	Cluster_05	response to biotic stimulus [GO:0009607]; response to external stimulus [GO:0009605]	2	binding [GO:0005488]	1	cytoskeleton [GO:0005856]	1		0
+mpoly	Cluster_06		0		0	nucleus [GO:0005634]	1		0
+mpoly	Cluster_07		0	DNA binding [GO:0003677]; hydrolase activity [GO:0016787]	2		0		0
+mpoly	Cluster_08	nucleobase-containing compound metabolic process [GO:0006139]; epigenetic regulation of gene expression [GO:0040029]	2	nucleic acid binding [GO:0003676]	1	nucleolus [GO:0005730]; nucleus [GO:0005634]	2		0
+mpoly	Cluster_09		0	molecular_function [GO:0003674]	1	peroxisome [GO:0005777]	1		0
+mpoly	Cluster_10	transport [GO:0006810]; cellular homeostasis [GO:0019725]	2	enzyme regulator activity [GO:0030234]; transporter activity [GO:0005215]	2	membrane [GO:0016020]; plasma membrane [GO:0005886]	2		0
+mpoly	Cluster_12	protein modification process [GO:0036211]	1	kinase activity [GO:0016301]; transcription regulator activity [GO:0140110]; cytoskeletal motor activity [GO:0003774]; DNA-binding transcription factor activity [GO:0003700]	4		0		0
+mpoly	Cluster_13	epigenetic regulation of gene expression [GO:0040029]; DNA metabolic process [GO:0006259]; response to stress [GO:0006950]; carbohydrate metabolic process [GO:0005975]	4	structural molecule activity [GO:0005198]	1		0		0
+mpoly	Cluster_14	metabolic process [GO:0008152]	1	nuclease activity [GO:0004518]	1	nucleus [GO:0005634]	1		0
+mpoly	Cluster_15	lipid metabolic process [GO:0006629]; metabolic process [GO:0008152]; nucleobase-containing compound metabolic process [GO:0006139]	3		0	nucleus [GO:0005634]; peroxisome [GO:0005777]	2		0
+mpoly	Cluster_16		0	binding [GO:0005488]; chromatin binding [GO:0003682]	2		0		0
+mpoly	Cluster_18		0	nucleic acid binding [GO:0003676]	1		0		0
+mpoly	Cluster_19	cellular component organization [GO:0016043]; DNA metabolic process [GO:0006259]; nucleobase-containing compound metabolic process [GO:0006139]; metabolic process [GO:0008152]; epigenetic regulation of gene expression [GO:0040029]; cell cycle [GO:0007049]	6		0		0		0
+mpoly	Cluster_20		0	structural molecule activity [GO:0005198]	1		0		0
+mpoly	Cluster_21	biological_process [GO:0008150]	1	DNA-binding transcription factor activity [GO:0003700]; RNA binding [GO:0003723]; nucleic acid binding [GO:0003676]; transcription regulator activity [GO:0140110]	4		0		0
+mpoly	Cluster_23		0	RNA binding [GO:0003723]; nucleic acid binding [GO:0003676]	2	nucleoplasm [GO:0005654]	1		0
+mpoly	Cluster_26	biological_process [GO:0008150]	1		0	nucleus [GO:0005634]	1		0
+mpoly	Cluster_27	nucleobase-containing compound metabolic process [GO:0006139]; metabolic process [GO:0008152]	2	RNA binding [GO:0003723]; nucleic acid binding [GO:0003676]; enzyme regulator activity [GO:0030234]	3	nucleus [GO:0005634]; ribosome [GO:0005840]	2		0
+mtrunc	Cluster_00	DNA metabolic process [GO:0006259]	1	DNA-binding transcription factor activity [GO:0003700]	1		0		0
+mtrunc	Cluster_01	cellular component organization [GO:0016043]	1	structural molecule activity [GO:0005198]; nucleic acid binding [GO:0003676]; binding [GO:0005488]	3		0		0
+mtrunc	Cluster_02	metabolic process [GO:0008152]; cellular component organization [GO:0016043]; translation [GO:0006412]; nucleobase-containing compound metabolic process [GO:0006139]	4	nucleic acid binding [GO:0003676]; RNA binding [GO:0003723]	2	nucleolus [GO:0005730]	1	Spliceosome [mtr03040]	1
+mtrunc	Cluster_03	nucleobase-containing compound metabolic process [GO:0006139]; DNA metabolic process [GO:0006259]	2	nucleic acid binding [GO:0003676]; binding [GO:0005488]	2	nucleolus [GO:0005730]	1	Ribosome biogenesis in eukaryotes [mtr03008]	1
+mtrunc	Cluster_04		0	molecular_function [GO:0003674]	1	plasma membrane [GO:0005886]; membrane [GO:0016020]	2	Nucleotide excision repair [mtr03420]	1
+mtrunc	Cluster_06		0	catalytic activity [GO:0003824]	1	nucleolus [GO:0005730]	1	Ribosome biogenesis in eukaryotes [mtr03008]	1
+mtrunc	Cluster_07	transport [GO:0006810]; cell cycle [GO:0007049]; multicellular organism development [GO:0007275]	3		0		0		0
+mtrunc	Cluster_09		0	transporter activity [GO:0005215]	1	membrane [GO:0016020]	1	ABC transporters [mtr02010]	1
+mtrunc	Cluster_10		0		0		0	Ribosome [mtr03010]	1
+mtrunc	Cluster_11		0	DNA-binding transcription factor activity [GO:0003700]	1		0		0
+mtrunc	Cluster_12	nucleobase-containing compound metabolic process [GO:0006139]; biosynthetic process [GO:0009058]	2		0		0	ATP-dependent chromatin remodeling [mtr03082]	1
+mtrunc	Cluster_13		0	kinase activity [GO:0016301]	1		0		0
+mtrunc	Cluster_14		0	DNA-binding transcription factor activity [GO:0003700]	1		0		0
+mtrunc	Cluster_15	nucleobase-containing compound metabolic process [GO:0006139]; response to biotic stimulus [GO:0009607]; response to external stimulus [GO:0009605]	3	RNA binding [GO:0003723]; binding [GO:0005488]; nucleic acid binding [GO:0003676]	3	plasma membrane [GO:0005886]	1		0
+mtrunc	Cluster_17	cellular component organization [GO:0016043]	1	structural molecule activity [GO:0005198]	1	extracellular region [GO:0005576]	1		0
+mtrunc	Cluster_18		0		0		0	Ubiquitin mediated proteolysis [mtr04120]; Protein processing in endoplasmic reticulum [mtr04141]	2
+mtrunc	Cluster_19	multicellular organism development [GO:0007275]	1	transcription regulator activity [GO:0140110]; lipid binding [GO:0008289]	2		0	Ubiquitin mediated proteolysis [mtr04120]; Circadian rhythm - plant [mtr04712]	2
+mtrunc	Cluster_20	protein modification process [GO:0036211]	1	kinase activity [GO:0016301]	1		0		0
+mtrunc	Cluster_22	cellular component organization [GO:0016043]	1		0		0	Nucleocytoplasmic transport [mtr03013]	1
+mtrunc	Cluster_23	translation [GO:0006412]; nucleobase-containing compound metabolic process [GO:0006139]	2	RNA binding [GO:0003723]; nucleic acid binding [GO:0003676]	2	ribosome [GO:0005840]; nucleoplasm [GO:0005654]	2	Spliceosome [mtr03040]; Ribosome [mtr03010]	2
+mtrunc	Cluster_24	nucleobase-containing compound metabolic process [GO:0006139]; metabolic process [GO:0008152]	2	nucleic acid binding [GO:0003676]; RNA binding [GO:0003723]	2	endoplasmic reticulum [GO:0005783]	1	Spliceosome [mtr03040]	1
+mtrunc	Cluster_25		0	DNA-binding transcription factor activity [GO:0003700]; transcription regulator activity [GO:0140110]; chromatin binding [GO:0003682]	3		0		0
+mtrunc	Cluster_26	cellular process [GO:0009987]	1		0		0	Lysosome biogenesis [mtr04142]; Glycerolipid metabolism [mtr00561]; Polycomb repressive complex [mtr03083]; Ribosome biogenesis in eukaryotes [mtr03008]; Glycerophospholipid metabolism [mtr00564]	5
+mtrunc	Cluster_27	translation [GO:0006412]; metabolic process [GO:0008152]	2	structural molecule activity [GO:0005198]	1		0	Ribosome [mtr03010]; Carbon metabolism [mtr01200]	2
+osat_jap	Cluster_00		0	DNA-binding transcription factor activity [GO:0003700]; DNA binding [GO:0003677]	2		0		0
+osat_jap	Cluster_02	translation [GO:0006412]; nucleobase-containing compound metabolic process [GO:0006139]	2	molecular_function [GO:0003674]	1	nucleolus [GO:0005730]	1		0
+osat_jap	Cluster_03	catabolic process [GO:0009056]	1		0	extracellular region [GO:0005576]; mitochondrion [GO:0005739]; nucleoplasm [GO:0005654]	3		0
+osat_jap	Cluster_04		0	DNA-binding transcription factor activity [GO:0003700]; DNA binding [GO:0003677]	2		0		0
+osat_jap	Cluster_05		0	DNA-binding transcription factor activity [GO:0003700]	1		0		0
+osat_jap	Cluster_06		0	DNA-binding transcription factor activity [GO:0003700]; RNA binding [GO:0003723]	2		0	mRNA surveillance pathway [osa03015]	1
+osat_jap	Cluster_07	transport [GO:0006810]	1	kinase activity [GO:0016301]; lipid binding [GO:0008289]	2	plasma membrane [GO:0005886]	1		0
+osat_jap	Cluster_09		0	nucleic acid binding [GO:0003676]	1		0		0
+osat_jap	Cluster_11		0	lipid binding [GO:0008289]	1	cytosol [GO:0005829]; cytoplasm [GO:0005737]	2		0
+osat_jap	Cluster_12	cellular component organization [GO:0016043]	1		0		0		0
+osat_jap	Cluster_14	cellular component organization [GO:0016043]	1	kinase activity [GO:0016301]; nucleotide binding [GO:0000166]; structural molecule activity [GO:0005198]; protein binding [GO:0005515]	4	cytoskeleton [GO:0005856]; cytoplasm [GO:0005737]; ribosome [GO:0005840]	3	Ribosome [osa03010]	1
+osat_jap	Cluster_15	DNA metabolic process [GO:0006259]	1		0	nucleolus [GO:0005730]	1		0
+osat_jap	Cluster_16	transport [GO:0006810]	1	lipid binding [GO:0008289]	1	endosome [GO:0005768]	1	Endocytosis [osa04144]; RNA degradation [osa03018]	2
+osat_jap	Cluster_17	photosynthesis [GO:0015979]	1		0		0		0
+osat_jap	Cluster_19	nucleobase-containing compound metabolic process [GO:0006139]; metabolic process [GO:0008152]	2	RNA binding [GO:0003723]; nucleic acid binding [GO:0003676]	2		0	Spliceosome [osa03040]	1
+osat_jap	Cluster_22		0		0	plasma membrane [GO:0005886]; extracellular region [GO:0005576]	2		0
+osat_jap	Cluster_23	photosynthesis [GO:0015979]; generation of precursor metabolites and energy [GO:0006091]	2	carbohydrate binding [GO:0030246]; binding [GO:0005488]; transferase activity [GO:0016740]	3		0	Metabolic pathways [osa01100]; Biosynthesis of secondary metabolites [osa01110]; Nucleotide metabolism [osa01232]	3
+osat_jap	Cluster_24		0		0	Golgi apparatus [GO:0005794]	1		0
+osat_jap	Cluster_25		0	DNA-binding transcription factor activity [GO:0003700]	1		0		0
+osat_jap	Cluster_26		0	catalytic activity [GO:0003824]; binding [GO:0005488]	2	extracellular region [GO:0005576]	1		0
+osat_jap	Cluster_27		0	enzyme regulator activity [GO:0030234]	1		0		0
+osat_jap	Cluster_28	nucleobase-containing compound metabolic process [GO:0006139]	1	RNA binding [GO:0003723]; structural molecule activity [GO:0005198]	2	nucleolus [GO:0005730]; ribosome [GO:0005840]	2	Ribosome biogenesis in eukaryotes [osa03008]	1
+osat_jap	Cluster_29		0	nuclease activity [GO:0004518]; hydrolase activity [GO:0016787]; DNA-binding transcription factor activity [GO:0003700]; DNA binding [GO:0003677]	4		0		0
+osat_zs97	Cluster_00		0	transporter activity [GO:0005215]	1	cytoplasm [GO:0005737]	1		0
+osat_zs97	Cluster_02	response to external stimulus [GO:0009605]; response to biotic stimulus [GO:0009607]	2		0		0		0
+osat_zs97	Cluster_04	cellular component organization [GO:0016043]; epigenetic regulation of gene expression [GO:0040029]	2		0	nucleus [GO:0005634]	1		0
+osat_zs97	Cluster_05	metabolic process [GO:0008152]	1		0		0		0
+osat_zs97	Cluster_06		0		0	plasma membrane [GO:0005886]	1		0
+osat_zs97	Cluster_09	translation [GO:0006412]	1	cytoskeletal motor activity [GO:0003774]; structural molecule activity [GO:0005198]; molecular_function [GO:0003674]	3	ribosome [GO:0005840]	1		0
+osat_zs97	Cluster_10	DNA metabolic process [GO:0006259]; biosynthetic process [GO:0009058]; cellular component organization [GO:0016043]	3	structural molecule activity [GO:0005198]; transcription regulator activity [GO:0140110]; molecular_function [GO:0003674]	3		0		0
+osat_zs97	Cluster_11		0	cytoskeletal motor activity [GO:0003774]	1		0		0
+osat_zs97	Cluster_12	transport [GO:0006810]	1	transporter activity [GO:0005215]	1	membrane [GO:0016020]	1		0
+osat_zs97	Cluster_13	translation [GO:0006412]	1		0	ribosome [GO:0005840]	1		0
+osat_zs97	Cluster_14	transport [GO:0006810]; response to light stimulus [GO:0009416]	2	transporter activity [GO:0005215]	1	membrane [GO:0016020]	1		0
+osat_zs97	Cluster_15	response to abiotic stimulus [GO:0009628]; response to external stimulus [GO:0009605]; response to biotic stimulus [GO:0009607]; cellular component organization [GO:0016043]; epigenetic regulation of gene expression [GO:0040029]; response to chemical [GO:0042221]	6		0		0		0
+osat_zs97	Cluster_16	protein metabolic process [GO:0019538]	1	lipid binding [GO:0008289]	1	plasma membrane [GO:0005886]; ribosome [GO:0005840]	2		0
+osat_zs97	Cluster_18	response to endogenous stimulus [GO:0009719]; response to chemical [GO:0042221]	2	nuclease activity [GO:0004518]	1	cytoplasm [GO:0005737]; plasma membrane [GO:0005886]	2		0
+osat_zs97	Cluster_19	lipid metabolic process [GO:0006629]; carbohydrate metabolic process [GO:0005975]; response to stress [GO:0006950]	3		0	membrane [GO:0016020]	1		0
+osat_zs97	Cluster_20	response to external stimulus [GO:0009605]; response to biotic stimulus [GO:0009607]	2		0	endoplasmic reticulum [GO:0005783]	1		0
+osat_zs97	Cluster_21	epigenetic regulation of gene expression [GO:0040029]; cellular component organization [GO:0016043]; signal transduction [GO:0007165]	3	chromatin binding [GO:0003682]; structural molecule activity [GO:0005198]	2	endoplasmic reticulum [GO:0005783]	1		0
+osat_zs97	Cluster_23	cellular homeostasis [GO:0019725]	1		0		0		0
+osat_zs97	Cluster_25	epigenetic regulation of gene expression [GO:0040029]; protein metabolic process [GO:0019538]; cellular component organization [GO:0016043]	3	molecular_function [GO:0003674]	1		0		0
+osat_zs97	Cluster_26	catabolic process [GO:0009056]	1	transcription regulator activity [GO:0140110]; lipid binding [GO:0008289]	2		0		0
+osat_zs97	Cluster_27	carbohydrate metabolic process [GO:0005975]; response to external stimulus [GO:0009605]; catabolic process [GO:0009056]; protein metabolic process [GO:0019538]; response to biotic stimulus [GO:0009607]; biosynthetic process [GO:0009058]	6	cytoskeletal motor activity [GO:0003774]	1	cytoplasm [GO:0005737]	1		0
+osat_zs97	Cluster_28		0		0	nucleus [GO:0005634]	1		0
+osat_zs97	Cluster_29		0	carbohydrate binding [GO:0030246]	1		0		0
+ppatens	Cluster_00	translation [GO:0006412]	1	nucleic acid binding [GO:0003676]; RNA binding [GO:0003723]	2	ribosome [GO:0005840]	1	Spliceosome [ppp03040]	1
+ppatens	Cluster_01	nucleobase-containing compound metabolic process [GO:0006139]; cellular component organization [GO:0016043]; biosynthetic process [GO:0009058]	3		0	nucleus [GO:0005634]; endoplasmic reticulum [GO:0005783]	2	Protein processing in endoplasmic reticulum [ppp04141]; Phagosome [ppp04145]	2
+ppatens	Cluster_02	signal transduction [GO:0007165]; cellular homeostasis [GO:0019725]	2	binding [GO:0005488]; RNA binding [GO:0003723]; nucleic acid binding [GO:0003676]	3	membrane [GO:0016020]	1	Circadian rhythm - plant [ppp04712]	1
+ppatens	Cluster_03		0	RNA binding [GO:0003723]; transcription regulator activity [GO:0140110]	2		0	RNA degradation [ppp03018]	1
+ppatens	Cluster_04	response to stress [GO:0006950]; response to external stimulus [GO:0009605]; response to biotic stimulus [GO:0009607]; metabolic process [GO:0008152]	4	DNA-binding transcription factor activity [GO:0003700]	1		0		0
+ppatens	Cluster_05		0	hydrolase activity [GO:0016787]; DNA-binding transcription factor activity [GO:0003700]; transcription regulator activity [GO:0140110]	3		0	MAPK signaling pathway - plant [ppp04016]; Plant hormone signal transduction [ppp04075]; Circadian rhythm - plant [ppp04712]	3
+ppatens	Cluster_06		0	enzyme regulator activity [GO:0030234]	1	cytoplasm [GO:0005737]	1	Endocytosis [ppp04144]	1
+ppatens	Cluster_07		0	transferase activity [GO:0016740]	1	membrane [GO:0016020]; cytoplasm [GO:0005737]	2	Glycerolipid metabolism [ppp00561]; Metabolic pathways [ppp01100]	2
+ppatens	Cluster_09		0	chromatin binding [GO:0003682]; transcription regulator activity [GO:0140110]	2	nucleus [GO:0005634]	1		0
+ppatens	Cluster_10	tropism [GO:0009606]; response to light stimulus [GO:0009416]; response to abiotic stimulus [GO:0009628]; response to chemical [GO:0042221]	4	DNA-binding transcription factor activity [GO:0003700]	1	nucleus [GO:0005634]	1	Autophagy - other [ppp04136]	1
+ppatens	Cluster_11	translation [GO:0006412]	1	structural molecule activity [GO:0005198]	1	ribosome [GO:0005840]	1		0
+ppatens	Cluster_12	transport [GO:0006810]	1	molecular_function [GO:0003674]; lipid binding [GO:0008289]; carbohydrate binding [GO:0030246]	3		0	Nucleotide excision repair [ppp03420]; Pyruvate metabolism [ppp00620]	2
+ppatens	Cluster_13	nucleobase-containing compound metabolic process [GO:0006139]	1	nucleic acid binding [GO:0003676]; RNA binding [GO:0003723]; transcription regulator activity [GO:0140110]; molecular_function [GO:0003674]	4	endoplasmic reticulum [GO:0005783]	1	Spliceosome [ppp03040]; Viral life cycle - HIV-1 [ppp03250]	2
+ppatens	Cluster_14	protein modification process [GO:0036211]	1	transferase activity [GO:0016740]; kinase activity [GO:0016301]	2		0		0
+ppatens	Cluster_15	translation [GO:0006412]; cellular component organization [GO:0016043]	2	structural molecule activity [GO:0005198]; molecular_function [GO:0003674]	2	ribosome [GO:0005840]	1	Ribosome [ppp03010]	1
+ppatens	Cluster_16	response to endogenous stimulus [GO:0009719]	1		0		0		0
+ppatens	Cluster_17	regulation of molecular function [GO:0065009]; cellular component organization [GO:0016043]	2	cytoskeletal motor activity [GO:0003774]; structural molecule activity [GO:0005198]	2	plasma membrane [GO:0005886]	1	Motor proteins [ppp04814]	1
+ppatens	Cluster_19	tropism [GO:0009606]; response to light stimulus [GO:0009416]; response to abiotic stimulus [GO:0009628]	3	binding [GO:0005488]; nucleic acid binding [GO:0003676]; RNA binding [GO:0003723]	3		0	Endocytosis [ppp04144]	1
+ppatens	Cluster_20	response to external stimulus [GO:0009605]; transport [GO:0006810]; response to biotic stimulus [GO:0009607]	3	DNA-binding transcription factor activity [GO:0003700]	1		0	Protein export [ppp03060]	1
+ppatens	Cluster_21		0	molecular_function [GO:0003674]	1		0		0
+ppatens	Cluster_22	nucleobase-containing compound metabolic process [GO:0006139]; metabolic process [GO:0008152]; response to external stimulus [GO:0009605]; response to biotic stimulus [GO:0009607]; translation [GO:0006412]	5	RNA binding [GO:0003723]; nucleic acid binding [GO:0003676]; catalytic activity [GO:0003824]	3	ribosome [GO:0005840]	1	Ribosome biogenesis in eukaryotes [ppp03008]; Spliceosome [ppp03040]; Ribosome [ppp03010]	3
+ppatens	Cluster_23	nucleobase-containing compound metabolic process [GO:0006139]; cellular component organization [GO:0016043]	2	chromatin binding [GO:0003682]	1	nucleus [GO:0005634]; nucleolus [GO:0005730]	2		0
+ppatens	Cluster_24		0	DNA-binding transcription factor activity [GO:0003700]; cytoskeletal motor activity [GO:0003774]	2		0	Motor proteins [ppp04814]	1
+ppatens	Cluster_25	metabolic process [GO:0008152]; DNA metabolic process [GO:0006259]	2	molecular_function [GO:0003674]; catalytic activity [GO:0003824]; nuclease activity [GO:0004518]	3		0	Ribosome biogenesis in eukaryotes [ppp03008]	1
+ppatens	Cluster_26		0	DNA-binding transcription factor activity [GO:0003700]	1		0	MAPK signaling pathway - plant [ppp04016]	1
+ppatens	Cluster_27		0	RNA binding [GO:0003723]; nucleic acid binding [GO:0003676]; binding [GO:0005488]	3		0	Spliceosome [ppp03040]	1
+sbicol	Cluster_00	cell cycle [GO:0007049]	1	molecular_function [GO:0003674]; transporter activity [GO:0005215]	2	cytoskeleton [GO:0005856]; endosome [GO:0005768]	2		0
+sbicol	Cluster_01	DNA metabolic process [GO:0006259]; cell cycle [GO:0007049]	2	catalytic activity [GO:0003824]; nuclease activity [GO:0004518]; chromatin binding [GO:0003682]	3		0		0
+sbicol	Cluster_02		0	structural molecule activity [GO:0005198]; catalytic activity [GO:0003824]; cytoskeletal motor activity [GO:0003774]	3		0		0
+sbicol	Cluster_04		0		0	chloroplast [GO:0009507]	1		0
+sbicol	Cluster_05	metabolic process [GO:0008152]	1	nucleic acid binding [GO:0003676]	1		0	Spliceosome [sbi03040]	1
+sbicol	Cluster_06	metabolic process [GO:0008152]	1	transferase activity [GO:0016740]; catalytic activity [GO:0003824]	2	extracellular region [GO:0005576]	1	Metabolic pathways [sbi01100]; Biosynthesis of secondary metabolites [sbi01110]	2
+sbicol	Cluster_07	response to biotic stimulus [GO:0009607]; response to external stimulus [GO:0009605]	2		0	cytoskeleton [GO:0005856]	1		0
+sbicol	Cluster_08	response to light stimulus [GO:0009416]	1		0		0		0
+sbicol	Cluster_09	catabolic process [GO:0009056]	1	nucleic acid binding [GO:0003676]; nuclease activity [GO:0004518]; DNA-binding transcription factor activity [GO:0003700]	3		0	Spliceosome [sbi03040]; mRNA surveillance pathway [sbi03015]	2
+sbicol	Cluster_10	catabolic process [GO:0009056]	1		0	extracellular region [GO:0005576]	1		0
+sbicol	Cluster_11	signal transduction [GO:0007165]; cell cycle [GO:0007049]	2	kinase activity [GO:0016301]; molecular_function [GO:0003674]	2	cytoskeleton [GO:0005856]	1		0
+sbicol	Cluster_12	catabolic process [GO:0009056]	1	molecular_function [GO:0003674]; lipid binding [GO:0008289]	2	endoplasmic reticulum [GO:0005783]; nucleolus [GO:0005730]	2	Phagosome [sbi04145]; RNA polymerase [sbi03020]; ATP-dependent chromatin remodeling [sbi03082]	3
+sbicol	Cluster_13		0	nucleic acid binding [GO:0003676]; catalytic activity [GO:0003824]; chromatin binding [GO:0003682]	3	nucleolus [GO:0005730]	1		0
+sbicol	Cluster_14		0	DNA-binding transcription factor activity [GO:0003700]	1		0	DNA replication [sbi03030]; Mismatch repair [sbi03430]; Nucleotide excision repair [sbi03420]; Base excision repair [sbi03410]	4
+sbicol	Cluster_15	epigenetic regulation of gene expression [GO:0040029]; metabolic process [GO:0008152]	2	chromatin binding [GO:0003682]	1		0		0
+sbicol	Cluster_16		0	DNA-binding transcription factor activity [GO:0003700]	1		0		0
+sbicol	Cluster_17		0		0	cytosol [GO:0005829]	1		0
+sbicol	Cluster_18	circadian rhythm [GO:0007623]; response to chemical [GO:0042221]; transport [GO:0006810]	3	translation regulator activity [GO:0045182]; nucleic acid binding [GO:0003676]; transporter activity [GO:0005215]	3	plasma membrane [GO:0005886]; plastid [GO:0009536]	2		0
+sbicol	Cluster_19	metabolic process [GO:0008152]; response to abiotic stimulus [GO:0009628]	2	enzyme regulator activity [GO:0030234]	1		0	Spliceosome [sbi03040]	1
+sbicol	Cluster_20	carbohydrate metabolic process [GO:0005975]	1	carbohydrate binding [GO:0030246]	1		0		0
+sbicol	Cluster_21		0	lipid binding [GO:0008289]; DNA-binding transcription factor activity [GO:0003700]	2		0		0
+sbicol	Cluster_22	cellular homeostasis [GO:0019725]	1	DNA-binding transcription factor activity [GO:0003700]	1	peroxisome [GO:0005777]; chloroplast [GO:0009507]	2		0
+sbicol	Cluster_23	response to light stimulus [GO:0009416]; cell differentiation [GO:0030154]	2	DNA-binding transcription factor activity [GO:0003700]	1		0		0
+sbicol	Cluster_24		0	nucleic acid binding [GO:0003676]; catalytic activity [GO:0003824]	2	nucleolus [GO:0005730]; nucleoplasm [GO:0005654]	2	Ribosome biogenesis in eukaryotes [sbi03008]	1
+sbicol	Cluster_25		0	lipid binding [GO:0008289]; chromatin binding [GO:0003682]; structural molecule activity [GO:0005198]	3	mitochondrion [GO:0005739]	1		0
+sbicol	Cluster_26	epigenetic regulation of gene expression [GO:0040029]	1	transferase activity [GO:0016740]	1	cytosol [GO:0005829]; endosome [GO:0005768]; chloroplast [GO:0009507]	3		0
+sbicol	Cluster_27		0	kinase activity [GO:0016301]	1	endosome [GO:0005768]	1		0
+sbicol	Cluster_29		0	enzyme regulator activity [GO:0030234]; kinase activity [GO:0016301]; DNA-binding transcription factor activity [GO:0003700]	3	vacuole [GO:0005773]; nuclear envelope [GO:0005635]	2	Endocytosis [sbi04144]; RNA degradation [sbi03018]; Nucleocytoplasmic transport [sbi03013]	3
+sbicol	Cluster_30	metabolic process [GO:0008152]; translation [GO:0006412]	2	structural molecule activity [GO:0005198]; nucleic acid binding [GO:0003676]	2	nucleolus [GO:0005730]; ribosome [GO:0005840]	2	Ribosome [sbi03010]; Ribosome biogenesis in eukaryotes [sbi03008]	2
+slyc	Cluster_00		0		0		0	Ribosome [sly03010]	1
+slyc	Cluster_02	protein modification process [GO:0036211]	1	nucleic acid binding [GO:0003676]; RNA binding [GO:0003723]	2		0		0
+slyc	Cluster_05		0		0		0	RNA degradation [sly03018]	1
+slyc	Cluster_06		0		0	chloroplast [GO:0009507]	1		0
+slyc	Cluster_07		0		0	nucleolus [GO:0005730]	1	Ribosome [sly03010]	1
+slyc	Cluster_08		0	binding [GO:0005488]	1	mitochondrion [GO:0005739]	1		0
+slyc	Cluster_11		0		0	plasma membrane [GO:0005886]	1		0
+slyc	Cluster_12	signal transduction [GO:0007165]; protein modification process [GO:0036211]	2	nucleotide binding [GO:0000166]; kinase activity [GO:0016301]	2		0	Plant hormone signal transduction [sly04075]	1
+slyc	Cluster_14	nucleobase-containing compound metabolic process [GO:0006139]; metabolic process [GO:0008152]	2		0	nucleolus [GO:0005730]	1	Ribosome biogenesis in eukaryotes [sly03008]	1
+slyc	Cluster_16	multicellular organism development [GO:0007275]; response to abiotic stimulus [GO:0009628]	2		0		0		0
+slyc	Cluster_17	nucleobase-containing compound metabolic process [GO:0006139]; metabolic process [GO:0008152]	2	RNA binding [GO:0003723]	1	cellular_component [GO:0005575]	1	Spliceosome [sly03040]	1
+slyc	Cluster_19		0		0	cytoskeleton [GO:0005856]	1		0
+slyc	Cluster_20		0	transferase activity [GO:0016740]	1		0	Metabolic pathways [sly01100]	1
+slyc	Cluster_21		0	RNA binding [GO:0003723]; nucleic acid binding [GO:0003676]	2		0	mRNA surveillance pathway [sly03015]	1
+slyc	Cluster_22		0	transcription regulator activity [GO:0140110]	1		0		0
+slyc	Cluster_23		0		0	cytoplasm [GO:0005737]; cytoskeleton [GO:0005856]	2		0
+slyc	Cluster_24	biological_process [GO:0008150]; cell differentiation [GO:0030154]; cellular component organization [GO:0016043]	3	DNA binding [GO:0003677]; DNA-binding transcription factor activity [GO:0003700]	2		0		0
+slyc	Cluster_26	cellular component organization [GO:0016043]; DNA metabolic process [GO:0006259]	2		0		0		0
+slyc	Cluster_27		0		0	membrane [GO:0016020]	1		0
+smoell	Cluster_00	nucleobase-containing compound metabolic process [GO:0006139]; DNA metabolic process [GO:0006259]	2	catalytic activity [GO:0003824]; nuclease activity [GO:0004518]; hydrolase activity [GO:0016787]; RNA binding [GO:0003723]	4	nucleolus [GO:0005730]	1		0
+smoell	Cluster_01		0	DNA-binding transcription factor activity [GO:0003700]	1		0		0
+smoell	Cluster_02	nucleobase-containing compound metabolic process [GO:0006139]; metabolic process [GO:0008152]; translation [GO:0006412]	3	RNA binding [GO:0003723]; nucleic acid binding [GO:0003676]; structural molecule activity [GO:0005198]	3	nucleoplasm [GO:0005654]; ribosome [GO:0005840]	2		0
+smoell	Cluster_03		0	molecular_function [GO:0003674]; RNA binding [GO:0003723]	2		0		0
+smoell	Cluster_04		0	chromatin binding [GO:0003682]	1		0		0
+smoell	Cluster_05	DNA metabolic process [GO:0006259]; cellular component organization [GO:0016043]	2	chromatin binding [GO:0003682]; DNA binding [GO:0003677]; binding [GO:0005488]	3		0		0
+smoell	Cluster_06		0		0	mitochondrion [GO:0005739]	1		0
+smoell	Cluster_07	nucleobase-containing compound metabolic process [GO:0006139]; catabolic process [GO:0009056]	2		0		0		0
+smoell	Cluster_08	epigenetic regulation of gene expression [GO:0040029]; nucleobase-containing compound metabolic process [GO:0006139]	2	chromatin binding [GO:0003682]; catalytic activity [GO:0003824]	2	nucleolus [GO:0005730]	1		0
+smoell	Cluster_09	transport [GO:0006810]; cellular process [GO:0009987]	2		0	endosome [GO:0005768]	1		0
+smoell	Cluster_10		0	structural molecule activity [GO:0005198]	1	mitochondrion [GO:0005739]	1		0
+smoell	Cluster_11	cellular homeostasis [GO:0019725]; response to endogenous stimulus [GO:0009719]; response to chemical [GO:0042221]; cellular component organization [GO:0016043]	4		0		0		0
+smoell	Cluster_12		0		0	cytoplasm [GO:0005737]; plasma membrane [GO:0005886]; cytoskeleton [GO:0005856]	3		0
+smoell	Cluster_13		0	enzyme regulator activity [GO:0030234]; DNA-binding transcription factor activity [GO:0003700]	2		0		0
+smoell	Cluster_14		0		0	cytoskeleton [GO:0005856]	1		0
+smoell	Cluster_15	response to stress [GO:0006950]; DNA metabolic process [GO:0006259]	2		0		0		0
+smoell	Cluster_17	metabolic process [GO:0008152]; response to external stimulus [GO:0009605]; transport [GO:0006810]	3		0		0		0
+smoell	Cluster_18	translation [GO:0006412]	1	structural molecule activity [GO:0005198]	1	ribosome [GO:0005840]; nucleolus [GO:0005730]	2		0
+smoell	Cluster_19	translation [GO:0006412]	1	structural molecule activity [GO:0005198]; RNA binding [GO:0003723]	2	ribosome [GO:0005840]	1		0
+smoell	Cluster_21	epigenetic regulation of gene expression [GO:0040029]; response to external stimulus [GO:0009605]	2	RNA binding [GO:0003723]	1		0		0
+smoell	Cluster_22		0		0	cytosol [GO:0005829]; plasma membrane [GO:0005886]	2		0
+smoell	Cluster_23	cellular component organization [GO:0016043]; protein metabolic process [GO:0019538]	2	carbohydrate binding [GO:0030246]; structural molecule activity [GO:0005198]	2	extracellular region [GO:0005576]	1		0
+smoell	Cluster_24	epigenetic regulation of gene expression [GO:0040029]; protein metabolic process [GO:0019538]; cellular process [GO:0009987]; response to light stimulus [GO:0009416]	4		0		0		0
+smoell	Cluster_26		0	DNA-binding transcription factor activity [GO:0003700]; DNA binding [GO:0003677]; transcription regulator activity [GO:0140110]	3	endoplasmic reticulum [GO:0005783]; Golgi apparatus [GO:0005794]	2		0
+smoell	Cluster_27	nucleobase-containing compound metabolic process [GO:0006139]; metabolic process [GO:0008152]	2	nucleic acid binding [GO:0003676]; transcription regulator activity [GO:0140110]; RNA binding [GO:0003723]	3		0		0
+smoell	Cluster_28		0	nucleic acid binding [GO:0003676]; nuclease activity [GO:0004518]	2		0		0
+stub	Cluster_00	nucleobase-containing compound metabolic process [GO:0006139]; metabolic process [GO:0008152]; embryo development [GO:0009790]; biosynthetic process [GO:0009058]; response to light stimulus [GO:0009416]	5		0	nucleolus [GO:0005730]	1	ATP-dependent chromatin remodeling [sot03082]	1
+stub	Cluster_01	lipid metabolic process [GO:0006629]; response to endogenous stimulus [GO:0009719]; signal transduction [GO:0007165]	3		0	plastid [GO:0009536]	1	Metabolic pathways [sot01100]	1
+stub	Cluster_02	DNA metabolic process [GO:0006259]	1	chromatin binding [GO:0003682]	1	thylakoid [GO:0009579]; nucleolus [GO:0005730]	2		0
+stub	Cluster_03		0		0	plastid [GO:0009536]	1	Spliceosome [sot03040]	1
+stub	Cluster_04	protein modification process [GO:0036211]	1	DNA-binding transcription factor activity [GO:0003700]; signaling receptor activity [GO:0038023]; kinase activity [GO:0016301]; cytoskeletal motor activity [GO:0003774]; enzyme regulator activity [GO:0030234]	5		0		0
+stub	Cluster_05	nucleobase-containing compound metabolic process [GO:0006139]; metabolic process [GO:0008152]	2	nucleic acid binding [GO:0003676]	1	nucleoplasm [GO:0005654]	1	Spliceosome [sot03040]	1
+stub	Cluster_06	translation [GO:0006412]	1	structural molecule activity [GO:0005198]	1	ribosome [GO:0005840]; nucleolus [GO:0005730]	2	Ribosome [sot03010]	1
+stub	Cluster_07		0		0	extracellular region [GO:0005576]	1		0
+stub	Cluster_10	nucleobase-containing compound metabolic process [GO:0006139]; anatomical structure development [GO:0048856]; metabolic process [GO:0008152]	3	chromatin binding [GO:0003682]; molecular_function [GO:0003674]; transcription regulator activity [GO:0140110]; catalytic activity [GO:0003824]	4	nucleolus [GO:0005730]	1	Ribosome biogenesis in eukaryotes [sot03008]	1
+stub	Cluster_11	response to biotic stimulus [GO:0009607]; response to external stimulus [GO:0009605]	2	nucleic acid binding [GO:0003676]	1	cytoplasm [GO:0005737]	1	mRNA surveillance pathway [sot03015]	1
+stub	Cluster_12	protein modification process [GO:0036211]; response to biotic stimulus [GO:0009607]; response to external stimulus [GO:0009605]	3	molecular_function [GO:0003674]; kinase activity [GO:0016301]	2	plasma membrane [GO:0005886]; extracellular region [GO:0005576]	2		0
+stub	Cluster_13		0	nucleic acid binding [GO:0003676]	1		0		0
+stub	Cluster_14	biosynthetic process [GO:0009058]	1	DNA-binding transcription factor activity [GO:0003700]	1		0	Plant hormone signal transduction [sot04075]	1
+stub	Cluster_15	catabolic process [GO:0009056]	1		0	endoplasmic reticulum [GO:0005783]	1	Protein processing in endoplasmic reticulum [sot04141]	1
+stub	Cluster_16	cellular component organization [GO:0016043]; epigenetic regulation of gene expression [GO:0040029]	2	chromatin binding [GO:0003682]	1		0		0
+stub	Cluster_17	protein modification process [GO:0036211]; regulation of molecular function [GO:0065009]	2	kinase activity [GO:0016301]; cytoskeletal motor activity [GO:0003774]; transferase activity [GO:0016740]; transporter activity [GO:0005215]	4	cytoskeleton [GO:0005856]; cytoplasm [GO:0005737]	2		0
+stub	Cluster_18	DNA metabolic process [GO:0006259]; response to abiotic stimulus [GO:0009628]; response to light stimulus [GO:0009416]	3	DNA-binding transcription factor activity [GO:0003700]	1		0		0
+stub	Cluster_19	transport [GO:0006810]	1		0	plastid [GO:0009536]; chloroplast [GO:0009507]	2		0
+stub	Cluster_20	circadian rhythm [GO:0007623]; transport [GO:0006810]	2		0	thylakoid [GO:0009579]; peroxisome [GO:0005777]; plastid [GO:0009536]	3	Endocytosis [sot04144]	1
+stub	Cluster_21	cell cycle [GO:0007049]; DNA metabolic process [GO:0006259]	2		0	thylakoid [GO:0009579]	1		0
+stub	Cluster_23	translation [GO:0006412]; response to light stimulus [GO:0009416]	2	structural molecule activity [GO:0005198]; molecular_function [GO:0003674]	2	ribosome [GO:0005840]	1	Ribosome [sot03010]	1
+stub	Cluster_24	programmed cell death [GO:0012501]; response to biotic stimulus [GO:0009607]; response to external stimulus [GO:0009605]; response to stress [GO:0006950]	4		0	mitochondrion [GO:0005739]	1		0
+stub	Cluster_25		0	kinase activity [GO:0016301]; transferase activity [GO:0016740]; transporter activity [GO:0005215]; DNA-binding transcription factor activity [GO:0003700]	4		0		0
+taes	Cluster_00	DNA metabolic process [GO:0006259]	1	nuclease activity [GO:0004518]	1	plastid [GO:0009536]; chloroplast [GO:0009507]; cytosol [GO:0005829]	3	DNA replication [taes03030]; Base excision repair [taes03410]; Protein export [taes03060]; Cysteine and methionine metabolism [taes00270]	4
+taes	Cluster_01		0		0		0	Homologous recombination [taes03440]; Fanconi anemia pathway [taes03460]	2
+taes	Cluster_02	cellular homeostasis [GO:0019725]; response to endogenous stimulus [GO:0009719]; response to chemical [GO:0042221]; growth [GO:0040007]	4	carbohydrate binding [GO:0030246]	1	vacuole [GO:0005773]	1	Polycomb repressive complex [taes03083]; Circadian rhythm - plant [taes04712]; RNA degradation [taes03018]; Linoleic acid metabolism [taes00591]; Inositol phosphate metabolism [taes00562]; Fanconi anemia pathway [taes03460]	6
+taes	Cluster_03	response to biotic stimulus [GO:0009607]; catabolic process [GO:0009056]; flower development [GO:0009908]; response to external stimulus [GO:0009605]; response to light stimulus [GO:0009416]	5	carbohydrate binding [GO:0030246]	1	nuclear envelope [GO:0005635]	1	RNA degradation [taes03018]; Nucleocytoplasmic transport [taes03013]; RNA polymerase [taes03020]; Endocytosis [taes04144]; Viral life cycle - HIV-1 [taes03250]; Nucleotide excision repair [taes03420]; Plant-pathogen interaction [taes04626]	7
+taes	Cluster_04	lipid metabolic process [GO:0006629]; carbohydrate metabolic process [GO:0005975]; generation of precursor metabolites and energy [GO:0006091]; catabolic process [GO:0009056]	4	cytoskeletal motor activity [GO:0003774]	1	plastid [GO:0009536]; chloroplast [GO:0009507]; endoplasmic reticulum [GO:0005783]; cytoskeleton [GO:0005856]	4	Biosynthesis of secondary metabolites [taes01110]; Terpenoid backbone biosynthesis [taes00900]; Biosynthesis of amino acids [taes01230]; Carbon metabolism [taes01200]; Nitrogen metabolism [taes00910]; 2-Oxocarboxylic acid metabolism [taes01210]; Alanine, aspartate and glutamate metabolism [taes00250]; Starch and sucrose metabolism [taes00500]; Glyoxylate and dicarboxylate metabolism [taes00630]; Glutathione metabolism [taes00480]; Biosynthesis of cofactors [taes01240]; Cysteine and methionine metabolism [taes00270]; Glycine, serine and threonine metabolism [taes00260]; Pyruvate metabolism [taes00620]; Pentose phosphate pathway [taes00030]; Carbon fixation by Calvin cycle [taes00710]	16
+taes	Cluster_05	DNA metabolic process [GO:0006259]; translation [GO:0006412]; cell cycle [GO:0007049]; growth [GO:0040007]	4	structural molecule activity [GO:0005198]; transcription regulator activity [GO:0140110]	2	nucleolus [GO:0005730]; ribosome [GO:0005840]; nucleoplasm [GO:0005654]	3	Ribosome biogenesis in eukaryotes [taes03008]; Basal transcription factors [taes03022]; ATP-dependent chromatin remodeling [taes03082]; Aminoacyl-tRNA biosynthesis [taes00970]; Ribosome [taes03010]; Base excision repair [taes03410]	6
+taes	Cluster_06	carbohydrate metabolic process [GO:0005975]	1		0	peroxisome [GO:0005777]; extracellular region [GO:0005576]	2	Lysine degradation [taes00310]; Lipoic acid metabolism [taes00785]; 2-Oxocarboxylic acid metabolism [taes01210]; Carbon metabolism [taes01200]; Citrate cycle (TCA cycle) [taes00020]; Folate transport and metabolism [taes04981]; Peroxisome [taes04146]	7
+taes	Cluster_07		0		0	endoplasmic reticulum [GO:0005783]	1	Cysteine and methionine metabolism [taes00270]	1
+taes	Cluster_08	carbohydrate metabolic process [GO:0005975]	1	signaling receptor activity [GO:0038023]	1		0	Plant-pathogen interaction [taes04626]; Plant hormone signal transduction [taes04075]	2
+taes	Cluster_09	programmed cell death [GO:0012501]	1	molecular_function [GO:0003674]; enzyme regulator activity [GO:0030234]	2	Golgi apparatus [GO:0005794]; mitochondrion [GO:0005739]; cytosol [GO:0005829]; cytoskeleton [GO:0005856]	4	ATP-dependent chromatin remodeling [taes03082]; Phosphatidylinositol signaling system [taes04070]; Glycerophospholipid metabolism [taes00564]; Glycerolipid metabolism [taes00561]; Inositol phosphate metabolism [taes00562]	5
+taes	Cluster_10	response to endogenous stimulus [GO:0009719]; response to chemical [GO:0042221]	2	transcription regulator activity [GO:0140110]; chromatin binding [GO:0003682]	2	endosome [GO:0005768]	1	RNA degradation [taes03018]; MAPK signaling pathway - plant [taes04016]; Basal transcription factors [taes03022]; Viral life cycle - HIV-1 [taes03250]; Cadherin signaling [taes04519]	5
+taes	Cluster_11	catabolic process [GO:0009056]	1	molecular_function [GO:0003674]	1	extracellular region [GO:0005576]; thylakoid [GO:0009579]	2	Phenylpropanoid biosynthesis [taes00940]; Sulfur metabolism [taes00920]; Biosynthesis of secondary metabolites [taes01110]; Cysteine and methionine metabolism [taes00270]; Spliceosome [taes03040]; RNA degradation [taes03018]; Ubiquinone and other terpenoid-quinone biosynthesis [taes00130]	7
+taes	Cluster_12	embryo development [GO:0009790]; reproductive process [GO:0022414]; translation [GO:0006412]	3	structural molecule activity [GO:0005198]; lipid binding [GO:0008289]	2	mitochondrion [GO:0005739]	1	ATP-dependent chromatin remodeling [taes03082]; Protein processing in endoplasmic reticulum [taes04141]; Ribosome [taes03010]; Proteasome [taes03050]; Pyruvate metabolism [taes00620]; Glycolysis / Gluconeogenesis [taes00010]	6
+taes	Cluster_13		0		0		0	Cysteine and methionine metabolism [taes00270]	1
+taes	Cluster_14	response to abiotic stimulus [GO:0009628]; response to endogenous stimulus [GO:0009719]; response to chemical [GO:0042221]	3		0		0	RNA degradation [taes03018]; Nucleotide excision repair [taes03420]	2
+taes	Cluster_15	programmed cell death [GO:0012501]; epigenetic regulation of gene expression [GO:0040029]; lipid metabolic process [GO:0006629]; response to biotic stimulus [GO:0009607]	4	chromatin binding [GO:0003682]; carbohydrate binding [GO:0030246]	2	nucleolus [GO:0005730]; endoplasmic reticulum [GO:0005783]; plastid [GO:0009536]; chloroplast [GO:0009507]	4	Phagosome [taes04145]; Inositol phosphate metabolism [taes00562]; Phosphatidylinositol signaling system [taes04070]; Ubiquitin mediated proteolysis [taes04120]; Lysosome biogenesis [taes04142]; Efferocytosis [taes04148]; ATP-dependent chromatin remodeling [taes03082]; RNA polymerase [taes03020]; Protein processing in endoplasmic reticulum [taes04141]; Cysteine and methionine metabolism [taes00270]	10
+taes	Cluster_16	response to endogenous stimulus [GO:0009719]	1	lipid binding [GO:0008289]	1		0	Protein export [taes03060]; Homologous recombination [taes03440]; ATP-dependent chromatin remodeling [taes03082]	3
+taes	Cluster_17		0		0	nucleolus [GO:0005730]	1	Spliceosome [taes03040]; mRNA surveillance pathway [taes03015]; Nucleocytoplasmic transport [taes03013]; Ribosome biogenesis in eukaryotes [taes03008]; Cornified envelope formation [taes04382]	5
+taes	Cluster_18	DNA metabolic process [GO:0006259]; epigenetic regulation of gene expression [GO:0040029]	2	chromatin binding [GO:0003682]	1	nucleolus [GO:0005730]	1	Spliceosome [taes03040]	1
+taes	Cluster_19		0	nuclease activity [GO:0004518]	1		0	Autophagy - other [taes04136]; ABC transporters [taes02010]; Lysosome biogenesis [taes04142]; Circadian rhythm - plant [taes04712]	4
+taes	Cluster_20	translation [GO:0006412]	1		0	ribosome [GO:0005840]; nucleoplasm [GO:0005654]; extracellular region [GO:0005576]	3	Spliceosome [taes03040]; Ribosome [taes03010]; alpha-Linolenic acid metabolism [taes00592]	3
+taes	Cluster_21	translation [GO:0006412]; cell cycle [GO:0007049]; DNA metabolic process [GO:0006259]; epigenetic regulation of gene expression [GO:0040029]; reproductive process [GO:0022414]; regulation of molecular function [GO:0065009]	6	structural molecule activity [GO:0005198]; cytoskeletal motor activity [GO:0003774]; molecular_function [GO:0003674]	3	cytoskeleton [GO:0005856]; ribosome [GO:0005840]	2	Ribosome [taes03010]; Homologous recombination [taes03440]; ATP-dependent chromatin remodeling [taes03082]; Polycomb repressive complex [taes03083]; Base excision repair [taes03410]; Oxidative phosphorylation [taes00190]	6
+taes	Cluster_22	epigenetic regulation of gene expression [GO:0040029]; DNA metabolic process [GO:0006259]; cell cycle [GO:0007049]	3	chromatin binding [GO:0003682]	1		0	Homologous recombination [taes03440]; RNA degradation [taes03018]	2
+taes	Cluster_23	response to abiotic stimulus [GO:0009628]; response to chemical [GO:0042221]	2		0	cytoskeleton [GO:0005856]	1	Lysine degradation [taes00310]; Circadian rhythm - plant [taes04712]; mRNA surveillance pathway [taes03015]	3
+taes	Cluster_24		0	cytoskeletal motor activity [GO:0003774]	1	plastid [GO:0009536]; chloroplast [GO:0009507]; peroxisome [GO:0005777]	3	Purine metabolism [taes00230]; Phenylalanine, tyrosine and tryptophan biosynthesis [taes00400]; Biosynthesis of amino acids [taes01230]; Biosynthesis of secondary metabolites [taes01110]; Nicotinate and nicotinamide metabolism [taes00760]; Motor proteins [taes04814]; Alanine, aspartate and glutamate metabolism [taes00250]; Glycine, serine and threonine metabolism [taes00260]; Peroxisome [taes04146]; Plant hormone signal transduction [taes04075]	10
+zmays	Cluster_00		0	molecular_function [GO:0003674]; enzyme regulator activity [GO:0030234]	2	peroxisome [GO:0005777]	1		0
+zmays	Cluster_01	response to light stimulus [GO:0009416]; photosynthesis [GO:0015979]	2	nuclease activity [GO:0004518]	1	thylakoid [GO:0009579]	1		0
+zmays	Cluster_02		0		0	ribosome [GO:0005840]	1		0
+zmays	Cluster_03		0	cytoskeletal motor activity [GO:0003774]	1		0	Metabolic pathways [zma01100]; Base excision repair [zma03410]; Biosynthesis of secondary metabolites [zma01110]	3
+zmays	Cluster_04	DNA metabolic process [GO:0006259]; epigenetic regulation of gene expression [GO:0040029]	2	chromatin binding [GO:0003682]; transcription regulator activity [GO:0140110]	2		0	ATP-dependent chromatin remodeling [zma03082]	1
+zmays	Cluster_05	response to stress [GO:0006950]; protein modification process [GO:0036211]; epigenetic regulation of gene expression [GO:0040029]; catabolic process [GO:0009056]; DNA metabolic process [GO:0006259]	5	chromatin binding [GO:0003682]; transcription regulator activity [GO:0140110]	2	cytosol [GO:0005829]	1	ATP-dependent chromatin remodeling [zma03082]; Phagosome [zma04145]; Basal transcription factors [zma03022]; Circadian rhythm - plant [zma04712]; Inositol phosphate metabolism [zma00562]; Phosphatidylinositol signaling system [zma04070]	6
+zmays	Cluster_06	translation [GO:0006412]	1	nucleic acid binding [GO:0003676]	1	ribosome [GO:0005840]; nucleoplasm [GO:0005654]	2	Spliceosome [zma03040]	1
+zmays	Cluster_07		0		0		0	ATP-dependent chromatin remodeling [zma03082]	1
+zmays	Cluster_08	catabolic process [GO:0009056]	1	nucleic acid binding [GO:0003676]	1	endosome [GO:0005768]; nuclear envelope [GO:0005635]	2	mRNA surveillance pathway [zma03015]; Nucleocytoplasmic transport [zma03013]; RNA degradation [zma03018]; Endocytosis [zma04144]; Viral life cycle - HIV-1 [zma03250]	5
+zmays	Cluster_09	post-embryonic development [GO:0009791]; translation [GO:0006412]; response to light stimulus [GO:0009416]; carbohydrate metabolic process [GO:0005975]	4		0		0	Metabolic pathways [zma01100]; Biosynthesis of secondary metabolites [zma01110]; Pyruvate metabolism [zma00620]; Biosynthesis of amino acids [zma01230]	4
+zmays	Cluster_10	flower development [GO:0009908]; cell differentiation [GO:0030154]	2		0	extracellular region [GO:0005576]	1	Spliceosome [zma03040]	1
+zmays	Cluster_11	response to abiotic stimulus [GO:0009628]	1		0	nuclear envelope [GO:0005635]; nucleolus [GO:0005730]	2		0
+zmays	Cluster_12		0		0	endosome [GO:0005768]	1	Basal transcription factors [zma03022]	1
+zmays	Cluster_13	epigenetic regulation of gene expression [GO:0040029]; biosynthetic process [GO:0009058]; translation [GO:0006412]	3	structural molecule activity [GO:0005198]; molecular_function [GO:0003674]; cytoskeletal motor activity [GO:0003774]	3	cytoskeleton [GO:0005856]	1		0
+zmays	Cluster_14	protein modification process [GO:0036211]	1		0	nuclear envelope [GO:0005635]; vacuole [GO:0005773]	2		0
+zmays	Cluster_15	catabolic process [GO:0009056]; programmed cell death [GO:0012501]; lipid metabolic process [GO:0006629]	3	transporter activity [GO:0005215]	1	extracellular region [GO:0005576]	1	Metabolic pathways [zma01100]; Biosynthesis of secondary metabolites [zma01110]; Phenylpropanoid biosynthesis [zma00940]; Biosynthesis of cofactors [zma01240]; Starch and sucrose metabolism [zma00500]	5
+zmays	Cluster_16		0	structural molecule activity [GO:0005198]; lipid binding [GO:0008289]	2	mitochondrion [GO:0005739]; Golgi apparatus [GO:0005794]	2	Lipoic acid metabolism [zma00785]; Citrate cycle (TCA cycle) [zma00020]; 2-Oxocarboxylic acid metabolism [zma01210]; Carbon metabolism [zma01200]; Lysine degradation [zma00310]; Pyruvate metabolism [zma00620]; Protein export [zma03060]	7
+zmays	Cluster_17	response to light stimulus [GO:0009416]	1		0	thylakoid [GO:0009579]; plastid [GO:0009536]	2	Plant hormone signal transduction [zma04075]; Plant-pathogen interaction [zma04626]	2
+zmays	Cluster_18		0	lipid binding [GO:0008289]; chromatin binding [GO:0003682]	2		0		0
+zmays	Cluster_19	flower development [GO:0009908]	1	nucleic acid binding [GO:0003676]	1	cytoskeleton [GO:0005856]; extracellular region [GO:0005576]; endoplasmic reticulum [GO:0005783]	3		0
+zmays	Cluster_20	generation of precursor metabolites and energy [GO:0006091]; catabolic process [GO:0009056]; cellular homeostasis [GO:0019725]; translation [GO:0006412]	4	molecular_function [GO:0003674]; cytoskeletal motor activity [GO:0003774]	2	extracellular region [GO:0005576]; chloroplast [GO:0009507]	2	Biosynthesis of cofactors [zma01240]	1
+zmays	Cluster_21	epigenetic regulation of gene expression [GO:0040029]; programmed cell death [GO:0012501]; cell cycle [GO:0007049]	3	molecular_function [GO:0003674]; chromatin binding [GO:0003682]	2	Golgi apparatus [GO:0005794]	1	RNA polymerase [zma03020]; Protein export [zma03060]	2
+zmays	Cluster_22		0	nucleic acid binding [GO:0003676]; nuclease activity [GO:0004518]	2	nucleolus [GO:0005730]; ribosome [GO:0005840]	2	Spliceosome [zma03040]; mRNA surveillance pathway [zma03015]; Ribosome [zma03010]	3
+zmays	Cluster_23		0	enzyme regulator activity [GO:0030234]; signaling receptor activity [GO:0038023]; transporter activity [GO:0005215]	3	plasma membrane [GO:0005886]	1	ABC transporters [zma02010]; Autophagy - other [zma04136]	2
+zmays	Cluster_24	response to light stimulus [GO:0009416]; cell differentiation [GO:0030154]	2	enzyme regulator activity [GO:0030234]	1		0		0
+zmays	Cluster_25	translation [GO:0006412]; DNA metabolic process [GO:0006259]	2	transcription regulator activity [GO:0140110]; nucleic acid binding [GO:0003676]; structural molecule activity [GO:0005198]; molecular_function [GO:0003674]	4	nucleolus [GO:0005730]; ribosome [GO:0005840]; nucleoplasm [GO:0005654]	3	Ribosome biogenesis in eukaryotes [zma03008]	1
+zmays	Cluster_26	response to chemical [GO:0042221]; epigenetic regulation of gene expression [GO:0040029]	2	chromatin binding [GO:0003682]	1	cytoskeleton [GO:0005856]	1		0
