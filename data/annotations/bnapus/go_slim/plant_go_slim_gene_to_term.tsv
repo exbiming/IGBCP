@@ -1,0 +1,1369 @@
+annotation_key	source_go_id	source_go_name	source_namespace	evidence_code	slim_go_id	slim_name	slim_namespace
+CDY39815	GO:0051127	positive regulation of actin nucleation	biological_process	IEA	GO:0008150	biological_process	biological_process
+CDX80841	GO:0016592	mediator complex	cellular_component	IEA	GO:0005575	cellular_component	cellular_component
+CDX80891	GO:0003735	structural constituent of ribosome	molecular_function	IEA	GO:0005198	structural molecule activity	molecular_function
+CDX80891	GO:0003729	mRNA binding	molecular_function	IEA	GO:0003723	RNA binding	molecular_function
+CDY68135	GO:0006979	response to oxidative stress	biological_process	IEA	GO:0006950	response to stress	biological_process
+CDX76201	GO:0042742	defense response to bacterium	biological_process		GO:0006950	response to stress	biological_process
+CDX76201	GO:0042742	defense response to bacterium	biological_process		GO:0009605	response to external stimulus	biological_process
+CDX76201	GO:0042742	defense response to bacterium	biological_process		GO:0009607	response to biotic stimulus	biological_process
+CDY47466	GO:0005634	nucleus	cellular_component	IEA	GO:0005634	nucleus	cellular_component
+CDY47466	GO:0080188	gene silencing by siRNA-directed DNA methylation	biological_process	IEA	GO:0040029	epigenetic regulation of gene expression	biological_process
+CDY47466	GO:0042393	histone binding	molecular_function	IEA	GO:0005515	protein binding	molecular_function
+CDX74132	GO:0048868	pollen tube development	biological_process	IEA	GO:0022414	reproductive process	biological_process
+CDX74132	GO:0048868	pollen tube development	biological_process	IEA	GO:0048856	anatomical structure development	biological_process
+CDY29293	GO:0009733	response to auxin	biological_process	IEA	GO:0009719	response to endogenous stimulus	biological_process
+CDY29293	GO:0009733	response to auxin	biological_process	IEA	GO:0042221	response to chemical	biological_process
+CDY47646	GO:0016607	nuclear speck	cellular_component	IEA	GO:0005575	cellular_component	cellular_component
+CDY47646	GO:0042802	identical protein binding	molecular_function	IEA	GO:0005515	protein binding	molecular_function
+CDY47646	GO:0003729	mRNA binding	molecular_function	IEA	GO:0003723	RNA binding	molecular_function
+CDX74423	GO:0003729	mRNA binding	molecular_function		GO:0003723	RNA binding	molecular_function
+CDY67534	GO:0005634	nucleus	cellular_component	IEA	GO:0005634	nucleus	cellular_component
+CDY67534	GO:0046982	protein heterodimerization activity	molecular_function	IEA	GO:0005515	protein binding	molecular_function
+CDY67534	GO:0009555			IEA	GO:0007275	multicellular organism development	biological_process
+CDY67534	GO:0003677	DNA binding	molecular_function	IEA	GO:0003677	DNA binding	molecular_function
+CDY67534	GO:0048653	anther development	biological_process	IEA	GO:0022414	reproductive process	biological_process
+CDY67534	GO:0048653	anther development	biological_process	IEA	GO:0048856	anatomical structure development	biological_process
+CDY67534	GO:0045893	positive regulation of DNA-templated transcription	biological_process	IEA	GO:0008150	biological_process	biological_process
+CDX97589	GO:0007623	circadian rhythm	biological_process	IEA	GO:0007623	circadian rhythm	biological_process
+CDX97565	GO:0005886	plasma membrane	cellular_component	IEA	GO:0005886	plasma membrane	cellular_component
+CDX97565	GO:0004842	ubiquitin-protein transferase activity	molecular_function	IEA	GO:0016740	transferase activity	molecular_function
+CDX97565	GO:0048577	negative regulation of short-day photoperiodism, flowering	biological_process	IEA	GO:0008150	biological_process	biological_process
+CDX99755	GO:0000976	transcription cis-regulatory region binding	molecular_function		GO:0003677	DNA binding	molecular_function
+CDY25166	GO:0009414	response to water deprivation	biological_process	IEA	GO:0006950	response to stress	biological_process
+CDY25166	GO:0009414	response to water deprivation	biological_process	IEA	GO:0009628	response to abiotic stimulus	biological_process
+CDY25166	GO:0009414	response to water deprivation	biological_process	IEA	GO:0042221	response to chemical	biological_process
+CDY61894	GO:0005794	Golgi apparatus	cellular_component	IEA	GO:0005794	Golgi apparatus	cellular_component
+CDY61894	GO:0009846			IEA	GO:0008150	biological_process	biological_process
+CDY61893	GO:0006949	syncytium formation	biological_process	IEA	GO:0009987	cellular process	biological_process
+CDY51948	GO:0009860			IEA	GO:0016049	cell growth	biological_process
+CDY51948	GO:0009860			IEA	GO:0022414	reproductive process	biological_process
+CDY41129	GO:0004620	phospholipase activity	molecular_function	IEA	GO:0016787	hydrolase activity	molecular_function
+CDY41129	GO:0009409	response to cold	biological_process	IEA	GO:0006950	response to stress	biological_process
+CDY41129	GO:0009409	response to cold	biological_process	IEA	GO:0009628	response to abiotic stimulus	biological_process
+CDY41129	GO:0008610	lipid biosynthetic process	biological_process	IEA	GO:0006629	lipid metabolic process	biological_process
+CDY41129	GO:0008610	lipid biosynthetic process	biological_process	IEA	GO:0009058	biosynthetic process	biological_process
+CDY41560	GO:0016020	membrane	cellular_component	IEA	GO:0016020	membrane	cellular_component
+CDY41560	GO:0005774	vacuolar membrane	cellular_component	IEA	GO:0016020	membrane	cellular_component
+CDY41560	GO:0010043	response to zinc ion	biological_process	IEA	GO:0042221	response to chemical	biological_process
+CDY41560	GO:0140486			IEA	GO:0003674	molecular_function	molecular_function
+CDY41560	GO:0005385	zinc ion transmembrane transporter activity	molecular_function	IEA	GO:0005215	transporter activity	molecular_function
+CDY41560	GO:0046873	metal ion transmembrane transporter activity	molecular_function	IEA	GO:0005215	transporter activity	molecular_function
+CDY41560	GO:0006829	zinc ion transport	biological_process	IEA	GO:0006810	transport	biological_process
+CDY37708	GO:0005886	plasma membrane	cellular_component	IEA	GO:0005886	plasma membrane	cellular_component
+CDY37708	GO:0071323	cellular response to chitin	biological_process	IEA	GO:0009987	cellular process	biological_process
+CDY37708	GO:0071323	cellular response to chitin	biological_process	IEA	GO:0042221	response to chemical	biological_process
+CDY37708	GO:0045087	innate immune response	biological_process	IEA	GO:0006950	response to stress	biological_process
+CDY37708	GO:0045087	innate immune response	biological_process	IEA	GO:0009605	response to external stimulus	biological_process
+CDY37708	GO:0045087	innate immune response	biological_process	IEA	GO:0009607	response to biotic stimulus	biological_process
+CDY37708	GO:0042803	protein homodimerization activity	molecular_function	IEA	GO:0005515	protein binding	molecular_function
+CDY37708	GO:0008061	chitin binding	molecular_function	IEA	GO:0005488	binding	molecular_function
+CDX69328	GO:0009664	plant-type cell wall organization	biological_process	IEA	GO:0016043	cellular component organization	biological_process
+CDY38177	GO:1990110	callus formation	biological_process	IEA	GO:0008150	biological_process	biological_process
+CDY38177	GO:0000976	transcription cis-regulatory region binding	molecular_function	IEA	GO:0003677	DNA binding	molecular_function
+CDY38177	GO:0048759	xylem vessel member cell differentiation	biological_process	IEA	GO:0030154	cell differentiation	biological_process
+CDY38177	GO:1901348	positive regulation of secondary cell wall biogenesis	biological_process	IEA	GO:0008150	biological_process	biological_process
+CDY38177	GO:0006355	regulation of DNA-templated transcription	biological_process	IEA	GO:0008150	biological_process	biological_process
+CDX71643	GO:0003729	mRNA binding	molecular_function		GO:0003723	RNA binding	molecular_function
+CDX71643	GO:0015979	photosynthesis	biological_process		GO:0015979	photosynthesis	biological_process
+CDX95687	GO:0000976	transcription cis-regulatory region binding	molecular_function		GO:0003677	DNA binding	molecular_function
+CDX95687	GO:0048366	leaf development	biological_process		GO:0048856	anatomical structure development	biological_process
+CDX95687	GO:0048825	cotyledon development	biological_process		GO:0009790	embryo development	biological_process
+CDX95687	GO:0048825	cotyledon development	biological_process		GO:0022414	reproductive process	biological_process
+CDX78695	GO:0005829	cytosol	cellular_component	IEA	GO:0005829	cytosol	cellular_component
+CDX78695	GO:0005794	Golgi apparatus	cellular_component	IEA	GO:0005794	Golgi apparatus	cellular_component
+CDY39288	GO:0009507	chloroplast	cellular_component	IEA	GO:0009507	chloroplast	cellular_component
+CDY39288	GO:0016887	ATP hydrolysis activity	molecular_function	IEA	GO:0016787	hydrolase activity	molecular_function
+CDY39288	GO:0006869	lipid transport	biological_process	IEA	GO:0006810	transport	biological_process
+CDY04820	GO:0042742	defense response to bacterium	biological_process		GO:0006950	response to stress	biological_process
+CDY04820	GO:0042742	defense response to bacterium	biological_process		GO:0009605	response to external stimulus	biological_process
+CDY04820	GO:0042742	defense response to bacterium	biological_process		GO:0009607	response to biotic stimulus	biological_process
+CDY04820	GO:0009863				GO:0007165	signal transduction	biological_process
+CDY04828	GO:0005737	cytoplasm	cellular_component	IEA	GO:0005737	cytoplasm	cellular_component
+CDY04828	GO:0005634	nucleus	cellular_component	IEA	GO:0005634	nucleus	cellular_component
+CDY04828	GO:0009749	response to glucose	biological_process	IEA	GO:0042221	response to chemical	biological_process
+CDY04828	GO:0009737	response to abscisic acid	biological_process	IEA	GO:0009719	response to endogenous stimulus	biological_process
+CDY04828	GO:0009737	response to abscisic acid	biological_process	IEA	GO:0042221	response to chemical	biological_process
+CDY04828	GO:0009651	response to salt stress	biological_process	IEA	GO:0006950	response to stress	biological_process
+CDY04828	GO:0009651	response to salt stress	biological_process	IEA	GO:0009628	response to abiotic stimulus	biological_process
+CDY04828	GO:0009414	response to water deprivation	biological_process	IEA	GO:0006950	response to stress	biological_process
+CDY04828	GO:0009414	response to water deprivation	biological_process	IEA	GO:0009628	response to abiotic stimulus	biological_process
+CDY04828	GO:0009414	response to water deprivation	biological_process	IEA	GO:0042221	response to chemical	biological_process
+CDY04828	GO:0009408	response to heat	biological_process	IEA	GO:0006950	response to stress	biological_process
+CDY04828	GO:0009408	response to heat	biological_process	IEA	GO:0009628	response to abiotic stimulus	biological_process
+CDY04828	GO:0009409	response to cold	biological_process	IEA	GO:0006950	response to stress	biological_process
+CDY04828	GO:0009409	response to cold	biological_process	IEA	GO:0009628	response to abiotic stimulus	biological_process
+CDY04828	GO:0006979	response to oxidative stress	biological_process	IEA	GO:0006950	response to stress	biological_process
+CDY04828	GO:0019900	kinase binding	molecular_function	IEA	GO:0005515	protein binding	molecular_function
+CDY04866	GO:0004364	glutathione transferase activity	molecular_function		GO:0016740	transferase activity	molecular_function
+CDY04829	GO:0009788			IEA	GO:0008150	biological_process	biological_process
+CDY04834	GO:0019904	protein domain specific binding	molecular_function	IEA	GO:0005515	protein binding	molecular_function
+CDY04834	GO:0003729	mRNA binding	molecular_function	IEA	GO:0003723	RNA binding	molecular_function
+CDY04842	GO:0005634	nucleus	cellular_component		GO:0005634	nucleus	cellular_component
+CDY04858	GO:0000792	heterochromatin	cellular_component		GO:0005575	cellular_component	cellular_component
+CDY04858	GO:0070828	heterochromatin organization	biological_process		GO:0016043	cellular component organization	biological_process
+CDY04858	GO:0003682	chromatin binding	molecular_function		GO:0003682	chromatin binding	molecular_function
+CDY04858	GO:0000775	chromosome, centromeric region	cellular_component		GO:0005575	cellular_component	cellular_component
+CDY04827	GO:0005856	cytoskeleton	cellular_component	IEA	GO:0005856	cytoskeleton	cellular_component
+CDY04827	GO:0005730	nucleolus	cellular_component	IEA	GO:0005730	nucleolus	cellular_component
+CDY04827	GO:0051510	regulation of unidimensional cell growth	biological_process	IEA	GO:0008150	biological_process	biological_process
+CDY04827	GO:0045892	negative regulation of DNA-templated transcription	biological_process	IEA	GO:0008150	biological_process	biological_process
+CDY04827	GO:0043622	cortical microtubule organization	biological_process	IEA	GO:0016043	cellular component organization	biological_process
+CDY04840	GO:0006396	RNA processing	biological_process		GO:0008152	metabolic process	biological_process
+CDY04840	GO:0035194	regulatory ncRNA-mediated post-transcriptional gene silencing	biological_process		GO:0008150	biological_process	biological_process
+CDY14842	GO:0005739	mitochondrion	cellular_component	IEA	GO:0005739	mitochondrion	cellular_component
+CDY14842	GO:0048366	leaf development	biological_process	IEA	GO:0048856	anatomical structure development	biological_process
+CDY14842	GO:0015979	photosynthesis	biological_process	IEA	GO:0015979	photosynthesis	biological_process
+CDY14842	GO:0010039	response to iron ion	biological_process	IEA	GO:0042221	response to chemical	biological_process
+CDY14842	GO:0009908			IEA	GO:0009908	flower development	biological_process
+CDY14842	GO:0006826	iron ion transport	biological_process	IEA	GO:0006810	transport	biological_process
+CDY14842	GO:0000302	response to reactive oxygen species	biological_process	IEA	GO:0006950	response to stress	biological_process
+CDY14842	GO:0000302	response to reactive oxygen species	biological_process	IEA	GO:0042221	response to chemical	biological_process
+CDY44802	GO:0003735	structural constituent of ribosome	molecular_function	IEA	GO:0005198	structural molecule activity	molecular_function
+CDX99383	GO:0016020	membrane	cellular_component	IEA	GO:0016020	membrane	cellular_component
+CDX99383	GO:0005886	plasma membrane	cellular_component	IEA	GO:0005886	plasma membrane	cellular_component
+CDX99383	GO:0009808	lignin metabolic process	biological_process	IEA	GO:0019748	secondary metabolic process	biological_process
+CDX70162	GO:0004842	ubiquitin-protein transferase activity	molecular_function	IEA	GO:0016740	transferase activity	molecular_function
+CDX70162	GO:0080141	regulation of jasmonic acid biosynthetic process	biological_process	IEA	GO:0008150	biological_process	biological_process
+CDX70162	GO:0048443	stamen development	biological_process	IEA	GO:0022414	reproductive process	biological_process
+CDX70162	GO:0048443	stamen development	biological_process	IEA	GO:0048856	anatomical structure development	biological_process
+CDX70162	GO:0016567	protein ubiquitination	biological_process	IEA	GO:0036211	protein modification process	biological_process
+CDX70162	GO:0009901			IEA	GO:0022414	reproductive process	biological_process
+CDX70162	GO:0009555			IEA	GO:0007275	multicellular organism development	biological_process
+CDX69506	GO:0009958				GO:0009606	tropism	biological_process
+CDX69506	GO:0009958				GO:0009628	response to abiotic stimulus	biological_process
+CDX70305	GO:0005737	cytoplasm	cellular_component		GO:0005737	cytoplasm	cellular_component
+CDY43716	GO:0005739	mitochondrion	cellular_component	IEA	GO:0005739	mitochondrion	cellular_component
+CDY43716	GO:0031930	mitochondria-nucleus signaling pathway	biological_process	IEA	GO:0007165	signal transduction	biological_process
+CDY43716	GO:0006096	glycolytic process	biological_process	IEA	GO:0005975	carbohydrate metabolic process	biological_process
+CDY43716	GO:0006096	glycolytic process	biological_process	IEA	GO:0006091	generation of precursor metabolites and energy	biological_process
+CDY43716	GO:0006096	glycolytic process	biological_process	IEA	GO:0006139	nucleobase-containing compound metabolic process	biological_process
+CDY43716	GO:0006096	glycolytic process	biological_process	IEA	GO:0009056	catabolic process	biological_process
+CDY43716	GO:0006094	gluconeogenesis	biological_process	IEA	GO:0005975	carbohydrate metabolic process	biological_process
+CDY43716	GO:0006094	gluconeogenesis	biological_process	IEA	GO:0009058	biosynthetic process	biological_process
+CDY43716	GO:0003729	mRNA binding	molecular_function	IEA	GO:0003723	RNA binding	molecular_function
+CDY43716	GO:0004332	fructose-bisphosphate aldolase activity	molecular_function	IEA	GO:0003824	catalytic activity	molecular_function
+CDY18030	GO:0005634	nucleus	cellular_component	IEA	GO:0005634	nucleus	cellular_component
+CDY37007	GO:0004601	peroxidase activity	molecular_function	IEA	GO:0003824	catalytic activity	molecular_function
+CDY37007	GO:0050832	defense response to fungus	biological_process	IEA	GO:0006950	response to stress	biological_process
+CDY37007	GO:0050832	defense response to fungus	biological_process	IEA	GO:0009605	response to external stimulus	biological_process
+CDY37007	GO:0050832	defense response to fungus	biological_process	IEA	GO:0009607	response to biotic stimulus	biological_process
+CDX99798	GO:0051707	response to other organism	biological_process	IEA	GO:0009605	response to external stimulus	biological_process
+CDX99798	GO:0051707	response to other organism	biological_process	IEA	GO:0009607	response to biotic stimulus	biological_process
+CDX99798	GO:0042742	defense response to bacterium	biological_process	IEA	GO:0006950	response to stress	biological_process
+CDX99798	GO:0042742	defense response to bacterium	biological_process	IEA	GO:0009605	response to external stimulus	biological_process
+CDX99798	GO:0042742	defense response to bacterium	biological_process	IEA	GO:0009607	response to biotic stimulus	biological_process
+CDX99798	GO:0009414	response to water deprivation	biological_process	IEA	GO:0006950	response to stress	biological_process
+CDX99798	GO:0009414	response to water deprivation	biological_process	IEA	GO:0009628	response to abiotic stimulus	biological_process
+CDX99798	GO:0009414	response to water deprivation	biological_process	IEA	GO:0042221	response to chemical	biological_process
+CDY70665	GO:0005730	nucleolus	cellular_component	IEA	GO:0005730	nucleolus	cellular_component
+CDY70665	GO:0032183			IEA	GO:0005515	protein binding	molecular_function
+CDY70665	GO:0010228	vegetative to reproductive phase transition of meristem	biological_process	IEA	GO:0022414	reproductive process	biological_process
+CDY70665	GO:0006511	ubiquitin-dependent protein catabolic process	biological_process	IEA	GO:0009056	catabolic process	biological_process
+CDY70665	GO:0006511	ubiquitin-dependent protein catabolic process	biological_process	IEA	GO:0019538	protein metabolic process	biological_process
+CDY36718	GO:0005794	Golgi apparatus	cellular_component	IEA	GO:0005794	Golgi apparatus	cellular_component
+CDY36718	GO:0035884	arabinan biosynthetic process	biological_process	IEA	GO:0005975	carbohydrate metabolic process	biological_process
+CDY36718	GO:0035884	arabinan biosynthetic process	biological_process	IEA	GO:0009058	biosynthetic process	biological_process
+CDY36718	GO:0009832	plant-type cell wall biogenesis	biological_process	IEA	GO:0009987	cellular process	biological_process
+CDY41632	GO:0005829	cytosol	cellular_component	IEA	GO:0005829	cytosol	cellular_component
+CDY41632	GO:0004674	protein serine/threonine kinase activity	molecular_function	IEA	GO:0016301	kinase activity	molecular_function
+CDY41632	GO:0009658	chloroplast organization	biological_process	IEA	GO:0016043	cellular component organization	biological_process
+CDX79409	GO:0005737	cytoplasm	cellular_component		GO:0005737	cytoplasm	cellular_component
+CDX79409	GO:0005794	Golgi apparatus	cellular_component		GO:0005794	Golgi apparatus	cellular_component
+CDY23202	GO:0005730	nucleolus	cellular_component	IEA	GO:0005730	nucleolus	cellular_component
+CDY23202	GO:0005874	microtubule	cellular_component	IEA	GO:0005575	cellular_component	cellular_component
+CDX93568	GO:0003735	structural constituent of ribosome	molecular_function		GO:0005198	structural molecule activity	molecular_function
+CDY70750	GO:0016567	protein ubiquitination	biological_process	IEA	GO:0036211	protein modification process	biological_process
+CDY70750	GO:0004842	ubiquitin-protein transferase activity	molecular_function	IEA	GO:0016740	transferase activity	molecular_function
+CDY70750	GO:0098542	defense response to other organism	biological_process	IEA	GO:0006950	response to stress	biological_process
+CDY70750	GO:0098542	defense response to other organism	biological_process	IEA	GO:0009605	response to external stimulus	biological_process
+CDY70750	GO:0098542	defense response to other organism	biological_process	IEA	GO:0009607	response to biotic stimulus	biological_process
+CDY70750	GO:0042742	defense response to bacterium	biological_process	IEA	GO:0006950	response to stress	biological_process
+CDY70750	GO:0042742	defense response to bacterium	biological_process	IEA	GO:0009605	response to external stimulus	biological_process
+CDY70750	GO:0042742	defense response to bacterium	biological_process	IEA	GO:0009607	response to biotic stimulus	biological_process
+CDY14661	GO:0036396			IEA	GO:0005575	cellular_component	cellular_component
+CDY14661	GO:0016607	nuclear speck	cellular_component	IEA	GO:0005575	cellular_component	cellular_component
+CDY14661	GO:0005654	nucleoplasm	cellular_component	IEA	GO:0005654	nucleoplasm	cellular_component
+CDY14661	GO:0009793	embryo development ending in seed dormancy	biological_process	IEA	GO:0009790	embryo development	biological_process
+CDY14661	GO:0009793	embryo development ending in seed dormancy	biological_process	IEA	GO:0022414	reproductive process	biological_process
+CDY14661	GO:0008174	mRNA methyltransferase activity	molecular_function	IEA	GO:0016740	transferase activity	molecular_function
+CDY14661	GO:0009651	response to salt stress	biological_process	IEA	GO:0006950	response to stress	biological_process
+CDY14661	GO:0009651	response to salt stress	biological_process	IEA	GO:0009628	response to abiotic stimulus	biological_process
+CDX89582	GO:0080031	methyl salicylate esterase activity	molecular_function	IEA	GO:0016787	hydrolase activity	molecular_function
+CDX89582	GO:0080030	methyl indole-3-acetate esterase activity	molecular_function	IEA	GO:0016787	hydrolase activity	molecular_function
+CDX89582	GO:0016788	hydrolase activity, acting on ester bonds	molecular_function	IEA	GO:0016787	hydrolase activity	molecular_function
+CDX89582	GO:0009696	salicylic acid metabolic process	biological_process	IEA	GO:0008152	metabolic process	biological_process
+CDX89582	GO:0009627			IEA	GO:0006950	response to stress	biological_process
+CDX89582	GO:0009627			IEA	GO:0009605	response to external stimulus	biological_process
+CDX89582	GO:0009627			IEA	GO:0009607	response to biotic stimulus	biological_process
+CDY58307	GO:0046910	pectinesterase inhibitor activity	molecular_function	IEA	GO:0030234	enzyme regulator activity	molecular_function
+CDY58307	GO:0010029	regulation of seed germination	biological_process	IEA	GO:0008150	biological_process	biological_process
+CDX86328	GO:0005886	plasma membrane	cellular_component		GO:0005886	plasma membrane	cellular_component
+CDX80043	GO:0050105	L-gulonolactone oxidase activity	molecular_function		GO:0003824	catalytic activity	molecular_function
+CDX80043	GO:0019853	L-ascorbic acid biosynthetic process	biological_process		GO:0005975	carbohydrate metabolic process	biological_process
+CDX80043	GO:0019853	L-ascorbic acid biosynthetic process	biological_process		GO:0009058	biosynthetic process	biological_process
+CDX79826	GO:0009451	RNA modification	biological_process		GO:0006139	nucleobase-containing compound metabolic process	biological_process
+CDY53750	GO:0042393	histone binding	molecular_function	IEA	GO:0005515	protein binding	molecular_function
+CDY53750	GO:0140566	histone reader activity	molecular_function	IEA	GO:0003674	molecular_function	molecular_function
+CDY53750	GO:2000028	regulation of photoperiodism, flowering	biological_process	IEA	GO:0008150	biological_process	biological_process
+CDY53750	GO:0045814	negative regulation of gene expression, epigenetic	biological_process	IEA	GO:0040029	epigenetic regulation of gene expression	biological_process
+CDY53750	GO:0034244	negative regulation of transcription elongation by RNA polymerase II	biological_process	IEA	GO:0008150	biological_process	biological_process
+CDY33227	GO:0003729	mRNA binding	molecular_function	IEA	GO:0003723	RNA binding	molecular_function
+CDY33227	GO:1900865	chloroplast RNA modification	biological_process	IEA	GO:0006139	nucleobase-containing compound metabolic process	biological_process
+CDY33227	GO:0016554			IEA	GO:0006139	nucleobase-containing compound metabolic process	biological_process
+CDX92641	GO:0010220	positive regulation of vernalization response	biological_process		GO:0008150	biological_process	biological_process
+CDX92641	GO:0048438	floral whorl development	biological_process		GO:0022414	reproductive process	biological_process
+CDX92641	GO:0048438	floral whorl development	biological_process		GO:0048856	anatomical structure development	biological_process
+CDX92641	GO:0005634	nucleus	cellular_component		GO:0005634	nucleus	cellular_component
+CDX92641	GO:0005737	cytoplasm	cellular_component		GO:0005737	cytoplasm	cellular_component
+CDX92641	GO:0045893	positive regulation of DNA-templated transcription	biological_process		GO:0008150	biological_process	biological_process
+CDX92641	GO:0043565	sequence-specific DNA binding	molecular_function		GO:0003677	DNA binding	molecular_function
+CDX92641	GO:0046982	protein heterodimerization activity	molecular_function		GO:0005515	protein binding	molecular_function
+CDX92641	GO:0009739	response to gibberellin	biological_process		GO:0009719	response to endogenous stimulus	biological_process
+CDX92641	GO:0009739	response to gibberellin	biological_process		GO:0042221	response to chemical	biological_process
+CDX92641	GO:0010077	maintenance of inflorescence meristem identity	biological_process		GO:0008150	biological_process	biological_process
+CDX92641	GO:0048510	regulation of timing of transition from vegetative to reproductive phase	biological_process		GO:0008150	biological_process	biological_process
+CDX92641	GO:0042803	protein homodimerization activity	molecular_function		GO:0005515	protein binding	molecular_function
+CDY02519	GO:0010150	leaf senescence	biological_process	IEA	GO:0008150	biological_process	biological_process
+CDY02519	GO:0048366	leaf development	biological_process	IEA	GO:0048856	anatomical structure development	biological_process
+CDY02519	GO:0009733	response to auxin	biological_process	IEA	GO:0009719	response to endogenous stimulus	biological_process
+CDY02519	GO:0009733	response to auxin	biological_process	IEA	GO:0042221	response to chemical	biological_process
+CDX82066	GO:0003729	mRNA binding	molecular_function	IEA	GO:0003723	RNA binding	molecular_function
+CDX82066	GO:0009507	chloroplast	cellular_component	IEA	GO:0009507	chloroplast	cellular_component
+CDX82066	GO:1900871	chloroplast mRNA modification	biological_process	IEA	GO:0006139	nucleobase-containing compound metabolic process	biological_process
+CDX82066	GO:0016554			IEA	GO:0006139	nucleobase-containing compound metabolic process	biological_process
+CDX82189	GO:0006979	response to oxidative stress	biological_process	IEA	GO:0006950	response to stress	biological_process
+CDY08404	GO:0080156	mitochondrial mRNA modification	biological_process	IEA	GO:0006139	nucleobase-containing compound metabolic process	biological_process
+CDY26789	GO:0009536	plastid	cellular_component	IEA	GO:0009536	plastid	cellular_component
+CDY26789	GO:0009507	chloroplast	cellular_component	IEA	GO:0009507	chloroplast	cellular_component
+CDY26789	GO:0048481	plant ovule development	biological_process	IEA	GO:0022414	reproductive process	biological_process
+CDY26789	GO:0048481	plant ovule development	biological_process	IEA	GO:0048856	anatomical structure development	biological_process
+CDY26789	GO:0048366	leaf development	biological_process	IEA	GO:0048856	anatomical structure development	biological_process
+CDY26789	GO:0009658	chloroplast organization	biological_process	IEA	GO:0016043	cellular component organization	biological_process
+CDY72609	GO:0005737	cytoplasm	cellular_component	IEA	GO:0005737	cytoplasm	cellular_component
+CDY72609	GO:0010150	leaf senescence	biological_process	IEA	GO:0008150	biological_process	biological_process
+CDY72609	GO:0009646	response to absence of light	biological_process	IEA	GO:0009416	response to light stimulus	biological_process
+CDY72609	GO:0009751	response to salicylic acid	biological_process	IEA	GO:0042221	response to chemical	biological_process
+CDY72609	GO:0009737	response to abscisic acid	biological_process	IEA	GO:0009719	response to endogenous stimulus	biological_process
+CDY72609	GO:0009737	response to abscisic acid	biological_process	IEA	GO:0042221	response to chemical	biological_process
+CDY72609	GO:0009617	response to bacterium	biological_process	IEA	GO:0009605	response to external stimulus	biological_process
+CDY72609	GO:0009617	response to bacterium	biological_process	IEA	GO:0009607	response to biotic stimulus	biological_process
+CDY66266	GO:0016592	mediator complex	cellular_component	IEA	GO:0005575	cellular_component	cellular_component
+CDY66266	GO:2000762	regulation of phenylpropanoid metabolic process	biological_process	IEA	GO:0008150	biological_process	biological_process
+CDY66266	GO:0009698	phenylpropanoid metabolic process	biological_process	IEA	GO:0019748	secondary metabolic process	biological_process
+CDY38099	GO:0009705			IEA	GO:0016020	membrane	cellular_component
+CDY38099	GO:0010312			IEA	GO:0008150	biological_process	biological_process
+CDY38099	GO:0010043	response to zinc ion	biological_process	IEA	GO:0042221	response to chemical	biological_process
+CDX94091	GO:0034338	short-chain carboxylesterase activity	molecular_function		GO:0016787	hydrolase activity	molecular_function
+CDX94091	GO:0010363	regulation of plant-type hypersensitive response	biological_process		GO:0008150	biological_process	biological_process
+CDX94091	GO:0042742	defense response to bacterium	biological_process		GO:0006950	response to stress	biological_process
+CDX94091	GO:0042742	defense response to bacterium	biological_process		GO:0009605	response to external stimulus	biological_process
+CDX94091	GO:0042742	defense response to bacterium	biological_process		GO:0009607	response to biotic stimulus	biological_process
+CDX94091	GO:0004623	phospholipase A2 activity	molecular_function		GO:0016787	hydrolase activity	molecular_function
+CDX94091	GO:0052689	carboxylic ester hydrolase activity	molecular_function		GO:0016787	hydrolase activity	molecular_function
+CDX94091	GO:0006654	phosphatidic acid biosynthetic process	biological_process		GO:0006629	lipid metabolic process	biological_process
+CDX94091	GO:0006654	phosphatidic acid biosynthetic process	biological_process		GO:0009058	biosynthetic process	biological_process
+CDX94091	GO:0098542	defense response to other organism	biological_process		GO:0006950	response to stress	biological_process
+CDX94091	GO:0098542	defense response to other organism	biological_process		GO:0009605	response to external stimulus	biological_process
+CDX94091	GO:0098542	defense response to other organism	biological_process		GO:0009607	response to biotic stimulus	biological_process
+CDX98832	GO:0045088	regulation of innate immune response	biological_process		GO:0008150	biological_process	biological_process
+CDX98832	GO:0009651	response to salt stress	biological_process		GO:0006950	response to stress	biological_process
+CDX98832	GO:0009651	response to salt stress	biological_process		GO:0009628	response to abiotic stimulus	biological_process
+CDX98832	GO:0042542				GO:0006950	response to stress	biological_process
+CDX98832	GO:0042542				GO:0042221	response to chemical	biological_process
+CDX98832	GO:0042742	defense response to bacterium	biological_process		GO:0006950	response to stress	biological_process
+CDX98832	GO:0042742	defense response to bacterium	biological_process		GO:0009605	response to external stimulus	biological_process
+CDX98832	GO:0042742	defense response to bacterium	biological_process		GO:0009607	response to biotic stimulus	biological_process
+CDX98809	GO:0043495	protein-membrane adaptor activity	molecular_function		GO:0003674	molecular_function	molecular_function
+CDX98809	GO:0051291	protein heterooligomerization	biological_process		GO:0016043	cellular component organization	biological_process
+CDX98809	GO:0070197				GO:0009987	cellular process	biological_process
+CDX98809	GO:0070197				GO:0022414	reproductive process	biological_process
+CDX98809	GO:0090435	protein localization to nuclear envelope	biological_process		GO:0008150	biological_process	biological_process
+CDX98809	GO:2000769	regulation of establishment or maintenance of cell polarity regulating cell shape	biological_process		GO:0008150	biological_process	biological_process
+CDX98809	GO:0005789	endoplasmic reticulum membrane	cellular_component		GO:0016020	membrane	cellular_component
+CDX98809	GO:0005783	endoplasmic reticulum	cellular_component		GO:0005783	endoplasmic reticulum	cellular_component
+CDX98809	GO:0005635	nuclear envelope	cellular_component		GO:0005635	nuclear envelope	cellular_component
+CDX98809	GO:0006997	nucleus organization	biological_process		GO:0016043	cellular component organization	biological_process
+CDX98809	GO:0051260	protein homooligomerization	biological_process		GO:0016043	cellular component organization	biological_process
+CDX98809	GO:0009524				GO:0005575	cellular_component	cellular_component
+CDX98825	GO:0009507	chloroplast	cellular_component	IEA	GO:0009507	chloroplast	cellular_component
+CDX98965	GO:0090353	polygalacturonase inhibitor activity	molecular_function	IEA	GO:0030234	enzyme regulator activity	molecular_function
+CDX78856	GO:0000976	transcription cis-regulatory region binding	molecular_function		GO:0003677	DNA binding	molecular_function
+CDX90001	GO:1901371	regulation of leaf morphogenesis	biological_process	IEA	GO:0008150	biological_process	biological_process
+CDX90001	GO:0048366	leaf development	biological_process	IEA	GO:0048856	anatomical structure development	biological_process
+CDX90001	GO:0009908			IEA	GO:0009908	flower development	biological_process
+CDY42885	GO:0042277	peptide binding	molecular_function	IEA	GO:0005488	binding	molecular_function
+CDY16876	GO:0042742	defense response to bacterium	biological_process	IEA	GO:0006950	response to stress	biological_process
+CDY16876	GO:0042742	defense response to bacterium	biological_process	IEA	GO:0009605	response to external stimulus	biological_process
+CDY16876	GO:0042742	defense response to bacterium	biological_process	IEA	GO:0009607	response to biotic stimulus	biological_process
+CDY16876	GO:0010114	response to red light	biological_process	IEA	GO:0009416	response to light stimulus	biological_process
+CDY16876	GO:0009416	response to light stimulus	biological_process	IEA	GO:0009416	response to light stimulus	biological_process
+CDY25119	GO:0005794	Golgi apparatus	cellular_component	IEA	GO:0005794	Golgi apparatus	cellular_component
+CDY25119	GO:0000139			IEA	GO:0016020	membrane	cellular_component
+CDY25119	GO:0048040	UDP-glucuronate decarboxylase activity	molecular_function	IEA	GO:0003824	catalytic activity	molecular_function
+CDY25119	GO:0042732	D-xylose metabolic process	biological_process	IEA	GO:0005975	carbohydrate metabolic process	biological_process
+CDY57915	GO:0005634	nucleus	cellular_component	IEA	GO:0005634	nucleus	cellular_component
+CDY57915	GO:0000976	transcription cis-regulatory region binding	molecular_function	IEA	GO:0003677	DNA binding	molecular_function
+CDY57915	GO:0048364	root development	biological_process	IEA	GO:0048856	anatomical structure development	biological_process
+CDY57915	GO:0019827	stem cell population maintenance	biological_process	IEA	GO:0008150	biological_process	biological_process
+CDY57915	GO:0010449			IEA	GO:0040007	growth	biological_process
+CDY57915	GO:0007389	pattern specification process	biological_process	IEA	GO:0008150	biological_process	biological_process
+CDY57915	GO:0000723	telomere maintenance	biological_process	IEA	GO:0006259	DNA metabolic process	biological_process
+CDY57915	GO:0000723	telomere maintenance	biological_process	IEA	GO:0016043	cellular component organization	biological_process
+CDY31616	GO:0010197	polar nucleus fusion	biological_process	IEA	GO:0016043	cellular component organization	biological_process
+CDX79588	GO:0009793	embryo development ending in seed dormancy	biological_process	IEA	GO:0009790	embryo development	biological_process
+CDX79588	GO:0009793	embryo development ending in seed dormancy	biological_process	IEA	GO:0022414	reproductive process	biological_process
+CDX79505	GO:0006817	phosphate ion transport	biological_process	IEA	GO:0006810	transport	biological_process
+CDX79740	GO:0009414	response to water deprivation	biological_process	IEA	GO:0006950	response to stress	biological_process
+CDX79740	GO:0009414	response to water deprivation	biological_process	IEA	GO:0009628	response to abiotic stimulus	biological_process
+CDX79740	GO:0009414	response to water deprivation	biological_process	IEA	GO:0042221	response to chemical	biological_process
+CDY65976	GO:0000836	Hrd1p ubiquitin ligase complex	cellular_component	IEA	GO:0005575	cellular_component	cellular_component
+CDY65976	GO:0005783	endoplasmic reticulum	cellular_component	IEA	GO:0005783	endoplasmic reticulum	cellular_component
+CDY65976	GO:1904292	regulation of ERAD pathway	biological_process	IEA	GO:0008150	biological_process	biological_process
+CDY65976	GO:0030968	endoplasmic reticulum unfolded protein response	biological_process	IEA	GO:0006950	response to stress	biological_process
+CDY65976	GO:0030968	endoplasmic reticulum unfolded protein response	biological_process	IEA	GO:0007165	signal transduction	biological_process
+CDX72264	GO:0009507	chloroplast	cellular_component	IEA	GO:0009507	chloroplast	cellular_component
+CDX72264	GO:0005739	mitochondrion	cellular_component	IEA	GO:0005739	mitochondrion	cellular_component
+CDX72264	GO:0016554			IEA	GO:0006139	nucleobase-containing compound metabolic process	biological_process
+CDX72264	GO:0080156	mitochondrial mRNA modification	biological_process	IEA	GO:0006139	nucleobase-containing compound metabolic process	biological_process
+CDX72264	GO:0000963	mitochondrial RNA processing	biological_process	IEA	GO:0009058	biosynthetic process	biological_process
+CDX72266	GO:0015979	photosynthesis	biological_process	IEA	GO:0015979	photosynthesis	biological_process
+CDX73279	GO:0003729	mRNA binding	molecular_function		GO:0003723	RNA binding	molecular_function
+CDX73289	GO:1900067	regulation of cellular response to alkaline pH	biological_process		GO:0008150	biological_process	biological_process
+CDX73289	GO:0009908				GO:0009908	flower development	biological_process
+CDX73289	GO:0009867				GO:0007165	signal transduction	biological_process
+CDX73289	GO:0042802	identical protein binding	molecular_function		GO:0005515	protein binding	molecular_function
+CDX73289	GO:0009555				GO:0007275	multicellular organism development	biological_process
+CDX73289	GO:0005634	nucleus	cellular_component		GO:0005634	nucleus	cellular_component
+CDX73289	GO:0009753	response to jasmonic acid	biological_process		GO:0009719	response to endogenous stimulus	biological_process
+CDX73289	GO:0009753	response to jasmonic acid	biological_process		GO:0042221	response to chemical	biological_process
+CDX73289	GO:0042742	defense response to bacterium	biological_process		GO:0006950	response to stress	biological_process
+CDX73289	GO:0042742	defense response to bacterium	biological_process		GO:0009605	response to external stimulus	biological_process
+CDX73289	GO:0042742	defense response to bacterium	biological_process		GO:0009607	response to biotic stimulus	biological_process
+CDY17899	GO:0018708	thiol S-methyltransferase activity	molecular_function	IEA	GO:0016740	transferase activity	molecular_function
+CDY46570	GO:0009933			IEA	GO:0008150	biological_process	biological_process
+CDY46570	GO:0009555			IEA	GO:0007275	multicellular organism development	biological_process
+CDX88729	GO:0000792	heterochromatin	cellular_component	IEA	GO:0005575	cellular_component	cellular_component
+CDX88729	GO:0005721	pericentric heterochromatin	cellular_component	IEA	GO:0005575	cellular_component	cellular_component
+CDX88729	GO:0003682	chromatin binding	molecular_function	IEA	GO:0003682	chromatin binding	molecular_function
+CDX88729	GO:0070828	heterochromatin organization	biological_process	IEA	GO:0016043	cellular component organization	biological_process
+CDY67549	GO:0009737	response to abscisic acid	biological_process	IEA	GO:0009719	response to endogenous stimulus	biological_process
+CDY67549	GO:0009737	response to abscisic acid	biological_process	IEA	GO:0042221	response to chemical	biological_process
+CDY67549	GO:0031463	Cul3-RING ubiquitin ligase complex	cellular_component	IEA	GO:0005575	cellular_component	cellular_component
+CDY23275	GO:0000976	transcription cis-regulatory region binding	molecular_function	IEA	GO:0003677	DNA binding	molecular_function
+CDY21773	GO:0005777	peroxisome	cellular_component	IEA	GO:0005777	peroxisome	cellular_component
+CDX84582	GO:0042644			IEA	GO:0005575	cellular_component	cellular_component
+CDX84582	GO:0009570			IEA	GO:0005575	cellular_component	cellular_component
+CDX84582	GO:0009507	chloroplast	cellular_component	IEA	GO:0009507	chloroplast	cellular_component
+CDX84582	GO:0001052	plastid PEP RNA polymerase core enzyme binding	molecular_function	IEA	GO:0005515	protein binding	molecular_function
+CDX84582	GO:0140899	plastid gene expression	biological_process	IEA	GO:0009058	biosynthetic process	biological_process
+CDX84582	GO:0048598	embryonic morphogenesis	biological_process	IEA	GO:0008150	biological_process	biological_process
+CDX84842	GO:0005768	endosome	cellular_component		GO:0005768	endosome	cellular_component
+CDX84842	GO:0048364	root development	biological_process		GO:0048856	anatomical structure development	biological_process
+CDX80305	GO:0031425	chloroplast RNA processing	biological_process		GO:0008152	metabolic process	biological_process
+CDX80305	GO:0009507	chloroplast	cellular_component		GO:0009507	chloroplast	cellular_component
+CDX80305	GO:1900865	chloroplast RNA modification	biological_process		GO:0006139	nucleobase-containing compound metabolic process	biological_process
+CDX80178	GO:0005524	ATP binding	molecular_function		GO:0000166	nucleotide binding	molecular_function
+CDX80178	GO:0004674	protein serine/threonine kinase activity	molecular_function		GO:0016301	kinase activity	molecular_function
+CDX80178	GO:0005886	plasma membrane	cellular_component		GO:0005886	plasma membrane	cellular_component
+CDX80178	GO:0002229	defense response to oomycetes	biological_process		GO:0006950	response to stress	biological_process
+CDX80178	GO:0002229	defense response to oomycetes	biological_process		GO:0009605	response to external stimulus	biological_process
+CDX80178	GO:0002229	defense response to oomycetes	biological_process		GO:0009607	response to biotic stimulus	biological_process
+CDX80178	GO:0006952	defense response	biological_process		GO:0006950	response to stress	biological_process
+CDX80178	GO:0048041	focal adhesion assembly	biological_process		GO:0016043	cellular component organization	biological_process
+CDX80178	GO:0106167				GO:0007165	signal transduction	biological_process
+CDX80178	GO:0106167				GO:0042221	response to chemical	biological_process
+CDX80178	GO:2000022	regulation of jasmonic acid mediated signaling pathway	biological_process		GO:0008150	biological_process	biological_process
+CDX80178	GO:0009611	response to wounding	biological_process		GO:0006950	response to stress	biological_process
+CDX80178	GO:0071318	cellular response to ATP	biological_process		GO:0009987	cellular process	biological_process
+CDX80178	GO:0071318	cellular response to ATP	biological_process		GO:0042221	response to chemical	biological_process
+CDX92540	GO:0005635	nuclear envelope	cellular_component	IEA	GO:0005635	nuclear envelope	cellular_component
+CDY71845	GO:0009750	response to fructose	biological_process	IEA	GO:0042221	response to chemical	biological_process
+CDY71845	GO:0009749	response to glucose	biological_process	IEA	GO:0042221	response to chemical	biological_process
+CDY71845	GO:0009744	response to sucrose	biological_process	IEA	GO:0042221	response to chemical	biological_process
+CDY61957	GO:0034007	S-linalool synthase activity	molecular_function	IEA	GO:0003824	catalytic activity	molecular_function
+CDY61957	GO:0043693	monoterpene biosynthetic process	biological_process	IEA	GO:0006629	lipid metabolic process	biological_process
+CDY61957	GO:0043693	monoterpene biosynthetic process	biological_process	IEA	GO:0009058	biosynthetic process	biological_process
+CDX76657	GO:0048767	root hair elongation	biological_process		GO:0016049	cell growth	biological_process
+CDX82240	GO:0005634	nucleus	cellular_component	IEA	GO:0005634	nucleus	cellular_component
+CDX82240	GO:0048638	regulation of developmental growth	biological_process	IEA	GO:0008150	biological_process	biological_process
+CDX82240	GO:0003723	RNA binding	molecular_function	IEA	GO:0003723	RNA binding	molecular_function
+CDX82240	GO:0051301	cell division	biological_process	IEA	GO:0009987	cellular process	biological_process
+CDX82240	GO:0035196	miRNA processing	biological_process	IEA	GO:0008152	metabolic process	biological_process
+CDY63059	GO:2000024	regulation of leaf development	biological_process	IEA	GO:0008150	biological_process	biological_process
+CDY63059	GO:1902183	regulation of shoot apical meristem development	biological_process	IEA	GO:0008150	biological_process	biological_process
+CDY63059	GO:0009944			IEA	GO:0008150	biological_process	biological_process
+CDY63059	GO:0000976	transcription cis-regulatory region binding	molecular_function	IEA	GO:0003677	DNA binding	molecular_function
+CDY63059	GO:0010158	abaxial cell fate specification	biological_process	IEA	GO:0009987	cellular process	biological_process
+CDY63059	GO:0010154	fruit development	biological_process	IEA	GO:0022414	reproductive process	biological_process
+CDY63059	GO:0010154	fruit development	biological_process	IEA	GO:0048856	anatomical structure development	biological_process
+CDY42109	GO:0048868	pollen tube development	biological_process	IEA	GO:0022414	reproductive process	biological_process
+CDY42109	GO:0048868	pollen tube development	biological_process	IEA	GO:0048856	anatomical structure development	biological_process
+CDY42109	GO:0005783	endoplasmic reticulum	cellular_component	IEA	GO:0005783	endoplasmic reticulum	cellular_component
+CDY42109	GO:0009922			IEA	GO:0016740	transferase activity	molecular_function
+CDY42109	GO:0009416	response to light stimulus	biological_process	IEA	GO:0009416	response to light stimulus	biological_process
+CDY42109	GO:0009409	response to cold	biological_process	IEA	GO:0006950	response to stress	biological_process
+CDY42109	GO:0009409	response to cold	biological_process	IEA	GO:0009628	response to abiotic stimulus	biological_process
+CDY60977	GO:0016226	iron-sulfur cluster assembly	biological_process	IEA	GO:0016043	cellular component organization	biological_process
+CDY60977	GO:0031071	cysteine desulfurase activity	molecular_function	IEA	GO:0016740	transferase activity	molecular_function
+CDY09077	GO:0003729	mRNA binding	molecular_function	IEA	GO:0003723	RNA binding	molecular_function
+CDY20794	GO:0090406	pollen tube	cellular_component	IEA	GO:0005575	cellular_component	cellular_component
+CDY20794	GO:0005634	nucleus	cellular_component	IEA	GO:0005634	nucleus	cellular_component
+CDY20794	GO:0045893	positive regulation of DNA-templated transcription	biological_process	IEA	GO:0008150	biological_process	biological_process
+CDY20794	GO:0080092	regulation of pollen tube growth	biological_process	IEA	GO:0008150	biological_process	biological_process
+CDY20794	GO:0048235	pollen sperm cell differentiation	biological_process	IEA	GO:0022414	reproductive process	biological_process
+CDY20794	GO:0048235	pollen sperm cell differentiation	biological_process	IEA	GO:0030154	cell differentiation	biological_process
+CDY20794	GO:0010468	regulation of gene expression	biological_process	IEA	GO:0008150	biological_process	biological_process
+CDY20794	GO:0003700	DNA-binding transcription factor activity	molecular_function	IEA	GO:0003700	DNA-binding transcription factor activity	molecular_function
+CDY48066	GO:0005739	mitochondrion	cellular_component	IEA	GO:0005739	mitochondrion	cellular_component
+CDY48066	GO:0009451	RNA modification	biological_process	IEA	GO:0006139	nucleobase-containing compound metabolic process	biological_process
+CDY47002	GO:0060560	developmental growth involved in morphogenesis	biological_process	IEA	GO:0040007	growth	biological_process
+CDY47002	GO:0009911			IEA	GO:0008150	biological_process	biological_process
+CDY47002	GO:0043565	sequence-specific DNA binding	molecular_function	IEA	GO:0003677	DNA binding	molecular_function
+CDY47002	GO:0000976	transcription cis-regulatory region binding	molecular_function	IEA	GO:0003677	DNA binding	molecular_function
+CDY47002	GO:0010077	maintenance of inflorescence meristem identity	biological_process	IEA	GO:0008150	biological_process	biological_process
+CDY47002	GO:0010154	fruit development	biological_process	IEA	GO:0022414	reproductive process	biological_process
+CDY47002	GO:0010154	fruit development	biological_process	IEA	GO:0048856	anatomical structure development	biological_process
+CDY30699	GO:0071577	zinc ion transmembrane transport	biological_process	IEA	GO:0006810	transport	biological_process
+CDY30699	GO:0071577	zinc ion transmembrane transport	biological_process	IEA	GO:0009987	cellular process	biological_process
+CDY30691	GO:1901001	negative regulation of response to salt stress	biological_process	IEA	GO:0008150	biological_process	biological_process
+CDY30691	GO:0047484	regulation of response to osmotic stress	biological_process	IEA	GO:0008150	biological_process	biological_process
+CDY30691	GO:0048481	plant ovule development	biological_process	IEA	GO:0022414	reproductive process	biological_process
+CDY30691	GO:0048481	plant ovule development	biological_process	IEA	GO:0048856	anatomical structure development	biological_process
+CDY30691	GO:0048467	gynoecium development	biological_process	IEA	GO:0022414	reproductive process	biological_process
+CDY30691	GO:0048467	gynoecium development	biological_process	IEA	GO:0048856	anatomical structure development	biological_process
+CDY30691	GO:0010044	response to aluminum ion	biological_process	IEA	GO:0042221	response to chemical	biological_process
+CDY30691	GO:0009793	embryo development ending in seed dormancy	biological_process	IEA	GO:0009790	embryo development	biological_process
+CDY30691	GO:0009793	embryo development ending in seed dormancy	biological_process	IEA	GO:0022414	reproductive process	biological_process
+CDY29834	GO:0000325	plant-type vacuole	cellular_component	IEA	GO:0005773	vacuole	cellular_component
+CDY29834	GO:0046622	positive regulation of organ growth	biological_process	IEA	GO:0008150	biological_process	biological_process
+CDY29834	GO:0030307	positive regulation of cell growth	biological_process	IEA	GO:0008150	biological_process	biological_process
+CDY29834	GO:0009413	response to flooding	biological_process	IEA	GO:0006950	response to stress	biological_process
+CDY29834	GO:0009413	response to flooding	biological_process	IEA	GO:0009628	response to abiotic stimulus	biological_process
+CDY29834	GO:0009413	response to flooding	biological_process	IEA	GO:0042221	response to chemical	biological_process
+CDY29834	GO:0009751	response to salicylic acid	biological_process	IEA	GO:0042221	response to chemical	biological_process
+CDY29834	GO:0009737	response to abscisic acid	biological_process	IEA	GO:0009719	response to endogenous stimulus	biological_process
+CDY29834	GO:0009737	response to abscisic acid	biological_process	IEA	GO:0042221	response to chemical	biological_process
+CDY42404	GO:0000812	Swr1 complex	cellular_component	IEA	GO:0005575	cellular_component	cellular_component
+CDY42404	GO:0005634	nucleus	cellular_component	IEA	GO:0005634	nucleus	cellular_component
+CDY42404	GO:0051301	cell division	biological_process	IEA	GO:0009987	cellular process	biological_process
+CDY42404	GO:0009910			IEA	GO:0008150	biological_process	biological_process
+CDY42404	GO:0009845	seed germination	biological_process	IEA	GO:0008150	biological_process	biological_process
+CDY42404	GO:0009266	response to temperature stimulus	biological_process	IEA	GO:0009628	response to abiotic stimulus	biological_process
+CDY42404	GO:0006970	response to osmotic stress	biological_process	IEA	GO:0006950	response to stress	biological_process
+CDY42404	GO:0006970	response to osmotic stress	biological_process	IEA	GO:0009628	response to abiotic stimulus	biological_process
+CDY42404	GO:0006355	regulation of DNA-templated transcription	biological_process	IEA	GO:0008150	biological_process	biological_process
+CDY42404	GO:0006338	chromatin remodeling	biological_process	IEA	GO:0016043	cellular component organization	biological_process
+CDY19829	GO:0003735	structural constituent of ribosome	molecular_function	IEA	GO:0005198	structural molecule activity	molecular_function
+CDY37112	GO:0005576	extracellular region	cellular_component	IEA	GO:0005576	extracellular region	cellular_component
+CDY37112	GO:0009793	embryo development ending in seed dormancy	biological_process	IEA	GO:0009790	embryo development	biological_process
+CDY37112	GO:0009793	embryo development ending in seed dormancy	biological_process	IEA	GO:0022414	reproductive process	biological_process
+CDY37112	GO:0048316	seed development	biological_process	IEA	GO:0009791	post-embryonic development	biological_process
+CDY37112	GO:0048316	seed development	biological_process	IEA	GO:0022414	reproductive process	biological_process
+CDY37112	GO:0048316	seed development	biological_process	IEA	GO:0048856	anatomical structure development	biological_process
+CDY37112	GO:0042335	cuticle development	biological_process	IEA	GO:0048856	anatomical structure development	biological_process
+CDY37113	GO:0000976	transcription cis-regulatory region binding	molecular_function	IEA	GO:0003677	DNA binding	molecular_function
+CDX75837	GO:0046872	metal ion binding	molecular_function	IEA	GO:0005488	binding	molecular_function
+CDX75837	GO:0005739	mitochondrion	cellular_component	IEA	GO:0005739	mitochondrion	cellular_component
+CDX93297	GO:0050832	defense response to fungus	biological_process		GO:0006950	response to stress	biological_process
+CDX93297	GO:0050832	defense response to fungus	biological_process		GO:0009605	response to external stimulus	biological_process
+CDX93297	GO:0050832	defense response to fungus	biological_process		GO:0009607	response to biotic stimulus	biological_process
+CDY41186	GO:0016567	protein ubiquitination	biological_process	IEA	GO:0036211	protein modification process	biological_process
+CDY41186	GO:0004842	ubiquitin-protein transferase activity	molecular_function	IEA	GO:0016740	transferase activity	molecular_function
+CDY64997	GO:0045487			IEA	GO:0006629	lipid metabolic process	biological_process
+CDY64997	GO:0045487			IEA	GO:0009056	catabolic process	biological_process
+CDY64997	GO:0009639	response to red or far red light	biological_process	IEA	GO:0009416	response to light stimulus	biological_process
+CDY70417	GO:0005737	cytoplasm	cellular_component	IEA	GO:0005737	cytoplasm	cellular_component
+CDY70417	GO:0005634	nucleus	cellular_component	IEA	GO:0005634	nucleus	cellular_component
+CDY70417	GO:0051026	chiasma assembly	biological_process	IEA	GO:0016043	cellular component organization	biological_process
+CDY70417	GO:0051026	chiasma assembly	biological_process	IEA	GO:0022414	reproductive process	biological_process
+CDY50838	GO:0044568	secondary cell wall cellulose synthase complex	cellular_component	IEA	GO:0005575	cellular_component	cellular_component
+CDY50838	GO:2000652	regulation of secondary cell wall biogenesis	biological_process	IEA	GO:0008150	biological_process	biological_process
+CDY50838	GO:1905177	tracheary element differentiation	biological_process	IEA	GO:0030154	cell differentiation	biological_process
+CDY50838	GO:0009834	plant-type secondary cell wall biogenesis	biological_process	IEA	GO:0009987	cellular process	biological_process
+CDY20211	GO:0004842	ubiquitin-protein transferase activity	molecular_function	IEA	GO:0016740	transferase activity	molecular_function
+CDY00202	GO:0003729	mRNA binding	molecular_function		GO:0003723	RNA binding	molecular_function
+CDY54245	GO:0009941			IEA	GO:0005575	cellular_component	cellular_component
+CDY54245	GO:1904659	D-glucose transmembrane transport	biological_process	IEA	GO:0006810	transport	biological_process
+CDY54245	GO:1904659	D-glucose transmembrane transport	biological_process	IEA	GO:0009987	cellular process	biological_process
+CDX96772	GO:0009753	response to jasmonic acid	biological_process	IEA	GO:0009719	response to endogenous stimulus	biological_process
+CDX96772	GO:0009753	response to jasmonic acid	biological_process	IEA	GO:0042221	response to chemical	biological_process
+CDX96809	GO:0005777	peroxisome	cellular_component	IEA	GO:0005777	peroxisome	cellular_component
+CDY18825	GO:0005739	mitochondrion	cellular_component	IEA	GO:0005739	mitochondrion	cellular_component
+CDY18811	GO:0004630	phospholipase D activity	molecular_function	IEA	GO:0016787	hydrolase activity	molecular_function
+CDY18811	GO:0048364	root development	biological_process	IEA	GO:0048856	anatomical structure development	biological_process
+CDY18811	GO:0060627	regulation of vesicle-mediated transport	biological_process	IEA	GO:0008150	biological_process	biological_process
+CDY18811	GO:0019375	galactolipid biosynthetic process	biological_process	IEA	GO:0006629	lipid metabolic process	biological_process
+CDY18811	GO:0019375	galactolipid biosynthetic process	biological_process	IEA	GO:0009058	biosynthetic process	biological_process
+CDY18811	GO:0016036			IEA	GO:0006950	response to stress	biological_process
+CDY18811	GO:0016036			IEA	GO:0009987	cellular process	biological_process
+CDY18811	GO:0009733	response to auxin	biological_process	IEA	GO:0009719	response to endogenous stimulus	biological_process
+CDY18811	GO:0009733	response to auxin	biological_process	IEA	GO:0042221	response to chemical	biological_process
+CDY18811	GO:0009395	phospholipid catabolic process	biological_process	IEA	GO:0006629	lipid metabolic process	biological_process
+CDY18811	GO:0009395	phospholipid catabolic process	biological_process	IEA	GO:0009056	catabolic process	biological_process
+CDY18811	GO:0008610	lipid biosynthetic process	biological_process	IEA	GO:0006629	lipid metabolic process	biological_process
+CDY18811	GO:0008610	lipid biosynthetic process	biological_process	IEA	GO:0009058	biosynthetic process	biological_process
+CDY18811	GO:0006995	cellular response to nitrogen starvation	biological_process	IEA	GO:0006950	response to stress	biological_process
+CDY18811	GO:0006995	cellular response to nitrogen starvation	biological_process	IEA	GO:0009987	cellular process	biological_process
+CDY18840	GO:0005634	nucleus	cellular_component	IEA	GO:0005634	nucleus	cellular_component
+CDY18840	GO:0010492			IEA	GO:0008150	biological_process	biological_process
+CDY18840	GO:0010231	maintenance of seed dormancy	biological_process	IEA	GO:0022414	reproductive process	biological_process
+CDY18840	GO:0009651	response to salt stress	biological_process	IEA	GO:0006950	response to stress	biological_process
+CDY18840	GO:0009651	response to salt stress	biological_process	IEA	GO:0009628	response to abiotic stimulus	biological_process
+CDY18840	GO:0010078	maintenance of root meristem identity	biological_process	IEA	GO:0008150	biological_process	biological_process
+CDY18840	GO:0009414	response to water deprivation	biological_process	IEA	GO:0006950	response to stress	biological_process
+CDY18840	GO:0009414	response to water deprivation	biological_process	IEA	GO:0009628	response to abiotic stimulus	biological_process
+CDY18840	GO:0009414	response to water deprivation	biological_process	IEA	GO:0042221	response to chemical	biological_process
+CDY18840	GO:0009408	response to heat	biological_process	IEA	GO:0006950	response to stress	biological_process
+CDY18840	GO:0009408	response to heat	biological_process	IEA	GO:0009628	response to abiotic stimulus	biological_process
+CDY18810	GO:0005886	plasma membrane	cellular_component	IEA	GO:0005886	plasma membrane	cellular_component
+CDY18810	GO:0004722	protein serine/threonine phosphatase activity	molecular_function	IEA	GO:0016787	hydrolase activity	molecular_function
+CDY18810	GO:0045926	negative regulation of growth	biological_process	IEA	GO:0008150	biological_process	biological_process
+CDY18810	GO:0009414	response to water deprivation	biological_process	IEA	GO:0006950	response to stress	biological_process
+CDY18810	GO:0009414	response to water deprivation	biological_process	IEA	GO:0009628	response to abiotic stimulus	biological_process
+CDY18810	GO:0009414	response to water deprivation	biological_process	IEA	GO:0042221	response to chemical	biological_process
+CDY33590	GO:0048367	shoot system development	biological_process	IEA	GO:0048856	anatomical structure development	biological_process
+CDY62163	GO:0005886	plasma membrane	cellular_component	IEA	GO:0005886	plasma membrane	cellular_component
+CDY62163	GO:0005794	Golgi apparatus	cellular_component	IEA	GO:0005794	Golgi apparatus	cellular_component
+CDY62163	GO:0005783	endoplasmic reticulum	cellular_component	IEA	GO:0005783	endoplasmic reticulum	cellular_component
+CDY62163	GO:0090430	caffeoyl-CoA: alcohol caffeoyl transferase activity	molecular_function	IEA	GO:0016740	transferase activity	molecular_function
+CDY62163	GO:0016787	hydrolase activity	molecular_function	IEA	GO:0016787	hydrolase activity	molecular_function
+CDY62163	GO:0004622	lysophospholipase activity	molecular_function	IEA	GO:0016787	hydrolase activity	molecular_function
+CDY62163	GO:0003846	2-acylglycerol O-acyltransferase activity	molecular_function	IEA	GO:0016740	transferase activity	molecular_function
+CDY62163	GO:0010043	response to zinc ion	biological_process	IEA	GO:0042221	response to chemical	biological_process
+CDY62163	GO:0046686	response to cadmium ion	biological_process	IEA	GO:0042221	response to chemical	biological_process
+CDY62163	GO:0042542			IEA	GO:0006950	response to stress	biological_process
+CDY62163	GO:0042542			IEA	GO:0042221	response to chemical	biological_process
+CDY62163	GO:0006979	response to oxidative stress	biological_process	IEA	GO:0006950	response to stress	biological_process
+CDY29233	GO:0005829	cytosol	cellular_component	IEA	GO:0005829	cytosol	cellular_component
+CDY29233	GO:0006974	DNA damage response	biological_process	IEA	GO:0006950	response to stress	biological_process
+CDY29233	GO:0006974	DNA damage response	biological_process	IEA	GO:0009987	cellular process	biological_process
+CDY29233	GO:0006281	DNA repair	biological_process	IEA	GO:0006259	DNA metabolic process	biological_process
+CDY29233	GO:0006281	DNA repair	biological_process	IEA	GO:0006950	response to stress	biological_process
+CDY69009	GO:0048236	plant-type sporogenesis	biological_process	IEA	GO:0007049	cell cycle	biological_process
+CDY69009	GO:0048236	plant-type sporogenesis	biological_process	IEA	GO:0022414	reproductive process	biological_process
+CDY69009	GO:0005634	nucleus	cellular_component	IEA	GO:0005634	nucleus	cellular_component
+CDY69009	GO:0005694	chromosome	cellular_component	IEA	GO:0005575	cellular_component	cellular_component
+CDY69009	GO:0007131	reciprocal meiotic recombination	biological_process	IEA	GO:0006259	DNA metabolic process	biological_process
+CDY69009	GO:0007131	reciprocal meiotic recombination	biological_process	IEA	GO:0022414	reproductive process	biological_process
+CDY69009	GO:0010845			IEA	GO:0008150	biological_process	biological_process
+CDY69009	GO:0007140	male meiotic nuclear division	biological_process	IEA	GO:0016043	cellular component organization	biological_process
+CDY69009	GO:0007140	male meiotic nuclear division	biological_process	IEA	GO:0022414	reproductive process	biological_process
+CDY69009	GO:0009555			IEA	GO:0007275	multicellular organism development	biological_process
+CDY69009	GO:0007059	chromosome segregation	biological_process	IEA	GO:0009987	cellular process	biological_process
+CDY69009	GO:0000712	resolution of meiotic recombination intermediates	biological_process	IEA	GO:0009987	cellular process	biological_process
+CDY69009	GO:0000712	resolution of meiotic recombination intermediates	biological_process	IEA	GO:0022414	reproductive process	biological_process
+CDY02738	GO:0016762	xyloglucan:xyloglucosyl transferase activity	molecular_function		GO:0016740	transferase activity	molecular_function
+CDY02738	GO:0010411	xyloglucan metabolic process	biological_process		GO:0005975	carbohydrate metabolic process	biological_process
+CDY62421	GO:0003729	mRNA binding	molecular_function	IEA	GO:0003723	RNA binding	molecular_function
+CDY71528	GO:0005730	nucleolus	cellular_component	IEA	GO:0005730	nucleolus	cellular_component
+CDY71528	GO:0005654	nucleoplasm	cellular_component	IEA	GO:0005654	nucleoplasm	cellular_component
+CDY71528	GO:0009555			IEA	GO:0007275	multicellular organism development	biological_process
+CDY71528	GO:0009553			IEA	GO:0007275	multicellular organism development	biological_process
+CDY71528	GO:0006364	rRNA processing	biological_process	IEA	GO:0006139	nucleobase-containing compound metabolic process	biological_process
+CDY53305	GO:0009733	response to auxin	biological_process	IEA	GO:0009719	response to endogenous stimulus	biological_process
+CDY53305	GO:0009733	response to auxin	biological_process	IEA	GO:0042221	response to chemical	biological_process
+CDY65078	GO:0080156	mitochondrial mRNA modification	biological_process	IEA	GO:0006139	nucleobase-containing compound metabolic process	biological_process
+CDY09336	GO:0004252	serine-type endopeptidase activity	molecular_function	IEA	GO:0016787	hydrolase activity	molecular_function
+CDY09336	GO:0006508	proteolysis	biological_process	IEA	GO:0019538	protein metabolic process	biological_process
+CDY49205	GO:0048510	regulation of timing of transition from vegetative to reproductive phase	biological_process	IEA	GO:0008150	biological_process	biological_process
+CDY49205	GO:0010371			IEA	GO:0008150	biological_process	biological_process
+CDX90920	GO:0047661	amino-acid racemase activity	molecular_function		GO:0003824	catalytic activity	molecular_function
+CDX90761	GO:0046244	salicylic acid catabolic process	biological_process	IEA	GO:0009056	catabolic process	biological_process
+CDX90761	GO:0009617	response to bacterium	biological_process	IEA	GO:0009605	response to external stimulus	biological_process
+CDX90761	GO:0009617	response to bacterium	biological_process	IEA	GO:0009607	response to biotic stimulus	biological_process
+CDX90761	GO:0010150	leaf senescence	biological_process	IEA	GO:0008150	biological_process	biological_process
+CDX90761	GO:0009751	response to salicylic acid	biological_process	IEA	GO:0042221	response to chemical	biological_process
+CDX90761	GO:0009620	response to fungus	biological_process	IEA	GO:0009605	response to external stimulus	biological_process
+CDX90761	GO:0009620	response to fungus	biological_process	IEA	GO:0009607	response to biotic stimulus	biological_process
+CDX90761	GO:0002239	response to oomycetes	biological_process	IEA	GO:0009605	response to external stimulus	biological_process
+CDX90761	GO:0002239	response to oomycetes	biological_process	IEA	GO:0009607	response to biotic stimulus	biological_process
+CDX90761	GO:0002229	defense response to oomycetes	biological_process	IEA	GO:0006950	response to stress	biological_process
+CDX90761	GO:0002229	defense response to oomycetes	biological_process	IEA	GO:0009605	response to external stimulus	biological_process
+CDX90761	GO:0002229	defense response to oomycetes	biological_process	IEA	GO:0009607	response to biotic stimulus	biological_process
+CDY21059	GO:0000976	transcription cis-regulatory region binding	molecular_function	IEA	GO:0003677	DNA binding	molecular_function
+CDY21059	GO:0019760	glucosinolate metabolic process	biological_process	IEA	GO:0008152	metabolic process	biological_process
+CDY66242	GO:0009408	response to heat	biological_process	IEA	GO:0006950	response to stress	biological_process
+CDY66242	GO:0009408	response to heat	biological_process	IEA	GO:0009628	response to abiotic stimulus	biological_process
+CDX87405	GO:0005737	cytoplasm	cellular_component	IEA	GO:0005737	cytoplasm	cellular_component
+CDY47047	GO:0009651	response to salt stress	biological_process	IEA	GO:0006950	response to stress	biological_process
+CDY47047	GO:0009651	response to salt stress	biological_process	IEA	GO:0009628	response to abiotic stimulus	biological_process
+CDY47047	GO:0009409	response to cold	biological_process	IEA	GO:0006950	response to stress	biological_process
+CDY47047	GO:0009409	response to cold	biological_process	IEA	GO:0009628	response to abiotic stimulus	biological_process
+CDY47047	GO:0002239	response to oomycetes	biological_process	IEA	GO:0009605	response to external stimulus	biological_process
+CDY47047	GO:0002239	response to oomycetes	biological_process	IEA	GO:0009607	response to biotic stimulus	biological_process
+CDY34646	GO:0005829	cytosol	cellular_component	IEA	GO:0005829	cytosol	cellular_component
+CDY34646	GO:0003756	protein disulfide isomerase activity	molecular_function	IEA	GO:0003824	catalytic activity	molecular_function
+CDY53187	GO:0000976	transcription cis-regulatory region binding	molecular_function	IEA	GO:0003677	DNA binding	molecular_function
+CDX93911	GO:0031425	chloroplast RNA processing	biological_process		GO:0008152	metabolic process	biological_process
+CDX93911	GO:0003729	mRNA binding	molecular_function		GO:0003723	RNA binding	molecular_function
+CDX93911	GO:0009507	chloroplast	cellular_component		GO:0009507	chloroplast	cellular_component
+CDY41522	GO:0045431	flavonol synthase activity	molecular_function	IEA	GO:0003824	catalytic activity	molecular_function
+CDY41522	GO:0009416	response to light stimulus	biological_process	IEA	GO:0009416	response to light stimulus	biological_process
+CDY03615	GO:0005739	mitochondrion	cellular_component	IEA	GO:0005739	mitochondrion	cellular_component
+CDY01698	GO:0009620	response to fungus	biological_process	IEA	GO:0009605	response to external stimulus	biological_process
+CDY01698	GO:0009620	response to fungus	biological_process	IEA	GO:0009607	response to biotic stimulus	biological_process
+CDX92042	GO:0005829	cytosol	cellular_component	IEA	GO:0005829	cytosol	cellular_component
+CDX92042	GO:0042802	identical protein binding	molecular_function	IEA	GO:0005515	protein binding	molecular_function
+CDX92042	GO:0007031	peroxisome organization	biological_process	IEA	GO:0016043	cellular component organization	biological_process
+CDX91837	GO:0070062				GO:0005575	cellular_component	cellular_component
+CDX91837	GO:0005829	cytosol	cellular_component		GO:0005829	cytosol	cellular_component
+CDY46598	GO:0005802	trans-Golgi network	cellular_component	IEA	GO:0005575	cellular_component	cellular_component
+CDY32971	GO:0005829	cytosol	cellular_component	IEA	GO:0005829	cytosol	cellular_component
+CDY32971	GO:0000932	P-body	cellular_component	IEA	GO:0005575	cellular_component	cellular_component
+CDY32971	GO:0050832	defense response to fungus	biological_process	IEA	GO:0006950	response to stress	biological_process
+CDY32971	GO:0050832	defense response to fungus	biological_process	IEA	GO:0009605	response to external stimulus	biological_process
+CDY32971	GO:0050832	defense response to fungus	biological_process	IEA	GO:0009607	response to biotic stimulus	biological_process
+CDY32971	GO:0042742	defense response to bacterium	biological_process	IEA	GO:0006950	response to stress	biological_process
+CDY32971	GO:0042742	defense response to bacterium	biological_process	IEA	GO:0009605	response to external stimulus	biological_process
+CDY32971	GO:0042742	defense response to bacterium	biological_process	IEA	GO:0009607	response to biotic stimulus	biological_process
+CDY32971	GO:0031347	regulation of defense response	biological_process	IEA	GO:0008150	biological_process	biological_process
+CDY32971	GO:0002237	response to molecule of bacterial origin	biological_process	IEA	GO:0009605	response to external stimulus	biological_process
+CDY32971	GO:0002237	response to molecule of bacterial origin	biological_process	IEA	GO:0009607	response to biotic stimulus	biological_process
+CDY32971	GO:0002229	defense response to oomycetes	biological_process	IEA	GO:0006950	response to stress	biological_process
+CDY32971	GO:0002229	defense response to oomycetes	biological_process	IEA	GO:0009605	response to external stimulus	biological_process
+CDY32971	GO:0002229	defense response to oomycetes	biological_process	IEA	GO:0009607	response to biotic stimulus	biological_process
+CDY32971	GO:0030371	translation repressor activity	molecular_function	IEA	GO:0045182	translation regulator activity	molecular_function
+CDY32971	GO:0003729	mRNA binding	molecular_function	IEA	GO:0003723	RNA binding	molecular_function
+CDY32971	GO:0051607	defense response to virus	biological_process	IEA	GO:0006950	response to stress	biological_process
+CDY32971	GO:0051607	defense response to virus	biological_process	IEA	GO:0009605	response to external stimulus	biological_process
+CDY32971	GO:0051607	defense response to virus	biological_process	IEA	GO:0009607	response to biotic stimulus	biological_process
+CDY17072	GO:0005886	plasma membrane	cellular_component	IEA	GO:0005886	plasma membrane	cellular_component
+CDY17072	GO:0009651	response to salt stress	biological_process	IEA	GO:0006950	response to stress	biological_process
+CDY17072	GO:0009651	response to salt stress	biological_process	IEA	GO:0009628	response to abiotic stimulus	biological_process
+CDY17072	GO:0043813	phosphatidylinositol-3,5-bisphosphate 5-phosphatase activity	molecular_function	IEA	GO:0016787	hydrolase activity	molecular_function
+CDY17072	GO:0034485	phosphatidylinositol-3,4,5-trisphosphate 5-phosphatase activity	molecular_function	IEA	GO:0016787	hydrolase activity	molecular_function
+CDY17072	GO:0004439	phosphatidylinositol-4,5-bisphosphate 5-phosphatase activity	molecular_function	IEA	GO:0016787	hydrolase activity	molecular_function
+CDY17072	GO:0009753	response to jasmonic acid	biological_process	IEA	GO:0009719	response to endogenous stimulus	biological_process
+CDY17072	GO:0009753	response to jasmonic acid	biological_process	IEA	GO:0042221	response to chemical	biological_process
+CDY17072	GO:0046856	phosphatidylinositol dephosphorylation	biological_process	IEA	GO:0006629	lipid metabolic process	biological_process
+CDY17072	GO:0009737	response to abscisic acid	biological_process	IEA	GO:0009719	response to endogenous stimulus	biological_process
+CDY17072	GO:0009737	response to abscisic acid	biological_process	IEA	GO:0042221	response to chemical	biological_process
+CDY17072	GO:0009733	response to auxin	biological_process	IEA	GO:0009719	response to endogenous stimulus	biological_process
+CDY17072	GO:0009733	response to auxin	biological_process	IEA	GO:0042221	response to chemical	biological_process
+CDX81411	GO:0000502	proteasome complex	cellular_component		GO:0005575	cellular_component	cellular_component
+CDY33770	GO:0005886	plasma membrane	cellular_component	IEA	GO:0005886	plasma membrane	cellular_component
+CDX85269	GO:0003979	UDP-glucose 6-dehydrogenase activity	molecular_function		GO:0003824	catalytic activity	molecular_function
+CDX85269	GO:0006065	UDP-glucuronate biosynthetic process	biological_process		GO:0006139	nucleobase-containing compound metabolic process	biological_process
+CDX85269	GO:0006065	UDP-glucuronate biosynthetic process	biological_process		GO:0009058	biosynthetic process	biological_process
+CDX85269	GO:0005975	carbohydrate metabolic process	biological_process		GO:0005975	carbohydrate metabolic process	biological_process
+CDX85269	GO:0052546	cell wall pectin metabolic process	biological_process		GO:0005975	carbohydrate metabolic process	biological_process
+CDX85257	GO:0003729	mRNA binding	molecular_function	IEA	GO:0003723	RNA binding	molecular_function
+CDX77096	GO:0005634	nucleus	cellular_component	IEA	GO:0005634	nucleus	cellular_component
+CDX77096	GO:0000976	transcription cis-regulatory region binding	molecular_function	IEA	GO:0003677	DNA binding	molecular_function
+CDX77096	GO:0006817	phosphate ion transport	biological_process	IEA	GO:0006810	transport	biological_process
+CDX68376	GO:0005737	cytoplasm	cellular_component	IEA	GO:0005737	cytoplasm	cellular_component
+CDX68376	GO:0048040	UDP-glucuronate decarboxylase activity	molecular_function	IEA	GO:0003824	catalytic activity	molecular_function
+CDX68376	GO:0045492			IEA	GO:0005975	carbohydrate metabolic process	biological_process
+CDX68376	GO:0045492			IEA	GO:0009058	biosynthetic process	biological_process
+CDY49557	GO:0019825	oxygen binding	molecular_function	IEA	GO:0019825	oxygen binding	molecular_function
+CDX83081	GO:0005829	cytosol	cellular_component	IEA	GO:0005829	cytosol	cellular_component
+CDX83006	GO:0031426	polycistronic mRNA processing	biological_process	IEA	GO:0006139	nucleobase-containing compound metabolic process	biological_process
+CDX83006	GO:0031425	chloroplast RNA processing	biological_process	IEA	GO:0008152	metabolic process	biological_process
+CDY67916	GO:0008175	tRNA methyltransferase activity	molecular_function	IEA	GO:0016740	transferase activity	molecular_function
+CDY67916	GO:0002098	tRNA wobble uridine modification	biological_process	IEA	GO:0006139	nucleobase-containing compound metabolic process	biological_process
+CDY38038	GO:0048364	root development	biological_process	IEA	GO:0048856	anatomical structure development	biological_process
+CDY38005	GO:0000775	chromosome, centromeric region	cellular_component	IEA	GO:0005575	cellular_component	cellular_component
+CDY38005	GO:0005634	nucleus	cellular_component	IEA	GO:0005634	nucleus	cellular_component
+CDY38005	GO:0000785	chromatin	cellular_component	IEA	GO:0005575	cellular_component	cellular_component
+CDY38005	GO:0051321	meiotic cell cycle	biological_process	IEA	GO:0007049	cell cycle	biological_process
+CDY38005	GO:0051321	meiotic cell cycle	biological_process	IEA	GO:0022414	reproductive process	biological_process
+CDY38005	GO:0051307	meiotic chromosome separation	biological_process	IEA	GO:0009987	cellular process	biological_process
+CDY38005	GO:0051307	meiotic chromosome separation	biological_process	IEA	GO:0022414	reproductive process	biological_process
+CDY38005	GO:0051301	cell division	biological_process	IEA	GO:0009987	cellular process	biological_process
+CDY38005	GO:0009567			IEA	GO:0022414	reproductive process	biological_process
+CDY38039	GO:0016192	vesicle-mediated transport	biological_process	IEA	GO:0006810	transport	biological_process
+CDY38039	GO:0016192	vesicle-mediated transport	biological_process	IEA	GO:0009987	cellular process	biological_process
+CDY38039	GO:0032588			IEA	GO:0016020	membrane	cellular_component
+CDY38039	GO:0009561			IEA	GO:0008150	biological_process	biological_process
+CDY38054	GO:0005737	cytoplasm	cellular_component	IEA	GO:0005737	cytoplasm	cellular_component
+CDY38054	GO:1900458	negative regulation of brassinosteroid mediated signaling pathway	biological_process	IEA	GO:0008150	biological_process	biological_process
+CDY38054	GO:0032259	methylation	biological_process	IEA	GO:0008152	metabolic process	biological_process
+CDY38054	GO:0008757	S-adenosylmethionine-dependent methyltransferase activity	molecular_function	IEA	GO:0016740	transferase activity	molecular_function
+CDY38003	GO:0005739	mitochondrion	cellular_component	IEA	GO:0005739	mitochondrion	cellular_component
+CDY38014	GO:0000293	ferric-chelate reductase activity	molecular_function	IEA	GO:0003824	catalytic activity	molecular_function
+CDY38032	GO:0009650			IEA	GO:0009416	response to light stimulus	biological_process
+CDY38032	GO:0017108			IEA	GO:0004518	nuclease activity	molecular_function
+CDY38032	GO:0017108			IEA	GO:0016787	hydrolase activity	molecular_function
+CDY38032	GO:0008821			IEA	GO:0004518	nuclease activity	molecular_function
+CDY38032	GO:0008821			IEA	GO:0016787	hydrolase activity	molecular_function
+CDX84307	GO:0009686	gibberellin biosynthetic process	biological_process	IEA	GO:0006629	lipid metabolic process	biological_process
+CDX84307	GO:0009686	gibberellin biosynthetic process	biological_process	IEA	GO:0009058	biosynthetic process	biological_process
+CDY54330	GO:0000502	proteasome complex	cellular_component	IEA	GO:0005575	cellular_component	cellular_component
+CDX93811	GO:0004252	serine-type endopeptidase activity	molecular_function		GO:0016787	hydrolase activity	molecular_function
+CDX93811	GO:0009505	plant-type cell wall	cellular_component		GO:0005618	cell wall	cellular_component
+CDX99243	GO:0046920	alpha-(1->3)-fucosyltransferase activity	molecular_function		GO:0016740	transferase activity	molecular_function
+CDX99243	GO:0006487	protein N-linked glycosylation	biological_process		GO:0009058	biosynthetic process	biological_process
+CDX99243	GO:0006487	protein N-linked glycosylation	biological_process		GO:0019538	protein metabolic process	biological_process
+CDY56664	GO:0010093	specification of floral organ identity	biological_process	IEA	GO:0022414	reproductive process	biological_process
+CDY56664	GO:0003677	DNA binding	molecular_function	IEA	GO:0003677	DNA binding	molecular_function
+CDY56664	GO:0090691	formation of plant organ boundary	biological_process	IEA	GO:0008150	biological_process	biological_process
+CDY56664	GO:0009755	hormone-mediated signaling pathway	biological_process	IEA	GO:0007165	signal transduction	biological_process
+CDY56664	GO:0042127	regulation of cell population proliferation	biological_process	IEA	GO:0008150	biological_process	biological_process
+CDY56664	GO:0008361	regulation of cell size	biological_process	IEA	GO:0016043	cellular component organization	biological_process
+CDY56664	GO:0009908			IEA	GO:0009908	flower development	biological_process
+CDX82020	GO:0009507	chloroplast	cellular_component	IEA	GO:0009507	chloroplast	cellular_component
+CDX82020	GO:0009941			IEA	GO:0005575	cellular_component	cellular_component
+CDX82018	GO:0005634	nucleus	cellular_component	IEA	GO:0005634	nucleus	cellular_component
+CDX82018	GO:0071483			IEA	GO:0009416	response to light stimulus	biological_process
+CDX82018	GO:0071483			IEA	GO:0009987	cellular process	biological_process
+CDX82018	GO:0000976	transcription cis-regulatory region binding	molecular_function	IEA	GO:0003677	DNA binding	molecular_function
+CDX82018	GO:0070370			IEA	GO:0006950	response to stress	biological_process
+CDX82018	GO:0070370			IEA	GO:0009628	response to abiotic stimulus	biological_process
+CDX82018	GO:0070370			IEA	GO:0009987	cellular process	biological_process
+CDX82018	GO:0010100	negative regulation of photomorphogenesis	biological_process	IEA	GO:0008150	biological_process	biological_process
+CDX82021	GO:0009536	plastid	cellular_component	IEA	GO:0009536	plastid	cellular_component
+CDX82021	GO:0019150	D-ribulokinase activity	molecular_function	IEA	GO:0016301	kinase activity	molecular_function
+CDX82021	GO:0005524	ATP binding	molecular_function	IEA	GO:0000166	nucleotide binding	molecular_function
+CDY08969	GO:0005886	plasma membrane	cellular_component	IEA	GO:0005886	plasma membrane	cellular_component
+CDY08969	GO:0004842	ubiquitin-protein transferase activity	molecular_function	IEA	GO:0016740	transferase activity	molecular_function
+CDY08969	GO:0034052	positive regulation of plant-type hypersensitive response	biological_process	IEA	GO:0008150	biological_process	biological_process
+CDY50376	GO:0061927			IEA	GO:0005575	cellular_component	cellular_component
+CDY50376	GO:0009707			IEA	GO:0016020	membrane	cellular_component
+CDY50376	GO:0051087	protein-folding chaperone binding	molecular_function	IEA	GO:0005515	protein binding	molecular_function
+CDY50376	GO:0043024	ribosomal small subunit binding	molecular_function	IEA	GO:0005488	binding	molecular_function
+CDY50376	GO:0004930	G protein-coupled receptor activity	molecular_function	IEA	GO:0038023	signaling receptor activity	molecular_function
+CDY50376	GO:0004888	transmembrane signaling receptor activity	molecular_function	IEA	GO:0038023	signaling receptor activity	molecular_function
+CDY50376	GO:0045037	protein import into chloroplast stroma	biological_process	IEA	GO:0006810	transport	biological_process
+CDY50376	GO:0045037	protein import into chloroplast stroma	biological_process	IEA	GO:0009987	cellular process	biological_process
+CDY50376	GO:0045036	protein targeting to chloroplast	biological_process	IEA	GO:0008150	biological_process	biological_process
+CDY44571	GO:0005634	nucleus	cellular_component	IEA	GO:0005634	nucleus	cellular_component
+CDY44571	GO:0000976	transcription cis-regulatory region binding	molecular_function	IEA	GO:0003677	DNA binding	molecular_function
+CDY44571	GO:0010091	trichome branching	biological_process	IEA	GO:0008150	biological_process	biological_process
+CDY44571	GO:0010053	root epidermal cell differentiation	biological_process	IEA	GO:0030154	cell differentiation	biological_process
+CDY44571	GO:0010026	trichome differentiation	biological_process	IEA	GO:0030154	cell differentiation	biological_process
+CDY61661	GO:0005634	nucleus	cellular_component	IEA	GO:0005634	nucleus	cellular_component
+CDY61661	GO:0005730	nucleolus	cellular_component	IEA	GO:0005730	nucleolus	cellular_component
+CDY61661	GO:0046345	abscisic acid catabolic process	biological_process	IEA	GO:0006629	lipid metabolic process	biological_process
+CDY61661	GO:0046345	abscisic acid catabolic process	biological_process	IEA	GO:0009056	catabolic process	biological_process
+CDY61661	GO:0006364	rRNA processing	biological_process	IEA	GO:0006139	nucleobase-containing compound metabolic process	biological_process
+CDY53673	GO:0005634	nucleus	cellular_component	IEA	GO:0005634	nucleus	cellular_component
+CDY53673	GO:0005783	endoplasmic reticulum	cellular_component	IEA	GO:0005783	endoplasmic reticulum	cellular_component
+CDY53673	GO:0043565	sequence-specific DNA binding	molecular_function	IEA	GO:0003677	DNA binding	molecular_function
+CDY53673	GO:0000976	transcription cis-regulatory region binding	molecular_function	IEA	GO:0003677	DNA binding	molecular_function
+CDY53673	GO:0045893	positive regulation of DNA-templated transcription	biological_process	IEA	GO:0008150	biological_process	biological_process
+CDY53673	GO:0006355	regulation of DNA-templated transcription	biological_process	IEA	GO:0008150	biological_process	biological_process
+CDY53673	GO:0042538			IEA	GO:0006950	response to stress	biological_process
+CDY53673	GO:0042538			IEA	GO:0009628	response to abiotic stimulus	biological_process
+CDY18461	GO:0072686	mitotic spindle	cellular_component	IEA	GO:0005575	cellular_component	cellular_component
+CDY18461	GO:0009524			IEA	GO:0005575	cellular_component	cellular_component
+CDY18461	GO:0005874	microtubule	cellular_component	IEA	GO:0005575	cellular_component	cellular_component
+CDY18461	GO:0005635	nuclear envelope	cellular_component	IEA	GO:0005635	nuclear envelope	cellular_component
+CDY18461	GO:0008017	microtubule binding	molecular_function	IEA	GO:0005515	protein binding	molecular_function
+CDY18405	GO:0000976	transcription cis-regulatory region binding	molecular_function	IEA	GO:0003677	DNA binding	molecular_function
+CDX77321	GO:0009414	response to water deprivation	biological_process		GO:0006950	response to stress	biological_process
+CDX77321	GO:0009414	response to water deprivation	biological_process		GO:0009628	response to abiotic stimulus	biological_process
+CDX77321	GO:0009414	response to water deprivation	biological_process		GO:0042221	response to chemical	biological_process
+CDX77321	GO:0009627				GO:0006950	response to stress	biological_process
+CDX77321	GO:0009627				GO:0009605	response to external stimulus	biological_process
+CDX77321	GO:0009627				GO:0009607	response to biotic stimulus	biological_process
+CDX77321	GO:0010266	response to vitamin B1	biological_process		GO:0042221	response to chemical	biological_process
+CDY34132	GO:0016607	nuclear speck	cellular_component	IEA	GO:0005575	cellular_component	cellular_component
+CDY34132	GO:0005634	nucleus	cellular_component	IEA	GO:0005634	nucleus	cellular_component
+CDY34132	GO:0003729	mRNA binding	molecular_function	IEA	GO:0003723	RNA binding	molecular_function
+CDY34132	GO:0003676	nucleic acid binding	molecular_function	IEA	GO:0003676	nucleic acid binding	molecular_function
+CDY34132	GO:0048026	positive regulation of mRNA splicing, via spliceosome	biological_process	IEA	GO:0008150	biological_process	biological_process
+CDY34132	GO:0009414	response to water deprivation	biological_process	IEA	GO:0006950	response to stress	biological_process
+CDY34132	GO:0009414	response to water deprivation	biological_process	IEA	GO:0009628	response to abiotic stimulus	biological_process
+CDY34132	GO:0009414	response to water deprivation	biological_process	IEA	GO:0042221	response to chemical	biological_process
+CDY34132	GO:0045892	negative regulation of DNA-templated transcription	biological_process	IEA	GO:0008150	biological_process	biological_process
+CDY34132	GO:0009409	response to cold	biological_process	IEA	GO:0006950	response to stress	biological_process
+CDY34132	GO:0009409	response to cold	biological_process	IEA	GO:0009628	response to abiotic stimulus	biological_process
+CDY65780	GO:0071819	DUBm complex	cellular_component	IEA	GO:0005575	cellular_component	cellular_component
+CDY65780	GO:0070461	SAGA-type complex	cellular_component	IEA	GO:0005575	cellular_component	cellular_component
+CDY16099	GO:0046982	protein heterodimerization activity	molecular_function	IEA	GO:0005515	protein binding	molecular_function
+CDY16099	GO:0042803	protein homodimerization activity	molecular_function	IEA	GO:0005515	protein binding	molecular_function
+CDY71920	GO:0005829	cytosol	cellular_component	IEA	GO:0005829	cytosol	cellular_component
+CDY71920	GO:0061630	ubiquitin protein ligase activity	molecular_function	IEA	GO:0016740	transferase activity	molecular_function
+CDY66275	GO:0015095	magnesium ion transmembrane transporter activity	molecular_function	IEA	GO:0005215	transporter activity	molecular_function
+CDY28683	GO:0045892	negative regulation of DNA-templated transcription	biological_process	IEA	GO:0008150	biological_process	biological_process
+CDY28683	GO:0005634	nucleus	cellular_component	IEA	GO:0005634	nucleus	cellular_component
+CDY28689	GO:0002221	pattern recognition receptor signaling pathway	biological_process	IEA	GO:0007165	signal transduction	biological_process
+CDY28689	GO:0005886	plasma membrane	cellular_component	IEA	GO:0005886	plasma membrane	cellular_component
+CDY28689	GO:0031663	lipopolysaccharide-mediated signaling pathway	biological_process	IEA	GO:0007165	signal transduction	biological_process
+CDY28708	GO:0010494			IEA	GO:0005575	cellular_component	cellular_component
+CDY28708	GO:0005737	cytoplasm	cellular_component	IEA	GO:0005737	cytoplasm	cellular_component
+CDY28708	GO:0005634	nucleus	cellular_component	IEA	GO:0005634	nucleus	cellular_component
+CDY28708	GO:1900055	regulation of leaf senescence	biological_process	IEA	GO:0008150	biological_process	biological_process
+CDY28708	GO:0080183	response to photooxidative stress	biological_process	IEA	GO:0006950	response to stress	biological_process
+CDY28708	GO:0009644	response to high light intensity	biological_process	IEA	GO:0009416	response to light stimulus	biological_process
+CDY28708	GO:0009631			IEA	GO:0006950	response to stress	biological_process
+CDY28708	GO:0009631			IEA	GO:0009628	response to abiotic stimulus	biological_process
+CDY28708	GO:0000976	transcription cis-regulatory region binding	molecular_function	IEA	GO:0003677	DNA binding	molecular_function
+CDY28708	GO:0071452	cellular response to singlet oxygen	biological_process	IEA	GO:0006950	response to stress	biological_process
+CDY28708	GO:0071452	cellular response to singlet oxygen	biological_process	IEA	GO:0009987	cellular process	biological_process
+CDY28708	GO:0071452	cellular response to singlet oxygen	biological_process	IEA	GO:0042221	response to chemical	biological_process
+CDX83219	GO:0001653	peptide receptor activity	molecular_function		GO:0038023	signaling receptor activity	molecular_function
+CDX83219	GO:0042277	peptide binding	molecular_function		GO:0005488	binding	molecular_function
+CDX83219	GO:0009266	response to temperature stimulus	biological_process		GO:0009628	response to abiotic stimulus	biological_process
+CDX83219	GO:0080092	regulation of pollen tube growth	biological_process		GO:0008150	biological_process	biological_process
+CDX83440	GO:0003729	mRNA binding	molecular_function		GO:0003723	RNA binding	molecular_function
+CDX83440	GO:0003735	structural constituent of ribosome	molecular_function		GO:0005198	structural molecule activity	molecular_function
+CDY70654	GO:0005730	nucleolus	cellular_component	IEA	GO:0005730	nucleolus	cellular_component
+CDY70654	GO:0005956	protein kinase CK2 complex	cellular_component	IEA	GO:0005575	cellular_component	cellular_component
+CDY70654	GO:0005634	nucleus	cellular_component	IEA	GO:0005634	nucleus	cellular_component
+CDY70654	GO:0042752	regulation of circadian rhythm	biological_process	IEA	GO:0008150	biological_process	biological_process
+CDY70654	GO:0016301	kinase activity	molecular_function	IEA	GO:0016301	kinase activity	molecular_function
+CDY19339	GO:0005794	Golgi apparatus	cellular_component	IEA	GO:0005794	Golgi apparatus	cellular_component
+CDY19339	GO:0005783	endoplasmic reticulum	cellular_component	IEA	GO:0005783	endoplasmic reticulum	cellular_component
+CDY19339	GO:0047372	monoacylglycerol lipase activity	molecular_function	IEA	GO:0016787	hydrolase activity	molecular_function
+CDY42834	GO:0005615	extracellular space	cellular_component	IEA	GO:0005575	cellular_component	cellular_component
+CDY42834	GO:2000377	regulation of reactive oxygen species metabolic process	biological_process	IEA	GO:0008150	biological_process	biological_process
+CDY42834	GO:2000067	regulation of root morphogenesis	biological_process	IEA	GO:0008150	biological_process	biological_process
+CDY42834	GO:2000280	regulation of root development	biological_process	IEA	GO:0008150	biological_process	biological_process
+CDY42834	GO:2000023	regulation of lateral root development	biological_process	IEA	GO:0008150	biological_process	biological_process
+CDY42834	GO:0051302	regulation of cell division	biological_process	IEA	GO:0008150	biological_process	biological_process
+CDY42834	GO:0030154	cell differentiation	biological_process	IEA	GO:0030154	cell differentiation	biological_process
+CDY42834	GO:0016036			IEA	GO:0006950	response to stress	biological_process
+CDY42834	GO:0016036			IEA	GO:0009987	cellular process	biological_process
+CDY42834	GO:0010608	post-transcriptional regulation of gene expression	biological_process	IEA	GO:0008150	biological_process	biological_process
+CDY42834	GO:0010078	maintenance of root meristem identity	biological_process	IEA	GO:0008150	biological_process	biological_process
+CDY42834	GO:0008284	positive regulation of cell population proliferation	biological_process	IEA	GO:0008150	biological_process	biological_process
+CDY42834	GO:0010628	positive regulation of gene expression	biological_process	IEA	GO:0008150	biological_process	biological_process
+CDY42834	GO:0008083	growth factor activity	molecular_function	IEA	GO:0003674	molecular_function	molecular_function
+CDY42834	GO:0010082	regulation of root meristem growth	biological_process	IEA	GO:0008150	biological_process	biological_process
+CDY45321	GO:0000976	transcription cis-regulatory region binding	molecular_function		GO:0003677	DNA binding	molecular_function
+CDY55833	GO:0005634	nucleus	cellular_component	IEA	GO:0005634	nucleus	cellular_component
+CDY55833	GO:0010484	histone H3 acetyltransferase activity	molecular_function	IEA	GO:0016740	transferase activity	molecular_function
+CDY55833	GO:0000123	histone acetyltransferase complex	cellular_component	IEA	GO:0005575	cellular_component	cellular_component
+CDY55833	GO:0016407	acetyltransferase activity	molecular_function	IEA	GO:0016740	transferase activity	molecular_function
+CDY55833	GO:0004402	histone acetyltransferase activity	molecular_function	IEA	GO:0016740	transferase activity	molecular_function
+CDY55833	GO:0003677	DNA binding	molecular_function	IEA	GO:0003677	DNA binding	molecular_function
+CDY55833	GO:1904278	positive regulation of wax biosynthetic process	biological_process	IEA	GO:0008150	biological_process	biological_process
+CDY55833	GO:0010321			IEA	GO:0008150	biological_process	biological_process
+CDY55833	GO:0010015	root morphogenesis	biological_process	IEA	GO:0008150	biological_process	biological_process
+CDY55833	GO:0009908			IEA	GO:0009908	flower development	biological_process
+CDY55833	GO:0009416	response to light stimulus	biological_process	IEA	GO:0009416	response to light stimulus	biological_process
+CDX86735	GO:0019144	ADP-sugar diphosphatase activity	molecular_function		GO:0016787	hydrolase activity	molecular_function
+CDX86735	GO:0080041	ADP-ribose pyrophosphohydrolase activity	molecular_function		GO:0016787	hydrolase activity	molecular_function
+CDX86735	GO:0080042	ADP-glucose pyrophosphohydrolase activity	molecular_function		GO:0016787	hydrolase activity	molecular_function
+CDX86735	GO:0009507	chloroplast	cellular_component		GO:0009507	chloroplast	cellular_component
+CDY51310	GO:0004497	monooxygenase activity	molecular_function	IEA	GO:0003824	catalytic activity	molecular_function
+CDY19556	GO:0005829	cytosol	cellular_component	IEA	GO:0005829	cytosol	cellular_component
+CDY19556	GO:0005509	calcium ion binding	molecular_function	IEA	GO:0005488	binding	molecular_function
+CDY19556	GO:1902074	response to salt	biological_process	IEA	GO:0042221	response to chemical	biological_process
+CDY19556	GO:0072708	response to sorbitol	biological_process	IEA	GO:0042221	response to chemical	biological_process
+CDY19556	GO:0071370	cellular response to gibberellin stimulus	biological_process	IEA	GO:0009719	response to endogenous stimulus	biological_process
+CDY19556	GO:0071370	cellular response to gibberellin stimulus	biological_process	IEA	GO:0009987	cellular process	biological_process
+CDY19556	GO:0071370	cellular response to gibberellin stimulus	biological_process	IEA	GO:0042221	response to chemical	biological_process
+CDY19556	GO:0043617	cellular response to sucrose starvation	biological_process	IEA	GO:0006950	response to stress	biological_process
+CDY19556	GO:0043617	cellular response to sucrose starvation	biological_process	IEA	GO:0009987	cellular process	biological_process
+CDY19556	GO:0010555	response to mannitol	biological_process	IEA	GO:0042221	response to chemical	biological_process
+CDY19556	GO:0051592	response to calcium ion	biological_process	IEA	GO:0042221	response to chemical	biological_process
+CDY19556	GO:0009646	response to absence of light	biological_process	IEA	GO:0009416	response to light stimulus	biological_process
+CDY19556	GO:0010038	response to metal ion	biological_process	IEA	GO:0042221	response to chemical	biological_process
+CDY19556	GO:0009744	response to sucrose	biological_process	IEA	GO:0042221	response to chemical	biological_process
+CDY19556	GO:0009416	response to light stimulus	biological_process	IEA	GO:0009416	response to light stimulus	biological_process
+CDX90306	GO:2000306	positive regulation of photomorphogenesis	biological_process	IEA	GO:0008150	biological_process	biological_process
+CDX90306	GO:1900458	negative regulation of brassinosteroid mediated signaling pathway	biological_process	IEA	GO:0008150	biological_process	biological_process
+CDX90306	GO:0000976	transcription cis-regulatory region binding	molecular_function	IEA	GO:0003677	DNA binding	molecular_function
+CDX90306	GO:0009741	response to brassinosteroid	biological_process	IEA	GO:0009719	response to endogenous stimulus	biological_process
+CDX90306	GO:0009741	response to brassinosteroid	biological_process	IEA	GO:0042221	response to chemical	biological_process
+CDX97407	GO:0004842	ubiquitin-protein transferase activity	molecular_function		GO:0016740	transferase activity	molecular_function
+CDX97407	GO:0006511	ubiquitin-dependent protein catabolic process	biological_process		GO:0009056	catabolic process	biological_process
+CDX97407	GO:0006511	ubiquitin-dependent protein catabolic process	biological_process		GO:0019538	protein metabolic process	biological_process
+CDY06645	GO:0005783	endoplasmic reticulum	cellular_component	IEA	GO:0005783	endoplasmic reticulum	cellular_component
+CDY06645	GO:0044877	protein-containing complex binding	molecular_function	IEA	GO:0005488	binding	molecular_function
+CDY06645	GO:0090153	regulation of sphingolipid biosynthetic process	biological_process	IEA	GO:0008150	biological_process	biological_process
+CDY06645	GO:0009555			IEA	GO:0007275	multicellular organism development	biological_process
+CDY06664	GO:0004842	ubiquitin-protein transferase activity	molecular_function	IEA	GO:0016740	transferase activity	molecular_function
+CDY06664	GO:0005634	nucleus	cellular_component	IEA	GO:0005634	nucleus	cellular_component
+CDY06664	GO:0051865	protein autoubiquitination	biological_process	IEA	GO:0036211	protein modification process	biological_process
+CDY06664	GO:0016567	protein ubiquitination	biological_process	IEA	GO:0036211	protein modification process	biological_process
+CDY06664	GO:0009414	response to water deprivation	biological_process	IEA	GO:0006950	response to stress	biological_process
+CDY06664	GO:0009414	response to water deprivation	biological_process	IEA	GO:0009628	response to abiotic stimulus	biological_process
+CDY06664	GO:0009414	response to water deprivation	biological_process	IEA	GO:0042221	response to chemical	biological_process
+CDY36280	GO:0048046	apoplast	cellular_component	IEA	GO:0005576	extracellular region	cellular_component
+CDY36280	GO:0016985	mannan endo-1,4-beta-mannosidase activity	molecular_function	IEA	GO:0016787	hydrolase activity	molecular_function
+CDY36280	GO:0071585			IEA	GO:0008150	biological_process	biological_process
+CDY36280	GO:0046686	response to cadmium ion	biological_process	IEA	GO:0042221	response to chemical	biological_process
+CDY10215	GO:0005634	nucleus	cellular_component	IEA	GO:0005634	nucleus	cellular_component
+CDY10215	GO:0003677	DNA binding	molecular_function	IEA	GO:0003677	DNA binding	molecular_function
+CDY10207	GO:0005739	mitochondrion	cellular_component	IEA	GO:0005739	mitochondrion	cellular_component
+CDY10207	GO:0007005	mitochondrion organization	biological_process	IEA	GO:0016043	cellular component organization	biological_process
+CDY63633	GO:0006952	defense response	biological_process	IEA	GO:0006950	response to stress	biological_process
+CDY29955	GO:0005829	cytosol	cellular_component	IEA	GO:0005829	cytosol	cellular_component
+CDY29955	GO:0071472			IEA	GO:0006950	response to stress	biological_process
+CDY29955	GO:0071472			IEA	GO:0009628	response to abiotic stimulus	biological_process
+CDY29955	GO:0071472			IEA	GO:0009987	cellular process	biological_process
+CDY29955	GO:0071472			IEA	GO:0042221	response to chemical	biological_process
+CDY29955	GO:0042631	cellular response to water deprivation	biological_process	IEA	GO:0006950	response to stress	biological_process
+CDY29955	GO:0042631	cellular response to water deprivation	biological_process	IEA	GO:0009628	response to abiotic stimulus	biological_process
+CDY29955	GO:0042631	cellular response to water deprivation	biological_process	IEA	GO:0009987	cellular process	biological_process
+CDY29955	GO:0042631	cellular response to water deprivation	biological_process	IEA	GO:0042221	response to chemical	biological_process
+CDY29955	GO:0006970	response to osmotic stress	biological_process	IEA	GO:0006950	response to stress	biological_process
+CDY29955	GO:0006970	response to osmotic stress	biological_process	IEA	GO:0009628	response to abiotic stimulus	biological_process
+CDY55204	GO:0009860			IEA	GO:0016049	cell growth	biological_process
+CDY55204	GO:0009860			IEA	GO:0022414	reproductive process	biological_process
+CDY09095	GO:0009555			IEA	GO:0007275	multicellular organism development	biological_process
+CDY09095	GO:0005886	plasma membrane	cellular_component	IEA	GO:0005886	plasma membrane	cellular_component
+CDY09250	GO:0003916	DNA topoisomerase activity	molecular_function	IEA	GO:0003824	catalytic activity	molecular_function
+CDY09250	GO:0042742	defense response to bacterium	biological_process	IEA	GO:0006950	response to stress	biological_process
+CDY09250	GO:0042742	defense response to bacterium	biological_process	IEA	GO:0009605	response to external stimulus	biological_process
+CDY09250	GO:0042742	defense response to bacterium	biological_process	IEA	GO:0009607	response to biotic stimulus	biological_process
+CDY00445	GO:0005634	nucleus	cellular_component	IEA	GO:0005634	nucleus	cellular_component
+CDX70664	GO:0007062	sister chromatid cohesion	biological_process	IEA	GO:0016043	cellular component organization	biological_process
+CDX91102	GO:0003838	sterol 24-C-methyltransferase activity	molecular_function		GO:0016740	transferase activity	molecular_function
+CDX91102	GO:0009793	embryo development ending in seed dormancy	biological_process		GO:0009790	embryo development	biological_process
+CDX91102	GO:0009793	embryo development ending in seed dormancy	biological_process		GO:0022414	reproductive process	biological_process
+CDX91102	GO:0016126	sterol biosynthetic process	biological_process		GO:0006629	lipid metabolic process	biological_process
+CDX91102	GO:0016126	sterol biosynthetic process	biological_process		GO:0009058	biosynthetic process	biological_process
+CDY34719	GO:0006400	tRNA modification	biological_process	IEA	GO:0006139	nucleobase-containing compound metabolic process	biological_process
+CDY34720	GO:0005739	mitochondrion	cellular_component	IEA	GO:0005739	mitochondrion	cellular_component
+CDY34720	GO:0080156	mitochondrial mRNA modification	biological_process	IEA	GO:0006139	nucleobase-containing compound metabolic process	biological_process
+CDY34720	GO:0016554			IEA	GO:0006139	nucleobase-containing compound metabolic process	biological_process
+CDY59045	GO:0009555			IEA	GO:0007275	multicellular organism development	biological_process
+CDY59045	GO:0009793	embryo development ending in seed dormancy	biological_process	IEA	GO:0009790	embryo development	biological_process
+CDY59045	GO:0009793	embryo development ending in seed dormancy	biological_process	IEA	GO:0022414	reproductive process	biological_process
+CDY31289	GO:0000976	transcription cis-regulatory region binding	molecular_function	IEA	GO:0003677	DNA binding	molecular_function
+CDY31289	GO:0009910			IEA	GO:0008150	biological_process	biological_process
+CDY30871	GO:0009579	thylakoid	cellular_component	IEA	GO:0009579	thylakoid	cellular_component
+CDY30871	GO:0009570			IEA	GO:0005575	cellular_component	cellular_component
+CDY30871	GO:0008266	poly(U) RNA binding	molecular_function	IEA	GO:0003723	RNA binding	molecular_function
+CDY30871	GO:0009507	chloroplast	cellular_component	IEA	GO:0009507	chloroplast	cellular_component
+CDY30871	GO:0003729	mRNA binding	molecular_function	IEA	GO:0003723	RNA binding	molecular_function
+CDY30871	GO:0003723	RNA binding	molecular_function	IEA	GO:0003723	RNA binding	molecular_function
+CDY30871	GO:0009631			IEA	GO:0006950	response to stress	biological_process
+CDY30871	GO:0009631			IEA	GO:0009628	response to abiotic stimulus	biological_process
+CDY30871	GO:0043489	RNA stabilization	biological_process	IEA	GO:0008150	biological_process	biological_process
+CDY30871	GO:0009409	response to cold	biological_process	IEA	GO:0006950	response to stress	biological_process
+CDY30871	GO:0009409	response to cold	biological_process	IEA	GO:0009628	response to abiotic stimulus	biological_process
+CDY30871	GO:0008380	RNA splicing	biological_process	IEA	GO:0008152	metabolic process	biological_process
+CDY30871	GO:0006396	RNA processing	biological_process	IEA	GO:0008152	metabolic process	biological_process
+CDY55122	GO:0009523	photosystem II	cellular_component	IEA	GO:0005575	cellular_component	cellular_component
+CDY55122	GO:0009535			IEA	GO:0016020	membrane	cellular_component
+CDY55122	GO:0007623	circadian rhythm	biological_process	IEA	GO:0007623	circadian rhythm	biological_process
+CDY55122	GO:0010207	photosystem II assembly	biological_process	IEA	GO:0016043	cellular component organization	biological_process
+CDY55122	GO:0009644	response to high light intensity	biological_process	IEA	GO:0009416	response to light stimulus	biological_process
+CDY66333	GO:0010167	response to nitrate	biological_process	IEA	GO:0042221	response to chemical	biological_process
+CDY54501	GO:0009507	chloroplast	cellular_component	IEA	GO:0009507	chloroplast	cellular_component
+CDY54501	GO:0008251	tRNA-specific adenosine deaminase activity	molecular_function	IEA	GO:0016787	hydrolase activity	molecular_function
+CDY54501	GO:0002100	tRNA wobble adenosine to inosine editing	biological_process	IEA	GO:0006139	nucleobase-containing compound metabolic process	biological_process
+CDY30038	GO:0003729	mRNA binding	molecular_function	IEA	GO:0003723	RNA binding	molecular_function
+CDY72512	GO:0005634	nucleus	cellular_component	IEA	GO:0005634	nucleus	cellular_component
+CDY72512	GO:0003723	RNA binding	molecular_function	IEA	GO:0003723	RNA binding	molecular_function
+CDY72512	GO:2000028	regulation of photoperiodism, flowering	biological_process	IEA	GO:0008150	biological_process	biological_process
+CDY72512	GO:1900057	positive regulation of leaf senescence	biological_process	IEA	GO:0008150	biological_process	biological_process
+CDY06577	GO:0010333	terpene synthase activity	molecular_function		GO:0003824	catalytic activity	molecular_function
+CDY06577	GO:0016114	terpenoid biosynthetic process	biological_process		GO:0006629	lipid metabolic process	biological_process
+CDY06577	GO:0016114	terpenoid biosynthetic process	biological_process		GO:0009058	biosynthetic process	biological_process
+CDX77392	GO:0005737	cytoplasm	cellular_component	IEA	GO:0005737	cytoplasm	cellular_component
+CDX77468	GO:0009507	chloroplast	cellular_component		GO:0009507	chloroplast	cellular_component
+CDX77468	GO:0015979	photosynthesis	biological_process		GO:0015979	photosynthesis	biological_process
+CDX77468	GO:0003723	RNA binding	molecular_function		GO:0003723	RNA binding	molecular_function
+CDX77468	GO:0008270	zinc ion binding	molecular_function		GO:0005488	binding	molecular_function
+CDX77468	GO:0000373				GO:0008152	metabolic process	biological_process
+CDX77468	GO:0009658	chloroplast organization	biological_process		GO:0016043	cellular component organization	biological_process
+CDX77468	GO:0010468	regulation of gene expression	biological_process		GO:0008150	biological_process	biological_process
+CDX77377	GO:0030243	cellulose metabolic process	biological_process		GO:0005975	carbohydrate metabolic process	biological_process
+CDX77377	GO:0016762	xyloglucan:xyloglucosyl transferase activity	molecular_function		GO:0016740	transferase activity	molecular_function
+CDX77377	GO:0048573	photoperiodism, flowering	biological_process		GO:0009416	response to light stimulus	biological_process
+CDY58544	GO:0000325	plant-type vacuole	cellular_component	IEA	GO:0005773	vacuole	cellular_component
+CDY58544	GO:0043269	regulation of monoatomic ion transport	biological_process	IEA	GO:0008150	biological_process	biological_process
+CDY01311	GO:0043419	urea catabolic process	biological_process		GO:0009056	catabolic process	biological_process
+CDY01311	GO:0150006	urease activator complex	cellular_component		GO:0005575	cellular_component	cellular_component
+CDY12030	GO:0005737	cytoplasm	cellular_component	IEA	GO:0005737	cytoplasm	cellular_component
+CDY12030	GO:0005634	nucleus	cellular_component	IEA	GO:0005634	nucleus	cellular_component
+CDY12030	GO:0003700	DNA-binding transcription factor activity	molecular_function	IEA	GO:0003700	DNA-binding transcription factor activity	molecular_function
+CDY12030	GO:0000976	transcription cis-regulatory region binding	molecular_function	IEA	GO:0003677	DNA binding	molecular_function
+CDY12030	GO:1901332	negative regulation of lateral root development	biological_process	IEA	GO:0008150	biological_process	biological_process
+CDY12030	GO:0071365	cellular response to auxin stimulus	biological_process	IEA	GO:0009719	response to endogenous stimulus	biological_process
+CDY12030	GO:0071365	cellular response to auxin stimulus	biological_process	IEA	GO:0009987	cellular process	biological_process
+CDY12030	GO:0071365	cellular response to auxin stimulus	biological_process	IEA	GO:0042221	response to chemical	biological_process
+CDY60655	GO:0080156	mitochondrial mRNA modification	biological_process	IEA	GO:0006139	nucleobase-containing compound metabolic process	biological_process
+CDY60655	GO:0046983	protein dimerization activity	molecular_function	IEA	GO:0005515	protein binding	molecular_function
+CDY35518	GO:0003677	DNA binding	molecular_function	IEA	GO:0003677	DNA binding	molecular_function
+CDY35518	GO:0000976	transcription cis-regulatory region binding	molecular_function	IEA	GO:0003677	DNA binding	molecular_function
+CDY35518	GO:0009873			IEA	GO:0007165	signal transduction	biological_process
+CDY35518	GO:0006952	defense response	biological_process	IEA	GO:0006950	response to stress	biological_process
+CDY68480	GO:0005789	endoplasmic reticulum membrane	cellular_component	IEA	GO:0016020	membrane	cellular_component
+CDY68480	GO:0030001	metal ion transport	biological_process	IEA	GO:0006810	transport	biological_process
+CDY68480	GO:0006829	zinc ion transport	biological_process	IEA	GO:0006810	transport	biological_process
+CDY67750	GO:0005739	mitochondrion	cellular_component	IEA	GO:0005739	mitochondrion	cellular_component
+CDY67750	GO:0004490	methylglutaconyl-CoA hydratase activity	molecular_function	IEA	GO:0003824	catalytic activity	molecular_function
+CDY67750	GO:0009083	branched-chain amino acid catabolic process	biological_process	IEA	GO:0009056	catabolic process	biological_process
+CDY33693	GO:0005634	nucleus	cellular_component	IEA	GO:0005634	nucleus	cellular_component
+CDY33694	GO:0010228	vegetative to reproductive phase transition of meristem	biological_process	IEA	GO:0022414	reproductive process	biological_process
+CDY59219	GO:0042742	defense response to bacterium	biological_process	IEA	GO:0006950	response to stress	biological_process
+CDY59219	GO:0042742	defense response to bacterium	biological_process	IEA	GO:0009605	response to external stimulus	biological_process
+CDY59219	GO:0042742	defense response to bacterium	biological_process	IEA	GO:0009607	response to biotic stimulus	biological_process
+CDX87209	GO:0009705			IEA	GO:0016020	membrane	cellular_component
+CDX87209	GO:0004672	protein kinase activity	molecular_function	IEA	GO:0016301	kinase activity	molecular_function
+CDX87209	GO:0097275	intracellular ammonium homeostasis	biological_process	IEA	GO:0019725	cellular homeostasis	biological_process
+CDX87209	GO:0080147	root hair cell development	biological_process	IEA	GO:0009987	cellular process	biological_process
+CDX87209	GO:0080147	root hair cell development	biological_process	IEA	GO:0048856	anatomical structure development	biological_process
+CDX87209	GO:0051924	regulation of calcium ion transport	biological_process	IEA	GO:0008150	biological_process	biological_process
+CDY55458	GO:0005829	cytosol	cellular_component	IEA	GO:0005829	cytosol	cellular_component
+CDY55458	GO:0005771	multivesicular body	cellular_component	IEA	GO:0005768	endosome	cellular_component
+CDY55458	GO:0005783	endoplasmic reticulum	cellular_component	IEA	GO:0005783	endoplasmic reticulum	cellular_component
+CDY55458	GO:0016020	membrane	cellular_component	IEA	GO:0016020	membrane	cellular_component
+CDY55458	GO:0005795	Golgi stack	cellular_component	IEA	GO:0005575	cellular_component	cellular_component
+CDY55458	GO:0061083	regulation of protein refolding	biological_process	IEA	GO:0008150	biological_process	biological_process
+CDY55458	GO:0003755	peptidyl-prolyl cis-trans isomerase activity	molecular_function	IEA	GO:0003824	catalytic activity	molecular_function
+CDY14914	GO:0000976	transcription cis-regulatory region binding	molecular_function	IEA	GO:0003677	DNA binding	molecular_function
+CDY14914	GO:0019760	glucosinolate metabolic process	biological_process	IEA	GO:0008152	metabolic process	biological_process
+CDX97333	GO:0031348	negative regulation of defense response	biological_process		GO:0008150	biological_process	biological_process
+CDX97333	GO:0042177	negative regulation of protein catabolic process	biological_process		GO:0008150	biological_process	biological_process
+CDX97333	GO:0005737	cytoplasm	cellular_component		GO:0005737	cytoplasm	cellular_component
+CDX97333	GO:0005634	nucleus	cellular_component		GO:0005634	nucleus	cellular_component
+CDY07510	GO:0000976	transcription cis-regulatory region binding	molecular_function	IEA	GO:0003677	DNA binding	molecular_function
+CDY07510	GO:0009658	chloroplast organization	biological_process	IEA	GO:0016043	cellular component organization	biological_process
+CDY39649	GO:0005886	plasma membrane	cellular_component	IEA	GO:0005886	plasma membrane	cellular_component
+CDY39649	GO:0080029	cellular response to boron-containing substance levels	biological_process	IEA	GO:0009987	cellular process	biological_process
+CDY39649	GO:0080029	cellular response to boron-containing substance levels	biological_process	IEA	GO:0042221	response to chemical	biological_process
+CDY39649	GO:0080139	borate efflux transmembrane transporter activity	molecular_function	IEA	GO:0005215	transporter activity	molecular_function
+CDY39649	GO:0046713	borate transport	biological_process	IEA	GO:0006810	transport	biological_process
+CDY12679	GO:0080078	tricaffeoyl spermidine:S-adenosyl-L-methionine O-methyltransferase activity	molecular_function	IEA	GO:0016740	transferase activity	molecular_function
+CDY12679	GO:0080012	trihydroxyferuloyl spermidine O-methyltransferase activity	molecular_function	IEA	GO:0016740	transferase activity	molecular_function
+CDY12679	GO:0080077	trihydroxyferuloyl spermidine:S-adenosyl-L-methionine O-methyltransferase activity	molecular_function	IEA	GO:0016740	transferase activity	molecular_function
+CDY12679	GO:0042409			IEA	GO:0016740	transferase activity	molecular_function
+CDY12679	GO:0080088	spermidine hydroxycinnamate conjugate biosynthetic process	biological_process	IEA	GO:0009058	biosynthetic process	biological_process
+CDY12679	GO:0048316	seed development	biological_process	IEA	GO:0009791	post-embryonic development	biological_process
+CDY12679	GO:0048316	seed development	biological_process	IEA	GO:0022414	reproductive process	biological_process
+CDY12679	GO:0048316	seed development	biological_process	IEA	GO:0048856	anatomical structure development	biological_process
+CDY40459	GO:0052636	arabinosyltransferase activity	molecular_function	IEA	GO:0016740	transferase activity	molecular_function
+CDY40459	GO:0080147	root hair cell development	biological_process	IEA	GO:0009987	cellular process	biological_process
+CDY40459	GO:0080147	root hair cell development	biological_process	IEA	GO:0048856	anatomical structure development	biological_process
+CDY40459	GO:0052325	cell wall pectin biosynthetic process	biological_process	IEA	GO:0005975	carbohydrate metabolic process	biological_process
+CDY40459	GO:0052325	cell wall pectin biosynthetic process	biological_process	IEA	GO:0009058	biosynthetic process	biological_process
+CDY46296	GO:0005739	mitochondrion	cellular_component	IEA	GO:0005739	mitochondrion	cellular_component
+CDY46296	GO:0005737	cytoplasm	cellular_component	IEA	GO:0005737	cytoplasm	cellular_component
+CDY46296	GO:0005654	nucleoplasm	cellular_component	IEA	GO:0005654	nucleoplasm	cellular_component
+CDY37776	GO:0016020	membrane	cellular_component	IEA	GO:0016020	membrane	cellular_component
+CDY37776	GO:0005886	plasma membrane	cellular_component	IEA	GO:0005886	plasma membrane	cellular_component
+CDY37776	GO:0010329			IEA	GO:0005215	transporter activity	molecular_function
+CDY37776	GO:0010328			IEA	GO:0005215	transporter activity	molecular_function
+CDY37776	GO:0008559	ABC-type xenobiotic transporter activity	molecular_function	IEA	GO:0005215	transporter activity	molecular_function
+CDY37776	GO:0060919	auxin import into cell	biological_process	IEA	GO:0006810	transport	biological_process
+CDY37776	GO:0060919	auxin import into cell	biological_process	IEA	GO:0009987	cellular process	biological_process
+CDY37776	GO:0048767	root hair elongation	biological_process	IEA	GO:0016049	cell growth	biological_process
+CDY37776	GO:0010540			IEA	GO:0006810	transport	biological_process
+CDY37776	GO:0010315			IEA	GO:0006810	transport	biological_process
+CDY37776	GO:0010315			IEA	GO:0009987	cellular process	biological_process
+CDY37776	GO:0009735	response to cytokinin	biological_process	IEA	GO:0009719	response to endogenous stimulus	biological_process
+CDY37776	GO:0009735	response to cytokinin	biological_process	IEA	GO:0042221	response to chemical	biological_process
+CDY37776	GO:0009733	response to auxin	biological_process	IEA	GO:0009719	response to endogenous stimulus	biological_process
+CDY37776	GO:0009733	response to auxin	biological_process	IEA	GO:0042221	response to chemical	biological_process
+CDY37776	GO:0009630			IEA	GO:0009606	tropism	biological_process
+CDY37776	GO:0009630			IEA	GO:0009628	response to abiotic stimulus	biological_process
+CDY30933	GO:0009785			IEA	GO:0007165	signal transduction	biological_process
+CDY30933	GO:0009785			IEA	GO:0009416	response to light stimulus	biological_process
+CDY34952	GO:0005794	Golgi apparatus	cellular_component	IEA	GO:0005794	Golgi apparatus	cellular_component
+CDY34952	GO:0010405			IEA	GO:0019538	protein metabolic process	biological_process
+CDY34952	GO:1990714	hydroxyproline O-galactosyltransferase activity	molecular_function	IEA	GO:0016740	transferase activity	molecular_function
+CDY34952	GO:0080147	root hair cell development	biological_process	IEA	GO:0009987	cellular process	biological_process
+CDY34952	GO:0080147	root hair cell development	biological_process	IEA	GO:0048856	anatomical structure development	biological_process
+CDY34952	GO:0048354	mucilage biosynthetic process involved in seed coat development	biological_process	IEA	GO:0009058	biosynthetic process	biological_process
+CDY34933	GO:0000976	transcription cis-regulatory region binding	molecular_function	IEA	GO:0003677	DNA binding	molecular_function
+CDY34951	GO:0005789	endoplasmic reticulum membrane	cellular_component	IEA	GO:0016020	membrane	cellular_component
+CDY12499	GO:0071585			IEA	GO:0008150	biological_process	biological_process
+CDY68034	GO:0005886	plasma membrane	cellular_component	IEA	GO:0005886	plasma membrane	cellular_component
+CDY03710	GO:0000976	transcription cis-regulatory region binding	molecular_function	IEA	GO:0003677	DNA binding	molecular_function
+CDY03730	GO:0006301	postreplication repair	biological_process		GO:0006259	DNA metabolic process	biological_process
+CDY03730	GO:0006301	postreplication repair	biological_process		GO:0006950	response to stress	biological_process
+CDY03730	GO:1902916	positive regulation of protein polyubiquitination	biological_process		GO:0008150	biological_process	biological_process
+CDY03730	GO:0031372	UBC13-MMS2 complex	cellular_component		GO:0005575	cellular_component	cellular_component
+CDY72316	GO:0009536	plastid	cellular_component	IEA	GO:0009536	plastid	cellular_component
+CDY72316	GO:0003729	mRNA binding	molecular_function	IEA	GO:0003723	RNA binding	molecular_function
+CDY72316	GO:0080156	mitochondrial mRNA modification	biological_process	IEA	GO:0006139	nucleobase-containing compound metabolic process	biological_process
+CDY72316	GO:1900865	chloroplast RNA modification	biological_process	IEA	GO:0006139	nucleobase-containing compound metabolic process	biological_process
+CDY01605	GO:0071456	cellular response to hypoxia	biological_process		GO:0006950	response to stress	biological_process
+CDY01605	GO:0071456	cellular response to hypoxia	biological_process		GO:0009628	response to abiotic stimulus	biological_process
+CDY01605	GO:0071456	cellular response to hypoxia	biological_process		GO:0009987	cellular process	biological_process
+CDY01605	GO:0071456	cellular response to hypoxia	biological_process		GO:0042221	response to chemical	biological_process
+CDY09995	GO:0008194	UDP-glycosyltransferase activity	molecular_function	IEA	GO:0016740	transferase activity	molecular_function
+CDY09995	GO:0051555	flavonol biosynthetic process	biological_process	IEA	GO:0009058	biosynthetic process	biological_process
+CDY03222	GO:0009705				GO:0016020	membrane	cellular_component
+CDY14949	GO:0009507	chloroplast	cellular_component	IEA	GO:0009507	chloroplast	cellular_component
+CDY14949	GO:0009416	response to light stimulus	biological_process	IEA	GO:0009416	response to light stimulus	biological_process
+CDY14949	GO:0015035	protein-disulfide reductase activity	molecular_function	IEA	GO:0003824	catalytic activity	molecular_function
+CDY14949	GO:0008047	enzyme activator activity	molecular_function	IEA	GO:0030234	enzyme regulator activity	molecular_function
+CDY06478	GO:0019722	calcium-mediated signaling	biological_process		GO:0007165	signal transduction	biological_process
+CDY06478	GO:0009617	response to bacterium	biological_process		GO:0009605	response to external stimulus	biological_process
+CDY06478	GO:0009617	response to bacterium	biological_process		GO:0009607	response to biotic stimulus	biological_process
+CDX94542	GO:0005739	mitochondrion	cellular_component	IEA	GO:0005739	mitochondrion	cellular_component
+CDX94541	GO:0015979	photosynthesis	biological_process		GO:0015979	photosynthesis	biological_process
+CDX94541	GO:0009793	embryo development ending in seed dormancy	biological_process		GO:0009790	embryo development	biological_process
+CDX94541	GO:0009793	embryo development ending in seed dormancy	biological_process		GO:0022414	reproductive process	biological_process
+CDX94541	GO:0047334	diphosphate-fructose-6-phosphate 1-phosphotransferase activity	molecular_function		GO:0016301	kinase activity	molecular_function
+CDY27951	GO:0010494			IEA	GO:0005575	cellular_component	cellular_component
+CDY27951	GO:0005886	plasma membrane	cellular_component	IEA	GO:0005886	plasma membrane	cellular_component
+CDY27951	GO:0005737	cytoplasm	cellular_component	IEA	GO:0005737	cytoplasm	cellular_component
+CDY27951	GO:0005634	nucleus	cellular_component	IEA	GO:0005634	nucleus	cellular_component
+CDY27951	GO:0000932	P-body	cellular_component	IEA	GO:0005575	cellular_component	cellular_component
+CDY27951	GO:0008234	cysteine-type peptidase activity	molecular_function	IEA	GO:0016787	hydrolase activity	molecular_function
+CDY27951	GO:0008233	peptidase activity	molecular_function	IEA	GO:0016787	hydrolase activity	molecular_function
+CDY27951	GO:0090333	regulation of stomatal closure	biological_process	IEA	GO:0008150	biological_process	biological_process
+CDY27951	GO:0050832	defense response to fungus	biological_process	IEA	GO:0006950	response to stress	biological_process
+CDY27951	GO:0050832	defense response to fungus	biological_process	IEA	GO:0009605	response to external stimulus	biological_process
+CDY27951	GO:0050832	defense response to fungus	biological_process	IEA	GO:0009607	response to biotic stimulus	biological_process
+CDY27951	GO:0016567	protein ubiquitination	biological_process	IEA	GO:0036211	protein modification process	biological_process
+CDY27951	GO:0006508	proteolysis	biological_process	IEA	GO:0019538	protein metabolic process	biological_process
+CDX85571	GO:0047372	monoacylglycerol lipase activity	molecular_function		GO:0016787	hydrolase activity	molecular_function
+CDX85571	GO:0005794	Golgi apparatus	cellular_component		GO:0005794	Golgi apparatus	cellular_component
+CDX85571	GO:0005783	endoplasmic reticulum	cellular_component		GO:0005783	endoplasmic reticulum	cellular_component
+CDY07968	GO:0008284	positive regulation of cell population proliferation	biological_process	IEA	GO:0008150	biological_process	biological_process
+CDX88455	GO:0042127	regulation of cell population proliferation	biological_process	IEA	GO:0008150	biological_process	biological_process
+CDX88455	GO:0030154	cell differentiation	biological_process	IEA	GO:0030154	cell differentiation	biological_process
+CDX88455	GO:0050377	UDP-glucose 4,6-dehydratase activity	molecular_function	IEA	GO:0003824	catalytic activity	molecular_function
+CDX88455	GO:0010280	UDP-L-rhamnose synthase activity	molecular_function	IEA	GO:0016740	transferase activity	molecular_function
+CDX88455	GO:0051555	flavonol biosynthetic process	biological_process	IEA	GO:0009058	biosynthetic process	biological_process
+CDX88455	GO:0010253	UDP-rhamnose biosynthetic process	biological_process	IEA	GO:0006139	nucleobase-containing compound metabolic process	biological_process
+CDX88455	GO:0010253	UDP-rhamnose biosynthetic process	biological_process	IEA	GO:0009058	biosynthetic process	biological_process
+CDX88455	GO:0010315			IEA	GO:0006810	transport	biological_process
+CDX88455	GO:0010315			IEA	GO:0009987	cellular process	biological_process
+CDY49342	GO:0009506	plasmodesma	cellular_component	IEA	GO:0005575	cellular_component	cellular_component
+CDX67737	GO:0045893	positive regulation of DNA-templated transcription	biological_process	IEA	GO:0008150	biological_process	biological_process
+CDX67737	GO:0005737	cytoplasm	cellular_component	IEA	GO:0005737	cytoplasm	cellular_component
+CDX67737	GO:0005634	nucleus	cellular_component	IEA	GO:0005634	nucleus	cellular_component
+CDX67737	GO:0000976	transcription cis-regulatory region binding	molecular_function	IEA	GO:0003677	DNA binding	molecular_function
+CDX67921	GO:0009617	response to bacterium	biological_process		GO:0009605	response to external stimulus	biological_process
+CDX67921	GO:0009617	response to bacterium	biological_process		GO:0009607	response to biotic stimulus	biological_process
+CDX67921	GO:0031348	negative regulation of defense response	biological_process		GO:0008150	biological_process	biological_process
+CDX67921	GO:0009626				GO:0006950	response to stress	biological_process
+CDX67921	GO:0009626				GO:0009605	response to external stimulus	biological_process
+CDX67921	GO:0009626				GO:0009607	response to biotic stimulus	biological_process
+CDX67921	GO:0009626				GO:0012501	programmed cell death	biological_process
+CDX67921	GO:0005783	endoplasmic reticulum	cellular_component		GO:0005783	endoplasmic reticulum	cellular_component
+CDX67921	GO:0050832	defense response to fungus	biological_process		GO:0006950	response to stress	biological_process
+CDX67921	GO:0050832	defense response to fungus	biological_process		GO:0009605	response to external stimulus	biological_process
+CDX67921	GO:0050832	defense response to fungus	biological_process		GO:0009607	response to biotic stimulus	biological_process
+CDX67921	GO:0003729	mRNA binding	molecular_function		GO:0003723	RNA binding	molecular_function
+CDX67921	GO:0005886	plasma membrane	cellular_component		GO:0005886	plasma membrane	cellular_component
+CDX67921	GO:0042742	defense response to bacterium	biological_process		GO:0006950	response to stress	biological_process
+CDX67921	GO:0042742	defense response to bacterium	biological_process		GO:0009605	response to external stimulus	biological_process
+CDX67921	GO:0042742	defense response to bacterium	biological_process		GO:0009607	response to biotic stimulus	biological_process
+CDX67921	GO:0048364	root development	biological_process		GO:0048856	anatomical structure development	biological_process
+CDX67921	GO:0002229	defense response to oomycetes	biological_process		GO:0006950	response to stress	biological_process
+CDX67921	GO:0002229	defense response to oomycetes	biological_process		GO:0009605	response to external stimulus	biological_process
+CDX67921	GO:0002229	defense response to oomycetes	biological_process		GO:0009607	response to biotic stimulus	biological_process
+CDX67921	GO:0002239	response to oomycetes	biological_process		GO:0009605	response to external stimulus	biological_process
+CDX67921	GO:0002239	response to oomycetes	biological_process		GO:0009607	response to biotic stimulus	biological_process
+CDX67921	GO:0009620	response to fungus	biological_process		GO:0009605	response to external stimulus	biological_process
+CDX67921	GO:0009620	response to fungus	biological_process		GO:0009607	response to biotic stimulus	biological_process
+CDX67921	GO:0009408	response to heat	biological_process		GO:0006950	response to stress	biological_process
+CDX67921	GO:0009408	response to heat	biological_process		GO:0009628	response to abiotic stimulus	biological_process
+CDX67921	GO:0009414	response to water deprivation	biological_process		GO:0006950	response to stress	biological_process
+CDX67921	GO:0009414	response to water deprivation	biological_process		GO:0009628	response to abiotic stimulus	biological_process
+CDX67921	GO:0009414	response to water deprivation	biological_process		GO:0042221	response to chemical	biological_process
+CDX67921	GO:0009651	response to salt stress	biological_process		GO:0006950	response to stress	biological_process
+CDX67921	GO:0009651	response to salt stress	biological_process		GO:0009628	response to abiotic stimulus	biological_process
+CDX67921	GO:0005802	trans-Golgi network	cellular_component		GO:0005575	cellular_component	cellular_component
+CDX67921	GO:0009627				GO:0006950	response to stress	biological_process
+CDX67921	GO:0009627				GO:0009605	response to external stimulus	biological_process
+CDX67921	GO:0009627				GO:0009607	response to biotic stimulus	biological_process
+CDX67921	GO:0009733	response to auxin	biological_process		GO:0009719	response to endogenous stimulus	biological_process
+CDX67921	GO:0009733	response to auxin	biological_process		GO:0042221	response to chemical	biological_process
+CDX67921	GO:0055085	transmembrane transport	biological_process		GO:0006810	transport	biological_process
+CDX67921	GO:0055085	transmembrane transport	biological_process		GO:0009987	cellular process	biological_process
+CDX67921	GO:0015691	cadmium ion transport	biological_process		GO:0006810	transport	biological_process
+CDX67921	GO:0042344				GO:0009056	catabolic process	biological_process
+CDX67921	GO:0052544	defense response by callose deposition in cell wall	biological_process		GO:0006950	response to stress	biological_process
+CDX67921	GO:0052544	defense response by callose deposition in cell wall	biological_process		GO:0016043	cellular component organization	biological_process
+CDX67921	GO:0052544	defense response by callose deposition in cell wall	biological_process		GO:0042221	response to chemical	biological_process
+CDX67921	GO:0071366	cellular response to indolebutyric acid stimulus	biological_process		GO:0009719	response to endogenous stimulus	biological_process
+CDX67921	GO:0071366	cellular response to indolebutyric acid stimulus	biological_process		GO:0009987	cellular process	biological_process
+CDX67921	GO:0071366	cellular response to indolebutyric acid stimulus	biological_process		GO:0042221	response to chemical	biological_process
+CDX67921	GO:0010329				GO:0005215	transporter activity	molecular_function
+CDX67921	GO:0015086	cadmium ion transmembrane transporter activity	molecular_function		GO:0005215	transporter activity	molecular_function
+CDX67921	GO:0015562	efflux transmembrane transporter activity	molecular_function		GO:0005215	transporter activity	molecular_function
+CDX67921	GO:0002237	response to molecule of bacterial origin	biological_process		GO:0009605	response to external stimulus	biological_process
+CDX67921	GO:0002237	response to molecule of bacterial origin	biological_process		GO:0009607	response to biotic stimulus	biological_process
+CDX67921	GO:0002238	response to molecule of fungal origin	biological_process		GO:0009605	response to external stimulus	biological_process
+CDX67921	GO:0002238	response to molecule of fungal origin	biological_process		GO:0009607	response to biotic stimulus	biological_process
+CDX67921	GO:0002240	response to molecule of oomycetes origin	biological_process		GO:0009605	response to external stimulus	biological_process
+CDX67921	GO:0002240	response to molecule of oomycetes origin	biological_process		GO:0009607	response to biotic stimulus	biological_process
+CDX67921	GO:0009804	coumarin metabolic process	biological_process		GO:0019748	secondary metabolic process	biological_process
+CDX67921	GO:0009926				GO:0006810	transport	biological_process
+CDX67921	GO:0010200	response to chitin	biological_process		GO:0042221	response to chemical	biological_process
+CDX67921	GO:0010928				GO:0008150	biological_process	biological_process
+CDX67921	GO:0046104	thymidine metabolic process	biological_process		GO:0006139	nucleobase-containing compound metabolic process	biological_process
+CDX67921	GO:0048825	cotyledon development	biological_process		GO:0009790	embryo development	biological_process
+CDX67921	GO:0048825	cotyledon development	biological_process		GO:0022414	reproductive process	biological_process
+CDX67921	GO:0055078	sodium ion homeostasis	biological_process		GO:0008150	biological_process	biological_process
+CDX67921	GO:0080147	root hair cell development	biological_process		GO:0009987	cellular process	biological_process
+CDX67921	GO:0080147	root hair cell development	biological_process		GO:0048856	anatomical structure development	biological_process
+CDX67921	GO:0140352	export from cell	biological_process		GO:0006810	transport	biological_process
+CDX67921	GO:0140352	export from cell	biological_process		GO:0009987	cellular process	biological_process
+CDX67921	GO:0140426				GO:0007165	signal transduction	biological_process
+CDX67921	GO:1990748	cellular detoxification	biological_process		GO:0009987	cellular process	biological_process
+CDX67921	GO:2000023	regulation of lateral root development	biological_process		GO:0008150	biological_process	biological_process
+CDX67921	GO:2000071	regulation of defense response by callose deposition	biological_process		GO:0008150	biological_process	biological_process
+CDX68036	GO:0009507	chloroplast	cellular_component		GO:0009507	chloroplast	cellular_component
+CDX67884	GO:0003729	mRNA binding	molecular_function		GO:0003723	RNA binding	molecular_function
+CDX67884	GO:0000976	transcription cis-regulatory region binding	molecular_function		GO:0003677	DNA binding	molecular_function
+CDY69900	GO:0005794	Golgi apparatus	cellular_component	IEA	GO:0005794	Golgi apparatus	cellular_component
+CDX73030	GO:0010078	maintenance of root meristem identity	biological_process		GO:0008150	biological_process	biological_process
+CDX73030	GO:0010088	phloem development	biological_process		GO:0048856	anatomical structure development	biological_process
+CDX73030	GO:0045595	regulation of cell differentiation	biological_process		GO:0008150	biological_process	biological_process
+CDX72811	GO:0010207	photosystem II assembly	biological_process		GO:0016043	cellular component organization	biological_process
+CDX72811	GO:0042549				GO:0008150	biological_process	biological_process
+CDX72811	GO:0009535				GO:0016020	membrane	cellular_component
+CDY59003	GO:0051301	cell division	biological_process	IEA	GO:0009987	cellular process	biological_process
+CDY59003	GO:0030244	cellulose biosynthetic process	biological_process	IEA	GO:0005975	carbohydrate metabolic process	biological_process
+CDY59003	GO:0030244	cellulose biosynthetic process	biological_process	IEA	GO:0009058	biosynthetic process	biological_process
+CDY59003	GO:0009793	embryo development ending in seed dormancy	biological_process	IEA	GO:0009790	embryo development	biological_process
+CDY59003	GO:0009793	embryo development ending in seed dormancy	biological_process	IEA	GO:0022414	reproductive process	biological_process
+CDY59003	GO:0009832	plant-type cell wall biogenesis	biological_process	IEA	GO:0009987	cellular process	biological_process
+CDY59003	GO:0006506	GPI anchor biosynthetic process	biological_process	IEA	GO:0006629	lipid metabolic process	biological_process
+CDY59003	GO:0006506	GPI anchor biosynthetic process	biological_process	IEA	GO:0009058	biosynthetic process	biological_process
+CDX96001	GO:0048235	pollen sperm cell differentiation	biological_process	IEA	GO:0022414	reproductive process	biological_process
+CDX96001	GO:0048235	pollen sperm cell differentiation	biological_process	IEA	GO:0030154	cell differentiation	biological_process
+CDX95957	GO:0010254	nectary development	biological_process		GO:0022414	reproductive process	biological_process
+CDX95957	GO:0010254	nectary development	biological_process		GO:0048856	anatomical structure development	biological_process
+CDX95957	GO:0010582				GO:0022414	reproductive process	biological_process
+CDX95957	GO:0048440	carpel development	biological_process		GO:0022414	reproductive process	biological_process
+CDX95957	GO:0048440	carpel development	biological_process		GO:0048856	anatomical structure development	biological_process
+CDX95957	GO:0048479	style development	biological_process		GO:0022414	reproductive process	biological_process
+CDX95957	GO:0048479	style development	biological_process		GO:0048856	anatomical structure development	biological_process
+CDX95957	GO:0000976	transcription cis-regulatory region binding	molecular_function		GO:0003677	DNA binding	molecular_function
+CDX95957	GO:0043565	sequence-specific DNA binding	molecular_function		GO:0003677	DNA binding	molecular_function
+CDY12285	GO:0009507	chloroplast	cellular_component	IEA	GO:0009507	chloroplast	cellular_component
+CDY12285	GO:0015203	polyamine transmembrane transporter activity	molecular_function	IEA	GO:0005215	transporter activity	molecular_function
+CDY12285	GO:0015846	polyamine transport	biological_process	IEA	GO:0006810	transport	biological_process
+CDX84393	GO:0003729	mRNA binding	molecular_function	IEA	GO:0003723	RNA binding	molecular_function
+CDX84522	GO:0005634	nucleus	cellular_component		GO:0005634	nucleus	cellular_component
+CDX84522	GO:0010093	specification of floral organ identity	biological_process		GO:0022414	reproductive process	biological_process
+CDY06939	GO:0005783	endoplasmic reticulum	cellular_component	IEA	GO:0005783	endoplasmic reticulum	cellular_component
+CDY06939	GO:0071369	cellular response to ethylene stimulus	biological_process	IEA	GO:0009719	response to endogenous stimulus	biological_process
+CDY06939	GO:0071369	cellular response to ethylene stimulus	biological_process	IEA	GO:0009987	cellular process	biological_process
+CDY06939	GO:0071369	cellular response to ethylene stimulus	biological_process	IEA	GO:0042221	response to chemical	biological_process
+CDY06939	GO:0071367	cellular response to brassinosteroid stimulus	biological_process	IEA	GO:0009719	response to endogenous stimulus	biological_process
+CDY06939	GO:0071367	cellular response to brassinosteroid stimulus	biological_process	IEA	GO:0009987	cellular process	biological_process
+CDY06939	GO:0071367	cellular response to brassinosteroid stimulus	biological_process	IEA	GO:0042221	response to chemical	biological_process
+CDY06939	GO:0071215	cellular response to abscisic acid stimulus	biological_process	IEA	GO:0009719	response to endogenous stimulus	biological_process
+CDY06939	GO:0071215	cellular response to abscisic acid stimulus	biological_process	IEA	GO:0009987	cellular process	biological_process
+CDY06939	GO:0071215	cellular response to abscisic acid stimulus	biological_process	IEA	GO:0042221	response to chemical	biological_process
+CDY06939	GO:2000070	regulation of response to water deprivation	biological_process	IEA	GO:0008150	biological_process	biological_process
+CDY06939	GO:0090696	post-embryonic plant organ development	biological_process	IEA	GO:0009791	post-embryonic development	biological_process
+CDY06939	GO:0090696	post-embryonic plant organ development	biological_process	IEA	GO:0048856	anatomical structure development	biological_process
+CDY06939	GO:0051302	regulation of cell division	biological_process	IEA	GO:0008150	biological_process	biological_process
+CDY06939	GO:0010104	regulation of ethylene-activated signaling pathway	biological_process	IEA	GO:0008150	biological_process	biological_process
+CDY06939	GO:0001558	regulation of cell growth	biological_process	IEA	GO:0008150	biological_process	biological_process
+CDY07006	GO:0047372	monoacylglycerol lipase activity	molecular_function		GO:0016787	hydrolase activity	molecular_function
+CDY07006	GO:0005794	Golgi apparatus	cellular_component		GO:0005794	Golgi apparatus	cellular_component
+CDY07006	GO:0005783	endoplasmic reticulum	cellular_component		GO:0005783	endoplasmic reticulum	cellular_component
+CDY08148	GO:0010438			IEA	GO:0006950	response to stress	biological_process
+CDY08148	GO:0010438			IEA	GO:0009987	cellular process	biological_process
+CDY08148	GO:0009651	response to salt stress	biological_process	IEA	GO:0006950	response to stress	biological_process
+CDY08148	GO:0009651	response to salt stress	biological_process	IEA	GO:0009628	response to abiotic stimulus	biological_process
+CDX71941	GO:0006970	response to osmotic stress	biological_process	IEA	GO:0006950	response to stress	biological_process
+CDX71941	GO:0006970	response to osmotic stress	biological_process	IEA	GO:0009628	response to abiotic stimulus	biological_process
+CDX71702	GO:0003729	mRNA binding	molecular_function		GO:0003723	RNA binding	molecular_function
+CDX71702	GO:0000398	mRNA splicing, via spliceosome	biological_process		GO:0006139	nucleobase-containing compound metabolic process	biological_process
+CDX71702	GO:0016607	nuclear speck	cellular_component		GO:0005575	cellular_component	cellular_component
+CDY32620	GO:0009737	response to abscisic acid	biological_process	IEA	GO:0009719	response to endogenous stimulus	biological_process
+CDY32620	GO:0009737	response to abscisic acid	biological_process	IEA	GO:0042221	response to chemical	biological_process
+CDY52047	GO:0009507	chloroplast	cellular_component	IEA	GO:0009507	chloroplast	cellular_component
+CDY18106	GO:0042802	identical protein binding	molecular_function	IEA	GO:0005515	protein binding	molecular_function
+CDY41824	GO:0016127	sterol catabolic process	biological_process	IEA	GO:0006629	lipid metabolic process	biological_process
+CDY41824	GO:0016127	sterol catabolic process	biological_process	IEA	GO:0009056	catabolic process	biological_process
+CDY71876	GO:0090447	glycerol-3-phosphate 2-O-acyltransferase activity	molecular_function	IEA	GO:0016740	transferase activity	molecular_function
+CDY71876	GO:0005783	endoplasmic reticulum	cellular_component	IEA	GO:0005783	endoplasmic reticulum	cellular_component
+CDY71876	GO:0016791	phosphatase activity	molecular_function	IEA	GO:0016787	hydrolase activity	molecular_function
+CDY71876	GO:0010143	cutin biosynthetic process	biological_process	IEA	GO:0009058	biosynthetic process	biological_process
+CDX94808	GO:0000976	transcription cis-regulatory region binding	molecular_function	IEA	GO:0003677	DNA binding	molecular_function
+CDY25290	GO:0050832	defense response to fungus	biological_process	IEA	GO:0006950	response to stress	biological_process
+CDY25290	GO:0050832	defense response to fungus	biological_process	IEA	GO:0009605	response to external stimulus	biological_process
+CDY25290	GO:0050832	defense response to fungus	biological_process	IEA	GO:0009607	response to biotic stimulus	biological_process
+CDY25254	GO:0009611	response to wounding	biological_process	IEA	GO:0006950	response to stress	biological_process
+CDY07229	GO:0009561			IEA	GO:0008150	biological_process	biological_process
+CDY07229	GO:0009793	embryo development ending in seed dormancy	biological_process	IEA	GO:0009790	embryo development	biological_process
+CDY07229	GO:0009793	embryo development ending in seed dormancy	biological_process	IEA	GO:0022414	reproductive process	biological_process
+CDY07232	GO:0009793	embryo development ending in seed dormancy	biological_process		GO:0009790	embryo development	biological_process
+CDY07232	GO:0009793	embryo development ending in seed dormancy	biological_process		GO:0022414	reproductive process	biological_process
+CDY68832	GO:0047912	galacturonokinase activity	molecular_function	IEA	GO:0016301	kinase activity	molecular_function
+CDY68832	GO:0046835	carbohydrate phosphorylation	biological_process	IEA	GO:0005975	carbohydrate metabolic process	biological_process
+CDY68832	GO:0046396	D-galacturonate metabolic process	biological_process	IEA	GO:0005975	carbohydrate metabolic process	biological_process
+CDY72615	GO:0005635	nuclear envelope	cellular_component	IEA	GO:0005635	nuclear envelope	cellular_component
+CDY70033	GO:1901847	nicotinate metabolic process	biological_process	IEA	GO:0008152	metabolic process	biological_process
+CDY70033	GO:0008938			IEA	GO:0016740	transferase activity	molecular_function
+CDX86008	GO:0009505	plant-type cell wall	cellular_component	IEA	GO:0005618	cell wall	cellular_component
+CDX86056	GO:0031011	Ino80 complex	cellular_component		GO:0005575	cellular_component	cellular_component
+CDX86100	GO:0004722	protein serine/threonine phosphatase activity	molecular_function		GO:0016787	hydrolase activity	molecular_function
+CDX86100	GO:0071215	cellular response to abscisic acid stimulus	biological_process		GO:0009719	response to endogenous stimulus	biological_process
+CDX86100	GO:0071215	cellular response to abscisic acid stimulus	biological_process		GO:0009987	cellular process	biological_process
+CDX86100	GO:0071215	cellular response to abscisic acid stimulus	biological_process		GO:0042221	response to chemical	biological_process
+CDY48403	GO:0000304	response to singlet oxygen	biological_process	IEA	GO:0006950	response to stress	biological_process
+CDY48403	GO:0000304	response to singlet oxygen	biological_process	IEA	GO:0042221	response to chemical	biological_process
+CDY48403	GO:0009737	response to abscisic acid	biological_process	IEA	GO:0009719	response to endogenous stimulus	biological_process
+CDY48403	GO:0009737	response to abscisic acid	biological_process	IEA	GO:0042221	response to chemical	biological_process
+CDX80475	GO:0080143	regulation of amino acid export	biological_process	IEA	GO:0008150	biological_process	biological_process
+CDX80586	GO:0005829	cytosol	cellular_component		GO:0005829	cytosol	cellular_component
+CDX80586	GO:0005634	nucleus	cellular_component		GO:0005634	nucleus	cellular_component
+CDX80586	GO:0030154	cell differentiation	biological_process		GO:0030154	cell differentiation	biological_process
+CDY22009	GO:0009705			IEA	GO:0016020	membrane	cellular_component
+CDY22111	GO:0005739	mitochondrion	cellular_component	IEA	GO:0005739	mitochondrion	cellular_component
+CDY22111	GO:0022900	electron transport chain	biological_process	IEA	GO:0006091	generation of precursor metabolites and energy	biological_process
+CDY22111	GO:0048868	pollen tube development	biological_process	IEA	GO:0022414	reproductive process	biological_process
+CDY22111	GO:0048868	pollen tube development	biological_process	IEA	GO:0048856	anatomical structure development	biological_process
+CDY50814	GO:0019005	SCF ubiquitin ligase complex	cellular_component	IEA	GO:0005575	cellular_component	cellular_component
+CDY50814	GO:0005634	nucleus	cellular_component	IEA	GO:0005634	nucleus	cellular_component
+CDY50814	GO:1900618	regulation of shoot system morphogenesis	biological_process	IEA	GO:0008150	biological_process	biological_process
+CDY50814	GO:0061137	bud dilation	biological_process	IEA	GO:0040007	growth	biological_process
+CDY50814	GO:0031146	SCF-dependent proteasomal ubiquitin-dependent protein catabolic process	biological_process	IEA	GO:0009056	catabolic process	biological_process
+CDY50814	GO:0031146	SCF-dependent proteasomal ubiquitin-dependent protein catabolic process	biological_process	IEA	GO:0019538	protein metabolic process	biological_process
+CDY50814	GO:1902584	positive regulation of response to water deprivation	biological_process	IEA	GO:0008150	biological_process	biological_process
+CDY50814	GO:0042335	cuticle development	biological_process	IEA	GO:0048856	anatomical structure development	biological_process
+CDY50814	GO:0010187	negative regulation of seed germination	biological_process	IEA	GO:0008150	biological_process	biological_process
+CDY50814	GO:0010016	shoot system morphogenesis	biological_process	IEA	GO:0008150	biological_process	biological_process
+CDY50814	GO:0009934			IEA	GO:0008150	biological_process	biological_process
+CDY50814	GO:0009926			IEA	GO:0006810	transport	biological_process
+CDY50814	GO:0009416	response to light stimulus	biological_process	IEA	GO:0009416	response to light stimulus	biological_process
+CDY50814	GO:0009414	response to water deprivation	biological_process	IEA	GO:0006950	response to stress	biological_process
+CDY50814	GO:0009414	response to water deprivation	biological_process	IEA	GO:0009628	response to abiotic stimulus	biological_process
+CDY50814	GO:0009414	response to water deprivation	biological_process	IEA	GO:0042221	response to chemical	biological_process
+CDY48316	GO:0031930	mitochondria-nucleus signaling pathway	biological_process	IEA	GO:0007165	signal transduction	biological_process
+CDX75232	GO:0009504	cell plate	cellular_component		GO:0005575	cellular_component	cellular_component
+CDX75232	GO:0005829	cytosol	cellular_component		GO:0005829	cytosol	cellular_component
+CDX75232	GO:0005634	nucleus	cellular_component		GO:0005634	nucleus	cellular_component
+CDX75232	GO:0005886	plasma membrane	cellular_component		GO:0005886	plasma membrane	cellular_component
+CDX75232	GO:0072583	clathrin-dependent endocytosis	biological_process		GO:0006810	transport	biological_process
+CDX75232	GO:0072583	clathrin-dependent endocytosis	biological_process		GO:0009987	cellular process	biological_process
+CDX75404	GO:0009409	response to cold	biological_process	IEA	GO:0006950	response to stress	biological_process
+CDX75404	GO:0009409	response to cold	biological_process	IEA	GO:0009628	response to abiotic stimulus	biological_process
+CDX75623	GO:0005737	cytoplasm	cellular_component		GO:0005737	cytoplasm	cellular_component
+CDX75623	GO:0006281	DNA repair	biological_process		GO:0006259	DNA metabolic process	biological_process
+CDX75623	GO:0006281	DNA repair	biological_process		GO:0006950	response to stress	biological_process
+CDY41346	GO:0034090	maintenance of meiotic sister chromatid cohesion	biological_process	IEA	GO:0009987	cellular process	biological_process
+CDY41361	GO:0031410	cytoplasmic vesicle	cellular_component	IEA	GO:0005575	cellular_component	cellular_component
+CDY41361	GO:2000070	regulation of response to water deprivation	biological_process	IEA	GO:0008150	biological_process	biological_process
+CDY41361	GO:0042631	cellular response to water deprivation	biological_process	IEA	GO:0006950	response to stress	biological_process
+CDY41361	GO:0042631	cellular response to water deprivation	biological_process	IEA	GO:0009628	response to abiotic stimulus	biological_process
+CDY41361	GO:0042631	cellular response to water deprivation	biological_process	IEA	GO:0009987	cellular process	biological_process
+CDY41361	GO:0042631	cellular response to water deprivation	biological_process	IEA	GO:0042221	response to chemical	biological_process
+CDY41361	GO:0035556	intracellular signal transduction	biological_process	IEA	GO:0007165	signal transduction	biological_process
+CDY41361	GO:0052629	phosphatidylinositol-3,5-bisphosphate 3-phosphatase activity	molecular_function	IEA	GO:0016787	hydrolase activity	molecular_function
+CDY41361	GO:0004438	phosphatidylinositol-3-phosphate phosphatase activity	molecular_function	IEA	GO:0016787	hydrolase activity	molecular_function
+CDY41353	GO:0005634	nucleus	cellular_component	IEA	GO:0005634	nucleus	cellular_component
+CDY41353	GO:0060966	regulation of gene silencing by regulatory ncRNA	biological_process	IEA	GO:0008150	biological_process	biological_process
+CDY41353	GO:0048573	photoperiodism, flowering	biological_process	IEA	GO:0009416	response to light stimulus	biological_process
+CDY41353	GO:0045892	negative regulation of DNA-templated transcription	biological_process	IEA	GO:0008150	biological_process	biological_process
+CDY41353	GO:0045814	negative regulation of gene expression, epigenetic	biological_process	IEA	GO:0040029	epigenetic regulation of gene expression	biological_process
+CDY41353	GO:0002237	response to molecule of bacterial origin	biological_process	IEA	GO:0009605	response to external stimulus	biological_process
+CDY41353	GO:0002237	response to molecule of bacterial origin	biological_process	IEA	GO:0009607	response to biotic stimulus	biological_process
+CDY41353	GO:0000122	negative regulation of transcription by RNA polymerase II	biological_process	IEA	GO:0008150	biological_process	biological_process
+CDY41353	GO:0043565	sequence-specific DNA binding	molecular_function	IEA	GO:0003677	DNA binding	molecular_function
+CDY41353	GO:0003700	DNA-binding transcription factor activity	molecular_function	IEA	GO:0003700	DNA-binding transcription factor activity	molecular_function
+CDY41353	GO:0000976	transcription cis-regulatory region binding	molecular_function	IEA	GO:0003677	DNA binding	molecular_function
+CDY41353	GO:0016441	post-transcriptional gene silencing	biological_process	IEA	GO:0008150	biological_process	biological_process
+CDY41353	GO:0010267	ta-siRNA processing	biological_process	IEA	GO:0008152	metabolic process	biological_process
+CDY41353	GO:0010228	vegetative to reproductive phase transition of meristem	biological_process	IEA	GO:0022414	reproductive process	biological_process
+CDY41353	GO:0009555			IEA	GO:0007275	multicellular organism development	biological_process
+CDY41353	GO:0006351	DNA-templated transcription	biological_process	IEA	GO:0006139	nucleobase-containing compound metabolic process	biological_process
+CDY41353	GO:0006351	DNA-templated transcription	biological_process	IEA	GO:0009058	biosynthetic process	biological_process
+CDY16707	GO:0005737	cytoplasm	cellular_component	IEA	GO:0005737	cytoplasm	cellular_component
+CDY16707	GO:0042542			IEA	GO:0006950	response to stress	biological_process
+CDY16707	GO:0042542			IEA	GO:0042221	response to chemical	biological_process
+CDY16707	GO:0016567	protein ubiquitination	biological_process	IEA	GO:0036211	protein modification process	biological_process
+CDY16707	GO:0009753	response to jasmonic acid	biological_process	IEA	GO:0009719	response to endogenous stimulus	biological_process
+CDY16707	GO:0009753	response to jasmonic acid	biological_process	IEA	GO:0042221	response to chemical	biological_process
+CDY16707	GO:0004842	ubiquitin-protein transferase activity	molecular_function	IEA	GO:0016740	transferase activity	molecular_function
+CDY16707	GO:0010150	leaf senescence	biological_process	IEA	GO:0008150	biological_process	biological_process
+CDX93097	GO:0005771	multivesicular body	cellular_component	IEA	GO:0005768	endosome	cellular_component
+CDX93097	GO:0005770	late endosome	cellular_component	IEA	GO:0005768	endosome	cellular_component
+CDX93097	GO:0070676	intralumenal vesicle formation	biological_process	IEA	GO:0016043	cellular component organization	biological_process
+CDX93097	GO:0015031	protein transport	biological_process	IEA	GO:0006810	transport	biological_process
+CDX71202	GO:0005783	endoplasmic reticulum	cellular_component		GO:0005783	endoplasmic reticulum	cellular_component
+CDY00123	GO:0051015	actin filament binding	molecular_function		GO:0005515	protein binding	molecular_function
+CDY40525	GO:0005739	mitochondrion	cellular_component	IEA	GO:0005739	mitochondrion	cellular_component

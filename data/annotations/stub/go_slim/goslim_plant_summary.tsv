@@ -1,0 +1,4 @@
+namespace	gene_count	term_count	gene_term_pairs
+biological_process	21523	45	40417
+molecular_function	27759	25	45411
+cellular_component	17141	24	25320

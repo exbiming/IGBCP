@@ -1,0 +1,5 @@
+branch_label	gate_label	source	filtered_subset_gene_n	universe_gene_n	annotation_gene_n	filtered_annotation_row_n	term_n	tested_cluster_n	significant_cluster_n	significant_row_n	membership_fraction_within_stage7_subset	membership_rule	p_adjust_method	pvalue_cutoff	qvalue_cutoff	min_gs_size	max_gs_size
+vvin/relaxed_70_300_k23	nonlinker35_linker45	GO_BP	5545	2353	16036	3016	45	23	11	20	0.424346257889991	annotation_list_membership_within_stage7_subset	BH	0.05	0.05	10	500
+vvin/relaxed_70_300_k23	nonlinker35_linker45	GO_MF	5545	2974	21793	3828	25	23	13	25	0.5363390441839495	annotation_list_membership_within_stage7_subset	BH	0.05	0.05	10	500
+vvin/relaxed_70_300_k23	nonlinker35_linker45	GO_CC	5545	1831	10530	2371	24	23	6	7	0.33020739404869254	annotation_list_membership_within_stage7_subset	BH	0.05	0.05	10	500
+vvin/relaxed_70_300_k23	nonlinker35_linker45	KEGG	3383	572	6240	780	162	22	8	8	0.16908069760567543	annotation_list_membership_within_stage7_subset	BH	0.05	0.05	10	500

@@ -1,0 +1,159 @@
+term	name
+smo01100	Metabolic pathways - Selaginella moellendorffii
+smo01110	Biosynthesis of secondary metabolites - Selaginella moellendorffii
+smo01200	Carbon metabolism - Selaginella moellendorffii
+smo01210	2-Oxocarboxylic acid metabolism - Selaginella moellendorffii
+smo01212	Fatty acid metabolism - Selaginella moellendorffii
+smo01230	Biosynthesis of amino acids - Selaginella moellendorffii
+smo01232	Nucleotide metabolism - Selaginella moellendorffii
+smo01250	Biosynthesis of nucleotide sugars - Selaginella moellendorffii
+smo01240	Biosynthesis of cofactors - Selaginella moellendorffii
+smo01310	Nitrogen cycle - Selaginella moellendorffii
+smo01320	Sulfur cycle - Selaginella moellendorffii
+smo00010	Glycolysis / Gluconeogenesis - Selaginella moellendorffii
+smo00020	Citrate cycle (TCA cycle) - Selaginella moellendorffii
+smo00030	Pentose phosphate pathway - Selaginella moellendorffii
+smo00040	Pentose and glucuronate interconversions - Selaginella moellendorffii
+smo00051	Fructose and mannose metabolism - Selaginella moellendorffii
+smo00052	Galactose metabolism - Selaginella moellendorffii
+smo00053	Ascorbate and aldarate metabolism - Selaginella moellendorffii
+smo00500	Starch and sucrose metabolism - Selaginella moellendorffii
+smo00620	Pyruvate metabolism - Selaginella moellendorffii
+smo00630	Glyoxylate and dicarboxylate metabolism - Selaginella moellendorffii
+smo00640	Propanoate metabolism - Selaginella moellendorffii
+smo00650	Butanoate metabolism - Selaginella moellendorffii
+smo00660	C5-Branched dibasic acid metabolism - Selaginella moellendorffii
+smo00562	Inositol phosphate metabolism - Selaginella moellendorffii
+smo00566	Sulfoquinovose metabolism - Selaginella moellendorffii
+smo00190	Oxidative phosphorylation - Selaginella moellendorffii
+smo00195	Photosynthesis - Selaginella moellendorffii
+smo00196	Photosynthesis - antenna proteins - Selaginella moellendorffii
+smo00710	Carbon fixation by Calvin cycle - Selaginella moellendorffii
+smo00910	Nitrogen metabolism - Selaginella moellendorffii
+smo00920	Sulfur metabolism - Selaginella moellendorffii
+smo00061	Fatty acid biosynthesis - Selaginella moellendorffii
+smo00062	Fatty acid elongation - Selaginella moellendorffii
+smo00071	Fatty acid degradation - Selaginella moellendorffii
+smo00073	Cutin, suberine and wax biosynthesis - Selaginella moellendorffii
+smo00100	Steroid biosynthesis - Selaginella moellendorffii
+smo00561	Glycerolipid metabolism - Selaginella moellendorffii
+smo00564	Glycerophospholipid metabolism - Selaginella moellendorffii
+smo00565	Ether lipid metabolism - Selaginella moellendorffii
+smo00600	Sphingolipid metabolism - Selaginella moellendorffii
+smo00590	Arachidonic acid metabolism - Selaginella moellendorffii
+smo00591	Linoleic acid metabolism - Selaginella moellendorffii
+smo00592	alpha-Linolenic acid metabolism - Selaginella moellendorffii
+smo01040	Biosynthesis of unsaturated fatty acids - Selaginella moellendorffii
+smo00230	Purine metabolism - Selaginella moellendorffii
+smo00240	Pyrimidine metabolism - Selaginella moellendorffii
+smo00250	Alanine, aspartate and glutamate metabolism - Selaginella moellendorffii
+smo00260	Glycine, serine and threonine metabolism - Selaginella moellendorffii
+smo00270	Cysteine and methionine metabolism - Selaginella moellendorffii
+smo00280	Valine, leucine and isoleucine degradation - Selaginella moellendorffii
+smo00290	Valine, leucine and isoleucine biosynthesis - Selaginella moellendorffii
+smo00300	Lysine biosynthesis - Selaginella moellendorffii
+smo00310	Lysine degradation - Selaginella moellendorffii
+smo00220	Arginine biosynthesis - Selaginella moellendorffii
+smo00330	Arginine and proline metabolism - Selaginella moellendorffii
+smo00340	Histidine metabolism - Selaginella moellendorffii
+smo00350	Tyrosine metabolism - Selaginella moellendorffii
+smo00360	Phenylalanine metabolism - Selaginella moellendorffii
+smo00380	Tryptophan metabolism - Selaginella moellendorffii
+smo00400	Phenylalanine, tyrosine and tryptophan biosynthesis - Selaginella moellendorffii
+smo00410	beta-Alanine metabolism - Selaginella moellendorffii
+smo00430	Taurine and hypotaurine metabolism - Selaginella moellendorffii
+smo00440	Phosphonate and phosphinate metabolism - Selaginella moellendorffii
+smo00450	Selenocompound metabolism - Selaginella moellendorffii
+smo00460	Cyanoamino acid metabolism - Selaginella moellendorffii
+smo00470	D-Amino acid metabolism - Selaginella moellendorffii
+smo00480	Glutathione metabolism - Selaginella moellendorffii
+smo00520	Amino sugar and nucleotide sugar metabolism - Selaginella moellendorffii
+smo00541	Biosynthesis of various nucleotide sugars - Selaginella moellendorffii
+smo00510	N-Glycan biosynthesis - Selaginella moellendorffii
+smo00513	Various types of N-glycan biosynthesis - Selaginella moellendorffii
+smo00514	Other types of O-glycan biosynthesis - Selaginella moellendorffii
+smo00531	Glycosaminoglycan degradation - Selaginella moellendorffii
+smo00563	Glycosylphosphatidylinositol (GPI)-anchor biosynthesis - Selaginella moellendorffii
+smo00601	Glycosphingolipid biosynthesis - lacto and neolacto series - Selaginella moellendorffii
+smo00603	Glycosphingolipid biosynthesis - globo and isoglobo series - Selaginella moellendorffii
+smo00604	Glycosphingolipid biosynthesis - ganglio series - Selaginella moellendorffii
+smo00511	Other glycan degradation - Selaginella moellendorffii
+smo00540	Lipopolysaccharide biosynthesis - Selaginella moellendorffii
+smo00543	Exopolysaccharide biosynthesis - Selaginella moellendorffii
+smo00730	Thiamine metabolism - Selaginella moellendorffii
+smo00740	Riboflavin metabolism - Selaginella moellendorffii
+smo00750	Vitamin B6 metabolism - Selaginella moellendorffii
+smo00760	Nicotinate and nicotinamide metabolism - Selaginella moellendorffii
+smo00770	Pantothenate and CoA biosynthesis - Selaginella moellendorffii
+smo00780	Biotin metabolism - Selaginella moellendorffii
+smo00785	Lipoic acid metabolism - Selaginella moellendorffii
+smo00790	Folate biosynthesis - Selaginella moellendorffii
+smo00670	One carbon pool by folate - Selaginella moellendorffii
+smo00860	Porphyrin metabolism - Selaginella moellendorffii
+smo00130	Ubiquinone and other terpenoid-quinone biosynthesis - Selaginella moellendorffii
+smo00900	Terpenoid backbone biosynthesis - Selaginella moellendorffii
+smo00909	Sesquiterpenoid and triterpenoid biosynthesis - Selaginella moellendorffii
+smo00904	Diterpenoid biosynthesis - Selaginella moellendorffii
+smo00906	Carotenoid biosynthesis - Selaginella moellendorffii
+smo00905	Brassinosteroid biosynthesis - Selaginella moellendorffii
+smo00908	Zeatin biosynthesis - Selaginella moellendorffii
+smo00940	Phenylpropanoid biosynthesis - Selaginella moellendorffii
+smo00945	Stilbenoid, diarylheptanoid and gingerol biosynthesis - Selaginella moellendorffii
+smo00941	Flavonoid biosynthesis - Selaginella moellendorffii
+smo00901	Indole alkaloid biosynthesis - Selaginella moellendorffii
+smo00950	Isoquinoline alkaloid biosynthesis - Selaginella moellendorffii
+smo00960	Tropane, piperidine and pyridine alkaloid biosynthesis - Selaginella moellendorffii
+smo00232	Caffeine metabolism - Selaginella moellendorffii
+smo00965	Betalain biosynthesis - Selaginella moellendorffii
+smo00966	Glucosinolate biosynthesis - Selaginella moellendorffii
+smo00261	Monobactam biosynthesis - Selaginella moellendorffii
+smo00999	Biosynthesis of various plant secondary metabolites - Selaginella moellendorffii
+smo03020	RNA polymerase - Selaginella moellendorffii
+smo03022	Basal transcription factors - Selaginella moellendorffii
+smo03040	Spliceosome - Selaginella moellendorffii
+smo03010	Ribosome - Selaginella moellendorffii
+smo00970	Aminoacyl-tRNA biosynthesis - Selaginella moellendorffii
+smo03013	Nucleocytoplasmic transport - Selaginella moellendorffii
+smo03015	mRNA surveillance pathway - Selaginella moellendorffii
+smo03008	Ribosome biogenesis in eukaryotes - Selaginella moellendorffii
+smo03060	Protein export - Selaginella moellendorffii
+smo04141	Protein processing in endoplasmic reticulum - Selaginella moellendorffii
+smo04130	SNARE interactions in vesicular transport - Selaginella moellendorffii
+smo04120	Ubiquitin mediated proteolysis - Selaginella moellendorffii
+smo04122	Sulfur relay system - Selaginella moellendorffii
+smo03050	Proteasome - Selaginella moellendorffii
+smo03018	RNA degradation - Selaginella moellendorffii
+smo03030	DNA replication - Selaginella moellendorffii
+smo03410	Base excision repair - Selaginella moellendorffii
+smo03420	Nucleotide excision repair - Selaginella moellendorffii
+smo03430	Mismatch repair - Selaginella moellendorffii
+smo03440	Homologous recombination - Selaginella moellendorffii
+smo03450	Non-homologous end-joining - Selaginella moellendorffii
+smo03460	Fanconi anemia pathway - Selaginella moellendorffii
+smo03082	ATP-dependent chromatin remodeling - Selaginella moellendorffii
+smo03083	Polycomb repressive complex - Selaginella moellendorffii
+smo03250	Viral life cycle - HIV-1 - Selaginella moellendorffii
+smo03272	Virion - Hepatitis viruses - Selaginella moellendorffii
+smo02010	ABC transporters - Selaginella moellendorffii
+smo04016	MAPK signaling pathway - plant - Selaginella moellendorffii
+smo04070	Phosphatidylinositol signaling system - Selaginella moellendorffii
+smo04075	Plant hormone signal transduction - Selaginella moellendorffii
+smo04082	Neuroactive ligand signaling - Selaginella moellendorffii
+smo04081	Hormone signaling - Selaginella moellendorffii
+smo04517	IgSF CAM signaling - Selaginella moellendorffii
+smo04518	Integrin signaling - Selaginella moellendorffii
+smo04519	Cadherin signaling - Selaginella moellendorffii
+smo04144	Endocytosis - Selaginella moellendorffii
+smo04145	Phagosome - Selaginella moellendorffii
+smo04142	Lysosome biogenesis - Selaginella moellendorffii
+smo04146	Peroxisome - Selaginella moellendorffii
+smo04136	Autophagy - other - Selaginella moellendorffii
+smo04148	Efferocytosis - Selaginella moellendorffii
+smo04814	Motor proteins - Selaginella moellendorffii
+smo04820	Cytoskeleton in muscle cells - Selaginella moellendorffii
+smo04620	Toll-like receptor signaling pathway - Selaginella moellendorffii
+smo04977	Vitamin digestion and absorption - Selaginella moellendorffii
+smo04981	Folate transport and metabolism - Selaginella moellendorffii
+smo04382	Cornified envelope formation - Selaginella moellendorffii
+smo04712	Circadian rhythm - plant - Selaginella moellendorffii
+smo05100	Bacterial invasion of epithelial cells - Selaginella moellendorffii

@@ -1,0 +1,23 @@
+term	name
+GO:0005575	cellular_component
+GO:0005576	extracellular region
+GO:0005618	cell wall
+GO:0005634	nucleus
+GO:0005730	nucleolus
+GO:0005737	cytoplasm
+GO:0005739	mitochondrion
+GO:0005764	lysosome
+GO:0005768	endosome
+GO:0005773	vacuole
+GO:0005777	peroxisome
+GO:0005783	endoplasmic reticulum
+GO:0005794	Golgi apparatus
+GO:0005829	cytosol
+GO:0005840	ribosome
+GO:0005856	cytoskeleton
+GO:0005886	plasma membrane
+GO:0009507	chloroplast
+GO:0009536	plastid
+GO:0009579	thylakoid
+GO:0016020	membrane
+GO:0030312	external encapsulating structure

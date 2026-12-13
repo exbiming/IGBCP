@@ -1,0 +1,161 @@
+term	name
+atr01100	Metabolic pathways - Amborella trichopoda
+atr01110	Biosynthesis of secondary metabolites - Amborella trichopoda
+atr01200	Carbon metabolism - Amborella trichopoda
+atr01210	2-Oxocarboxylic acid metabolism - Amborella trichopoda
+atr01212	Fatty acid metabolism - Amborella trichopoda
+atr01230	Biosynthesis of amino acids - Amborella trichopoda
+atr01232	Nucleotide metabolism - Amborella trichopoda
+atr01250	Biosynthesis of nucleotide sugars - Amborella trichopoda
+atr01240	Biosynthesis of cofactors - Amborella trichopoda
+atr01310	Nitrogen cycle - Amborella trichopoda
+atr01320	Sulfur cycle - Amborella trichopoda
+atr00010	Glycolysis / Gluconeogenesis - Amborella trichopoda
+atr00020	Citrate cycle (TCA cycle) - Amborella trichopoda
+atr00030	Pentose phosphate pathway - Amborella trichopoda
+atr00040	Pentose and glucuronate interconversions - Amborella trichopoda
+atr00051	Fructose and mannose metabolism - Amborella trichopoda
+atr00052	Galactose metabolism - Amborella trichopoda
+atr00053	Ascorbate and aldarate metabolism - Amborella trichopoda
+atr00500	Starch and sucrose metabolism - Amborella trichopoda
+atr00620	Pyruvate metabolism - Amborella trichopoda
+atr00630	Glyoxylate and dicarboxylate metabolism - Amborella trichopoda
+atr00640	Propanoate metabolism - Amborella trichopoda
+atr00650	Butanoate metabolism - Amborella trichopoda
+atr00660	C5-Branched dibasic acid metabolism - Amborella trichopoda
+atr00562	Inositol phosphate metabolism - Amborella trichopoda
+atr00566	Sulfoquinovose metabolism - Amborella trichopoda
+atr00190	Oxidative phosphorylation - Amborella trichopoda
+atr00195	Photosynthesis - Amborella trichopoda
+atr00196	Photosynthesis - antenna proteins - Amborella trichopoda
+atr00710	Carbon fixation by Calvin cycle - Amborella trichopoda
+atr00910	Nitrogen metabolism - Amborella trichopoda
+atr00920	Sulfur metabolism - Amborella trichopoda
+atr00061	Fatty acid biosynthesis - Amborella trichopoda
+atr00062	Fatty acid elongation - Amborella trichopoda
+atr00071	Fatty acid degradation - Amborella trichopoda
+atr00073	Cutin, suberine and wax biosynthesis - Amborella trichopoda
+atr00100	Steroid biosynthesis - Amborella trichopoda
+atr00561	Glycerolipid metabolism - Amborella trichopoda
+atr00564	Glycerophospholipid metabolism - Amborella trichopoda
+atr00565	Ether lipid metabolism - Amborella trichopoda
+atr00600	Sphingolipid metabolism - Amborella trichopoda
+atr00590	Arachidonic acid metabolism - Amborella trichopoda
+atr00591	Linoleic acid metabolism - Amborella trichopoda
+atr00592	alpha-Linolenic acid metabolism - Amborella trichopoda
+atr01040	Biosynthesis of unsaturated fatty acids - Amborella trichopoda
+atr00230	Purine metabolism - Amborella trichopoda
+atr00240	Pyrimidine metabolism - Amborella trichopoda
+atr00250	Alanine, aspartate and glutamate metabolism - Amborella trichopoda
+atr00260	Glycine, serine and threonine metabolism - Amborella trichopoda
+atr00270	Cysteine and methionine metabolism - Amborella trichopoda
+atr00280	Valine, leucine and isoleucine degradation - Amborella trichopoda
+atr00290	Valine, leucine and isoleucine biosynthesis - Amborella trichopoda
+atr00300	Lysine biosynthesis - Amborella trichopoda
+atr00310	Lysine degradation - Amborella trichopoda
+atr00220	Arginine biosynthesis - Amborella trichopoda
+atr00330	Arginine and proline metabolism - Amborella trichopoda
+atr00340	Histidine metabolism - Amborella trichopoda
+atr00350	Tyrosine metabolism - Amborella trichopoda
+atr00360	Phenylalanine metabolism - Amborella trichopoda
+atr00380	Tryptophan metabolism - Amborella trichopoda
+atr00400	Phenylalanine, tyrosine and tryptophan biosynthesis - Amborella trichopoda
+atr00410	beta-Alanine metabolism - Amborella trichopoda
+atr00430	Taurine and hypotaurine metabolism - Amborella trichopoda
+atr00440	Phosphonate and phosphinate metabolism - Amborella trichopoda
+atr00450	Selenocompound metabolism - Amborella trichopoda
+atr00460	Cyanoamino acid metabolism - Amborella trichopoda
+atr00470	D-Amino acid metabolism - Amborella trichopoda
+atr00480	Glutathione metabolism - Amborella trichopoda
+atr00520	Amino sugar and nucleotide sugar metabolism - Amborella trichopoda
+atr00541	Biosynthesis of various nucleotide sugars - Amborella trichopoda
+atr00510	N-Glycan biosynthesis - Amborella trichopoda
+atr00513	Various types of N-glycan biosynthesis - Amborella trichopoda
+atr00514	Other types of O-glycan biosynthesis - Amborella trichopoda
+atr00531	Glycosaminoglycan degradation - Amborella trichopoda
+atr00563	Glycosylphosphatidylinositol (GPI)-anchor biosynthesis - Amborella trichopoda
+atr00601	Glycosphingolipid biosynthesis - lacto and neolacto series - Amborella trichopoda
+atr00603	Glycosphingolipid biosynthesis - globo and isoglobo series - Amborella trichopoda
+atr00604	Glycosphingolipid biosynthesis - ganglio series - Amborella trichopoda
+atr00511	Other glycan degradation - Amborella trichopoda
+atr00540	Lipopolysaccharide biosynthesis - Amborella trichopoda
+atr00543	Exopolysaccharide biosynthesis - Amborella trichopoda
+atr00730	Thiamine metabolism - Amborella trichopoda
+atr00740	Riboflavin metabolism - Amborella trichopoda
+atr00750	Vitamin B6 metabolism - Amborella trichopoda
+atr00760	Nicotinate and nicotinamide metabolism - Amborella trichopoda
+atr00770	Pantothenate and CoA biosynthesis - Amborella trichopoda
+atr00780	Biotin metabolism - Amborella trichopoda
+atr00785	Lipoic acid metabolism - Amborella trichopoda
+atr00790	Folate biosynthesis - Amborella trichopoda
+atr00670	One carbon pool by folate - Amborella trichopoda
+atr00860	Porphyrin metabolism - Amborella trichopoda
+atr00130	Ubiquinone and other terpenoid-quinone biosynthesis - Amborella trichopoda
+atr00900	Terpenoid backbone biosynthesis - Amborella trichopoda
+atr00902	Monoterpenoid biosynthesis - Amborella trichopoda
+atr00909	Sesquiterpenoid and triterpenoid biosynthesis - Amborella trichopoda
+atr00904	Diterpenoid biosynthesis - Amborella trichopoda
+atr00906	Carotenoid biosynthesis - Amborella trichopoda
+atr00905	Brassinosteroid biosynthesis - Amborella trichopoda
+atr00908	Zeatin biosynthesis - Amborella trichopoda
+atr00940	Phenylpropanoid biosynthesis - Amborella trichopoda
+atr00945	Stilbenoid, diarylheptanoid and gingerol biosynthesis - Amborella trichopoda
+atr00941	Flavonoid biosynthesis - Amborella trichopoda
+atr00944	Flavone and flavonol biosynthesis - Amborella trichopoda
+atr00901	Indole alkaloid biosynthesis - Amborella trichopoda
+atr00950	Isoquinoline alkaloid biosynthesis - Amborella trichopoda
+atr00960	Tropane, piperidine and pyridine alkaloid biosynthesis - Amborella trichopoda
+atr00232	Caffeine metabolism - Amborella trichopoda
+atr00965	Betalain biosynthesis - Amborella trichopoda
+atr00966	Glucosinolate biosynthesis - Amborella trichopoda
+atr00261	Monobactam biosynthesis - Amborella trichopoda
+atr00999	Biosynthesis of various plant secondary metabolites - Amborella trichopoda
+atr03020	RNA polymerase - Amborella trichopoda
+atr03022	Basal transcription factors - Amborella trichopoda
+atr03040	Spliceosome - Amborella trichopoda
+atr03010	Ribosome - Amborella trichopoda
+atr00970	Aminoacyl-tRNA biosynthesis - Amborella trichopoda
+atr03013	Nucleocytoplasmic transport - Amborella trichopoda
+atr03015	mRNA surveillance pathway - Amborella trichopoda
+atr03008	Ribosome biogenesis in eukaryotes - Amborella trichopoda
+atr03060	Protein export - Amborella trichopoda
+atr04141	Protein processing in endoplasmic reticulum - Amborella trichopoda
+atr04130	SNARE interactions in vesicular transport - Amborella trichopoda
+atr04120	Ubiquitin mediated proteolysis - Amborella trichopoda
+atr04122	Sulfur relay system - Amborella trichopoda
+atr03050	Proteasome - Amborella trichopoda
+atr03018	RNA degradation - Amborella trichopoda
+atr03030	DNA replication - Amborella trichopoda
+atr03410	Base excision repair - Amborella trichopoda
+atr03420	Nucleotide excision repair - Amborella trichopoda
+atr03430	Mismatch repair - Amborella trichopoda
+atr03440	Homologous recombination - Amborella trichopoda
+atr03450	Non-homologous end-joining - Amborella trichopoda
+atr03460	Fanconi anemia pathway - Amborella trichopoda
+atr03082	ATP-dependent chromatin remodeling - Amborella trichopoda
+atr03083	Polycomb repressive complex - Amborella trichopoda
+atr03250	Viral life cycle - HIV-1 - Amborella trichopoda
+atr03272	Virion - Hepatitis viruses - Amborella trichopoda
+atr02010	ABC transporters - Amborella trichopoda
+atr04016	MAPK signaling pathway - plant - Amborella trichopoda
+atr04070	Phosphatidylinositol signaling system - Amborella trichopoda
+atr04075	Plant hormone signal transduction - Amborella trichopoda
+atr04082	Neuroactive ligand signaling - Amborella trichopoda
+atr04081	Hormone signaling - Amborella trichopoda
+atr04517	IgSF CAM signaling - Amborella trichopoda
+atr04518	Integrin signaling - Amborella trichopoda
+atr04519	Cadherin signaling - Amborella trichopoda
+atr04144	Endocytosis - Amborella trichopoda
+atr04145	Phagosome - Amborella trichopoda
+atr04142	Lysosome biogenesis - Amborella trichopoda
+atr04146	Peroxisome - Amborella trichopoda
+atr04136	Autophagy - other - Amborella trichopoda
+atr04148	Efferocytosis - Amborella trichopoda
+atr04814	Motor proteins - Amborella trichopoda
+atr04820	Cytoskeleton in muscle cells - Amborella trichopoda
+atr04620	Toll-like receptor signaling pathway - Amborella trichopoda
+atr04977	Vitamin digestion and absorption - Amborella trichopoda
+atr04981	Folate transport and metabolism - Amborella trichopoda
+atr04382	Cornified envelope formation - Amborella trichopoda
+atr04712	Circadian rhythm - plant - Amborella trichopoda
+atr05100	Bacterial invasion of epithelial cells - Amborella trichopoda
