@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+type: software
+title: "IGBCP: IDR Grammar-Based Classification and Prediction"
+message: "Cite the associated study and dataset. Identify the IGBCP commit and, when relevant, the version of pIFCmap."
+authors:
+  - name: "exbiming"
+repository-code: "https://github.com/exbiming/IGBCP"
+license: MIT
+references:
+  - type: unpublished
+    title: "Sequence grammar defines cross-species functional classes of plant intrinsically disordered regions"
+    authors:
+      - family-names: Xu
+        given-names: Chenming
+      - family-names: Bao
+        given-names: Weiyi
+      - family-names: Zhao
+        given-names: Hu
+      - family-names: Yan
+        given-names: Shunping
+      - family-names: Wang
+        given-names: Lili
+  - type: dataset
+    title: "Plant IDR grammar study datasets"
+    authors:
+      - name: "exbiming"
+    doi: "10.5281/zenodo.24987745"
+    url: "https://doi.org/10.5281/zenodo.24987745"
+  - type: software
+    title: "pIFCmap"
+    authors:
+      - name: "exbiming"
+    version: "1.2.2"
+    repository-code: "https://github.com/exbiming/pifcmap"
